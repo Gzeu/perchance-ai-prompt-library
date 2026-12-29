@@ -1,38 +1,23 @@
+# Dependabot config — grouped updates to keep PR noise low
 version: 2
 updates:
-  # npm root - lunar, max 3 PRs, only security + minor/patch
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "monthly"
-    open-pull-requests-limit: 3
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 1
     groups:
-      production-deps:
-        dependency-type: "production"
-        update-types: ["minor", "patch"]
-      dev-deps:
-        dependency-type: "development"
-        update-types: ["minor", "patch"]
-
-  # npm /web - lunar, max 3 PRs
-  - package-ecosystem: "npm"
-    directory: "/web"
-    schedule:
-      interval: "monthly"
-    open-pull-requests-limit: 3
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-    groups:
-      web-deps:
-        update-types: ["minor", "patch"]
-
-  # GitHub Actions - only security updates, weekly
+      dependencies:
+        patterns:
+          - "*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 2
+      day: "monday"
+    open-pull-requests-limit: 1
+    groups:
+      actions:
+        patterns:
+          - "*"
