@@ -596,7 +596,7 @@ export function formatPerchance(code: string, opts: FormatOptions = {}): FormatR
     if (formatted !== rawLine) fixes++;
     out.push(formatted);
   }
-  let result = out.join('\n').replace(/\n+$/, '') + '\n';
+  const result = out.join('\n').replace(/\n+$/, '') + '\n';
   if (result !== code) fixes++;
   return { code: result, changed: result !== code, fixes };
 }

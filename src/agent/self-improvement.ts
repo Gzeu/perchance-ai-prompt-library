@@ -34,7 +34,7 @@ export class SelfImprovementSystem {
 
   async improveGenerator(context: ImprovementContext): Promise<ImprovementResult> {
     let currentCode = context.code;
-    let improvements: string[] = [];
+    const improvements: string[] = [];
 
     for (let i = 0; i < context.maxIterations; i++) {
       const currentValidation = validatePerchance(currentCode);

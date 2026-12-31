@@ -26,6 +26,7 @@ function handleError(error: unknown, context: string): void {
     console.error('   Unknown error occurred');
   }
   console.error('\n📚 For help, run: perchance-gen --help');
+  // eslint-disable-next-line no-process-exit
   process.exit(1);
 }
 

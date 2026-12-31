@@ -160,11 +160,6 @@ function parseSimpleGenerator(code: string): SimpleGenerator {
   return { lists, props, output, title };
 }
 
-function pick<T>(items: T[], rand: () => number): T | undefined {
-  if (!items.length) return undefined;
-  return items[Math.floor(rand() * items.length)];
-}
-
 function pickWeighted(items: ParsedItem[], rand: () => number): string {
   const total = items.reduce((sum, item) => sum + (Number.isFinite(item.weight) ? Math.max(0, item.weight) : 1), 0);
   if (total <= 0) return '';
