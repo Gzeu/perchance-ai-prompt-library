@@ -1,6 +1,6 @@
 {
   "name": "perchance-generator",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "Fully autonomous Perchance.ai generator system with AI-powered decision engine, self-improvement, batch processing, and multi-format support. Create, validate, improve, test, and deploy generators without user intervention.",
   "author": "Gzeu",
   "homepage": "https://github.com/Gzeu/perchance-ai-prompt-library",

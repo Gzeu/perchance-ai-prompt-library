@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](package.json)
-[![Version](https://img.shields.io/badge/version-8.1.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-8.2.0-blue)](CHANGELOG.md)
 [![MCP](https://img.shields.io/badge/MCP-14%20tools-purple)](src/mcp/server.ts)
 [![Local-first](https://img.shields.io/badge/100%25-local-0b7285)](README.md)
 
@@ -23,6 +23,7 @@ Perchance has hundreds of thousands of public generators, but almost no develope
 | Start | `perchance-gen init ./my-gen --from fantasy-tavern` | Scaffold from 12 curated, CI-tested templates |
 | Build | `perchance-gen create "fantasy tavern" --style weighted` | Generate `.perchance` from local word banks |
 | **Lint** | `perchance-gen check ./gen.perchance --json` | Real syntax diagnostics with stable codes, lines, hints; CI-ready |
+| **Lint all** | `perchance-gen check-all ./generators --strict --format` | Batch lint + format gate for a directory of `.perchance` files |
 | **Format** | `perchance-gen fmt ./gen.perchance --write` | Deterministic 2-space indentation, LF endings, no trailing spaces |
 | **Test** | `perchance-gen test ./gen.perchance --seed 42 --rolls 100` | Deterministic roll health check (unresolved refs, empty output, `NaN`/`undefined`) |
 | Preview | `perchance-gen preview ./gen.perchance --seed 42` | Weighted local rolls, `{a|b}` alternations, nested `[refs]` |
@@ -43,10 +44,10 @@ Requires **Node.js >= 20**.
 npm install -g perchance-ai-prompt-library
 ```
 
-> **Note:** version `8.1.0` is published from this repository. If npm still serves an older `3.x` release, install directly from GitHub until the release workflow finishes:
+> **Note:** if npm still serves an older `3.x` release (publishing requires a valid `NPM_TOKEN` or npm Trusted Publisher configured by the maintainer), install directly from GitHub:
 > ```bash
-> git clone https://github.com/Gzeu/perchance-ai-prompt-library.git
-> cd perchance-ai-prompt-library && npm ci && npm run build && npm link
+> npm install -g github:Gzeu/perchance-ai-prompt-library#v8.2.0
+> # or: git clone ... && npm ci && npm run build && npm link
 > ```
 
 ---
@@ -146,6 +147,29 @@ perchance-gen init ./output --from hero-character
 
 ---
 
+## GitHub Action — lint `.perchance` in any repository
+
+Use this repository as a composite action to gate `.perchance` generators in CI. No npm publish required — the action installs and builds from its own checkout.
+
+```yaml
+name: Perchance lint
+on: [push, pull_request]
+jobs:
+  perchance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Gzeu/perchance-ai-prompt-library@v8.2.0
+        with:
+          path: generators        # file or directory (default: .)
+          strict: 'true'          # fail on warnings
+          format: 'true'          # require canonical formatting
+```
+
+Inputs: `path` (`.`), `strict` (`false`), `format` (`false`), `max-warnings` (`''`), `node-version` (`20.x`). This project dogfoods the action on its own `templates/` directory in `.github/workflows/ci.yml`.
+
+---
+
 ## Scraping
 
 The scraper uses `https://perchance.org/api/downloadGenerator?generatorName=<name>` and extracts `modelText` from `#preloaded-generator-data` with **jsdom** — no browser required. Playwright is an optional fallback.
@@ -175,7 +199,16 @@ npm run build       # tsc --strict -> dist/
 node scripts/mcp-smoke.mjs
 ```
 
-CI runs `npm ci`, `npm test`, `npm run build` and the MCP smoke test on every push and PR.
+CI runs `npm ci`, `npm test`, `npm run build`, the MCP smoke test and the Perchance Check action on every push and PR.
+
+---
+
+## Related local-first tools
+
+- [commit-guard](https://github.com/Gzeu/commit-guard) — scan diffs for secrets before committing
+- [json-lens](https://github.com/Gzeu/json-lens) — query and inspect JSON from the CLI
+- [ci-lint](https://github.com/Gzeu/ci-lint) — lint GitHub Actions workflows
+- [redact-logs](https://github.com/Gzeu/redact-logs) — scrub secrets from logs
 
 ---
 

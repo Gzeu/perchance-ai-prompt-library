@@ -121,6 +121,13 @@ jobs:
       - name: Publish to NPM
         if: steps.version-check.outputs.should-publish == 'true'
         run: |
+          # If NPM_TOKEN is still the placeholder value, drop the static auth line so
+          # npm falls back to OIDC Trusted Publishing (configured on npmjs.com).
+          AUTH_FILE="${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+          if [ -f "$AUTH_FILE" ] && grep -q 'XXXXXX-XXXXX-XXXXX-XXXXX' "$AUTH_FILE"; then
+            echo "::notice::NPM_TOKEN is a placeholder; attempting OIDC Trusted Publisher auth. Configure Gzeu/perchance-ai-prompt-library on npmjs.com if this fails."
+            sed -i '/_authToken/d' "$AUTH_FILE"
+          fi
           echo "🚀 Publishing ${{ steps.version-check.outputs.package-name }}@${{ steps.version-check.outputs.current-version }} to NPM..."
           npm publish --provenance --access public
           echo "✅ Successfully published to NPM!"
@@ -129,27 +136,15 @@ jobs:
           
       - name: Create GitHub Release
         if: steps.version-check.outputs.should-publish == 'true' && steps.version-check.outputs.version-exists == 'false'
-        uses: actions/create-release@v1
+        run: |
+          TAG="v${{ steps.version-check.outputs.current-version }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::notice::Release $TAG already exists, skipping."
+            exit 0
+          fi
+          gh release create "$TAG" --title "Release $TAG" --notes "Version ${{ steps.version-check.outputs.current-version }} of ${{ steps.version-check.outputs.package-name }}. See CHANGELOG.md for details."
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          tag_name: v${{ steps.version-check.outputs.current-version }}
-          release_name: Release v${{ steps.version-check.outputs.current-version }}
-          body: |
-            🎉 New release of Perchance AI Prompt Library!
-            
-            **Version:** ${{ steps.version-check.outputs.current-version }}
-            **NPM Package:** https://www.npmjs.com/package/${{ steps.version-check.outputs.package-name }}
-            
-            ### Installation
-            ```bash
-            npm install -g ${{ steps.version-check.outputs.package-name }}
-            ```
-            
-            ### What's Changed
-            See the [CHANGELOG.md](https://github.com/Gzeu/perchance-ai-prompt-library/blob/main/CHANGELOG.md) for detailed changes.
-          draft: false
-          prerelease: false
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           
       - name: Notify success
         if: steps.version-check.outputs.should-publish == 'true'

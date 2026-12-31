@@ -1,12 +1,12 @@
 # Project Status
 
 **Project:** Perchance AI Prompt Library
-**Version:** 8.1.0
+**Version:** 8.2.0
 **Status:** Active development — local-first CLI, linter & MCP toolkit
 
 ---
 
-## v8.1.0 Highlights
+## v8.2.0 Highlights
 
 - **Real `.perchance` parser & linter** — stable diagnostic codes (E001–E008, W101–W109), line/column positions, fix hints, `--json` / `--strict` CI gates
 - **Formatter** — `perchance fmt` with deterministic 2-space indentation and `--check` mode

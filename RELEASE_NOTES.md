@@ -1,5 +1,13 @@
 # Release Notes
 
+## v8.2.0 — Perchance Check GitHub Action
+
+- Use `Gzeu/perchance-ai-prompt-library@v8.2.0` as a composite GitHub Action to lint `.perchance` files in CI without npm publishing
+- New `perchance-gen check-all [target]` command and `checkAllPerchance()` API (batch lint + format gate)
+- Publish workflow now supports OIDC Trusted Publishing when `NPM_TOKEN` is unset/placeholder
+
+---
+
 ## v8.1.0 — Local-first developer toolchain
 
 ### Added

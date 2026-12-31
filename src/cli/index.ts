@@ -6,6 +6,7 @@ import { createGeneratorWorkflow } from '../agent/workflows/create-generator.js'
 import { exportGenerator, previewRolls, analyzeRolls, packGenerator } from '../core/exporter.js';
 import { validatePerchance } from '../core/validator.js';
 import { lintPerchance, formatPerchance, diffPerchance } from '../core/perchance-parser.js';
+import { checkAllPerchance } from '../core/check-all.js';
 import { listTemplatesRegistry, readTemplate, initTemplate } from '../core/template-registry.js';
 
 const program = new Command();
@@ -13,7 +14,7 @@ const program = new Command();
 program
   .name('perchance-gen')
   .description('🎲 Perchance.ai Generator Toolkit — build, check, lint, test and preview .perchance generators locally')
-  .version('8.1.0');
+  .version('8.2.0');
 
 function handleError(error: unknown, context: string): void {
   console.error(`\n❌ Error in ${context}:`);
@@ -137,6 +138,40 @@ program
       if (!result.valid) process.exitCode = 1;
     } catch (error) {
       handleError(error, 'check command');
+    }
+  });
+
+// CHECK-ALL — batch lint/format gate for CI and the GitHub Action
+program
+  .command('check-all [target]')
+  .description('Lint every .perchance file in a file or directory (CI-ready)')
+  .option('--json', 'Output JSON')
+  .option('--strict', 'Treat warnings as failures')
+  .option('--format', 'Also check that files are formatted')
+  .option('--max-warnings <number>', 'Maximum allowed warnings per file')
+  .action((target = '.', opts) => {
+    try {
+      const result = checkAllPerchance(target, {
+        strict: Boolean(opts.strict),
+        format: Boolean(opts.format),
+        maxWarnings: opts.maxWarnings === undefined ? undefined : Number(opts.maxWarnings),
+      });
+      if (opts.json) {
+        console.log(JSON.stringify(result, null, 2));
+      } else {
+        for (const f of result.files) {
+          for (const d of f.diagnostics) {
+            console.log(`${d.severity.toUpperCase().padEnd(7)} ${d.code}  ${f.file}:${d.line}:${d.column}  ${d.message}`);
+          }
+          if (opts.format && !f.formatted) console.log(`FORMAT  ${f.file} needs formatting`);
+        }
+        console.log(`${result.ok ? '✅' : '❌'} ${result.summary.files} file(s), ` +
+          `${result.summary.errors} error(s), ${result.summary.warnings} warning(s), ` +
+          `${result.summary.unformatted} unformatted`);
+      }
+      if (!result.ok) process.exitCode = 1;
+    } catch (error) {
+      handleError(error, 'check-all command');
     }
   });
 

@@ -1,0 +1,60 @@
+name: 'Perchance Check'
+description: 'Lint and format-check .perchance generator files in CI — real syntax diagnostics with stable codes, no external services'
+author: 'Gzeu'
+branding:
+  icon: 'check-circle'
+  color: 'green'
+
+inputs:
+  path:
+    description: 'A .perchance file or a directory to scan recursively'
+    required: false
+    default: '.'
+  strict:
+    description: 'Treat warnings as failures ("true" or "false")'
+    required: false
+    default: 'false'
+  format:
+    description: 'Also require canonical formatting ("true" or "false")'
+    required: false
+    default: 'false'
+  max-warnings:
+    description: 'Maximum allowed warnings per file'
+    required: false
+    default: ''
+  node-version:
+    description: 'Node.js version used to run the checker'
+    required: false
+    default: '20.x'
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+
+    - name: Install checker dependencies
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: npm ci --prefer-offline --no-audit
+
+    - name: Build checker
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: npm run build
+
+    - name: Lint .perchance files
+      shell: bash
+      env:
+        TARGET: ${{ inputs.path }}
+        STRICT: ${{ inputs.strict }}
+        FORMAT: ${{ inputs.format }}
+        MAX_WARNINGS: ${{ inputs.max-warnings }}
+      run: |
+        ARGS=()
+        if [ "$STRICT" = "true" ]; then ARGS+=(--strict); fi
+        if [ "$FORMAT" = "true" ]; then ARGS+=(--format); fi
+        if [ -n "$MAX_WARNINGS" ]; then ARGS+=(--max-warnings "$MAX_WARNINGS"); fi
+        node "${{ github.action_path }}/dist/cli/index.js" check-all "$TARGET" "${ARGS[@]}"

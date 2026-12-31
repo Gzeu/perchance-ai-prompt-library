@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.2.0] — 2026-12-31
+
+### Added
+- `action.yml` — composite GitHub Action (`Perchance Check`) for linting/format-checking `.perchance` files in any repo
+- `perchance-gen check-all [target]` + `checkAllPerchance()` API for batch directory linting (`--strict`, `--format`, `--json`, `--max-warnings`)
+- `tests/unit/checkAll.test.ts` covering nested dirs, error/warning/format failures and single-file targets
+- `npm-publish.yml` OIDC Trusted Publisher fallback when `NPM_TOKEN` is a placeholder; idempotent release creation
+
+### Changed
+- CI dogfoods the new action on `templates/` (`strict` + `format`)
+- README documents the GitHub Action and related local-first tools
+
+---
+
 ## [8.1.0] — 2026-12-31
 
 ### Added
