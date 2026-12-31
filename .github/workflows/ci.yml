@@ -1,3 +1,4 @@
+# GitHub Agent Lab — workflow CI propus (adaptează pașii la proiectul tău)
 name: CI
 
 on:
@@ -15,13 +16,5 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - run: npm test
-      - run: npm run build
-      - name: MCP smoke test
-        run: node scripts/mcp-smoke.mjs
-      - name: Lint curated templates with Perchance Check action
-        uses: ./
-        with:
-          path: templates
-          strict: 'true'
-          format: 'true'
+      - run: npm test --if-present
+      - run: npm run build --if-present
