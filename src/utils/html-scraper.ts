@@ -4,11 +4,19 @@
  * Provides a DOM-like API without launching a full browser (Playwright).
  */
 
-import { JSDOM, VirtualConsole } from 'jsdom';
+import { createRequire } from 'module';
 import type { DOMWindow } from 'jsdom';
 import { getOrCompute, apiResponseCache } from './cache.js';
 import { fetchHtml } from './html-fetcher.js';
 import { extractGeneratorFromDocument, extractDescriptionFromDocument } from './dom-extractor.js';
+
+type VirtualConsole = InstanceType<(typeof import('jsdom'))['VirtualConsole']>;
+const nodeRequire = createRequire(import.meta.url);
+
+/** Lazy-load jsdom only when parsing HTML so CLI/MCP startup stays fast and Node-version-independent. */
+function loadJsdom(): typeof import('jsdom') {
+  return nodeRequire('jsdom') as typeof import('jsdom');
+}
 
 /**
  * Parse raw HTML into a JSDOM instance with the window and document exposed.
@@ -19,6 +27,7 @@ export function parseHtml(html: string, options?: {
   runScripts?: boolean;
   resources?: boolean;
 }): { window: DOMWindow; document: Document; virtualConsole: VirtualConsole } {
+  const { JSDOM, VirtualConsole } = loadJsdom();
   const virtualConsole = new VirtualConsole();
 
   const dom = new JSDOM(html, {

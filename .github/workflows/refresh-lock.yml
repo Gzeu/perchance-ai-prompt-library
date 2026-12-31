@@ -1,0 +1,16 @@
+name: Temporarily refresh lockfile
+on:
+  push:
+    branches: [lab/papl-v8.1]
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: lab/papl-v8.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20.x'
+      - run: npm audit fix --package-lock-only
+      - run: echo "LOCK_B64_START"; base64 -w0 package-lock.json; echo ""; echo "LOCK_B64_END"
