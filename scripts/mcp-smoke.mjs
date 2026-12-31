@@ -1,1 +1,77 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogTUNQIHNtb2tlIHRlc3Qg4oCUIHNwYXducyB0aGUgYnVpbHQgc3RkaW8gc2VydmVyIGFuZCBleGVyY2lzZXMgY29yZSB0b29scy4KICogUnVucyBpbiBDSSBhZnRlciBgbnBtIHJ1biBidWlsZGAuCiAqLwppbXBvcnQgeyBzcGF3biB9IGZyb20gJ2NoaWxkX3Byb2Nlc3MnOwppbXBvcnQgcGF0aCBmcm9tICdwYXRoJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ3VybCc7Cgpjb25zdCByb290ID0gcGF0aC5yZXNvbHZlKHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAnLi4nKTsKY29uc3Qgc2VydmVyUGF0aCA9IHBhdGguam9pbihyb290LCAnZGlzdCcsICdtY3AnLCAnc2VydmVyLmpzJyk7CmNvbnN0IGNoaWxkID0gc3Bhd24ocHJvY2Vzcy5leGVjUGF0aCwgW3NlcnZlclBhdGhdLCB7IHN0ZGlvOiBbJ3BpcGUnLCAncGlwZScsICdwaXBlJ10gfSk7CgpsZXQgYnVmZmVyID0gJyc7CmNvbnN0IHBlbmRpbmcgPSBuZXcgTWFwKCk7CmxldCBuZXh0SWQgPSAxOwpjaGlsZC5zdGRvdXQuc2V0RW5jb2RpbmcoJ3V0ZjgnKTsKY2hpbGQuc3Rkb3V0Lm9uKCdkYXRhJywgKGNodW5rKSA9PiB7CiAgYnVmZmVyICs9IGNodW5rOwogIGxldCBpZHg7CiAgd2hpbGUgKChpZHggPSBidWZmZXIuaW5kZXhPZignXG4nKSkgIT09IC0xKSB7CiAgICBjb25zdCBsaW5lID0gYnVmZmVyLnNsaWNlKDAsIGlkeCkudHJpbSgpOwogICAgYnVmZmVyID0gYnVmZmVyLnNsaWNlKGlkeCArIDEpOwogICAgaWYgKCFsaW5lKSBjb250aW51ZTsKICAgIHRyeSB7CiAgICAgIGNvbnN0IG1zZyA9IEpTT04ucGFyc2UobGluZSk7CiAgICAgIGlmIChtc2cuaWQgJiYgcGVuZGluZy5oYXMobXNnLmlkKSkgewogICAgICAgIGNvbnN0IHsgcmVzb2x2ZSwgcmVqZWN0IH0gPSBwZW5kaW5nLmdldChtc2cuaWQpOwogICAgICAgIHBlbmRpbmcuZGVsZXRlKG1zZy5pZCk7CiAgICAgICAgbXNnLmVycm9yID8gcmVqZWN0KG5ldyBFcnJvcihKU09OLnN0cmluZ2lmeShtc2cuZXJyb3IpKSkgOiByZXNvbHZlKG1zZy5yZXN1bHQpOwogICAgICB9CiAgICB9IGNhdGNoIHsgLyogaWdub3JlIG5vbi1KU09OIGxpbmVzICovIH0KICB9Cn0pOwoKZnVuY3Rpb24gcnBjKG1ldGhvZCwgcGFyYW1zID0ge30pIHsKICBjb25zdCBpZCA9IG5leHRJZCsrOwogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBwZW5kaW5nLnNldChpZCwgeyByZXNvbHZlLCByZWplY3QgfSk7CiAgICBjaGlsZC5zdGRpbi53cml0ZShKU09OLnN0cmluZ2lmeSh7IGpzb25ycGM6ICcyLjAnLCBpZCwgbWV0aG9kLCBwYXJhbXMgfSkgKyAnXG4nKTsKICB9KTsKfQoKZnVuY3Rpb24gYXNzZXJ0KGNvbmQsIG1lc3NhZ2UpIHsKICBpZiAoIWNvbmQpIHRocm93IG5ldyBFcnJvcihtZXNzYWdlKTsKfQoKdHJ5IHsKICBhd2FpdCBycGMoJ2luaXRpYWxpemUnLCB7CiAgICBwcm90b2NvbFZlcnNpb246ICcyMDI0LTExLTA1JywKICAgIGNhcGFiaWxpdGllczoge30sCiAgICBjbGllbnRJbmZvOiB7IG5hbWU6ICdtY3Atc21va2UnLCB2ZXJzaW9uOiAnMS4wLjAnIH0sCiAgfSk7CiAgY29uc3QgbGlzdCA9IGF3YWl0IHJwYygndG9vbHMvbGlzdCcpOwogIGNvbnN0IG5hbWVzID0gbGlzdC50b29scy5tYXAodCA9PiB0Lm5hbWUpOwogIGFzc2VydChuYW1lcy5sZW5ndGggPj0gMTQsIGBFeHBlY3RlZCA+PSAxNCBNQ1AgdG9vbHMsIGdvdCAke25hbWVzLmxlbmd0aH1gKTsKICBmb3IgKGNvbnN0IHJlcXVpcmVkIG9mIFsndmFsaWRhdGVfc3ludGF4JywgJ2Zvcm1hdF9wZXJjaGFuY2UnLCAnZGlmZl9wZXJjaGFuY2UnLCAnZ2VuZXJhdGVfcGVyY2hhbmNlJywgJ3NjcmFwZV9nZW5lcmF0b3InXSkgewogICAgYXNzZXJ0KG5hbWVzLmluY2x1ZGVzKHJlcXVpcmVkKSwgYE1pc3NpbmcgTUNQIHRvb2w6ICR7cmVxdWlyZWR9YCk7CiAgfQoKICBjb25zdCB2YWxpZENvZGUgPSAnb3V0cHV0XG4gIFtncmVldGluZ10sIHRyYXZlbGxlciFcbmdyZWV0aW5nXG4gIEhlbGxvXjJcbiAgR3JlZXRpbmdzXG4nOwogIGNvbnN0IGJhZENvZGUgPSAnb3V0cHV0XG4gIFt1bmNsb3NlZFxuJzsKICBjb25zdCB2R29vZCA9IEpTT04ucGFyc2UoKGF3YWl0IHJwYygndG9vbHMvY2FsbCcsIHsgbmFtZTogJ3ZhbGlkYXRlX3N5bnRheCcsIGFyZ3VtZW50czogeyBjb2RlOiB2YWxpZENvZGUgfSB9KSkuY29udGVudFswXS50ZXh0KTsKICBhc3NlcnQodkdvb2QudmFsaWQgPT09IHRydWUsICd2YWxpZGF0ZV9zeW50YXggcmVqZWN0ZWQgYSB2YWxpZCBnZW5lcmF0b3InKTsKICBjb25zdCB2QmFkID0gSlNPTi5wYXJzZSgoYXdhaXQgcnBjKCd0b29scy9jYWxsJywgeyBuYW1lOiAndmFsaWRhdGVfc3ludGF4JywgYXJndW1lbnRzOiB7IGNvZGU6IGJhZENvZGUgfSB9KSkuY29udGVudFswXS50ZXh0KTsKICBhc3NlcnQodkJhZC52YWxpZCA9PT0gZmFsc2UgJiYgdkJhZC5lcnJvcnMuc29tZShlID0+IGUuY29kZSA9PT0gJ0UwMDEnKSwgJ3ZhbGlkYXRlX3N5bnRheCBtaXNzZWQgRTAwMScpOwoKICBjb25zdCBmbXQgPSBKU09OLnBhcnNlKChhd2FpdCBycGMoJ3Rvb2xzL2NhbGwnLCB7IG5hbWU6ICdmb3JtYXRfcGVyY2hhbmNlJywgYXJndW1lbnRzOiB7IGNvZGU6ICdvdXRwdXRcbiAgICBoaSAgXG4nIH0gfSkpLmNvbnRlbnRbMF0udGV4dCk7CiAgYXNzZXJ0KGZtdC5jb2RlID09PSAnb3V0cHV0XG4gIGhpXG4nICYmIGZtdC5jaGFuZ2VkID09PSB0cnVlLCAnZm9ybWF0X3BlcmNoYW5jZSByZXR1cm5lZCB1bmV4cGVjdGVkIG91dHB1dCcpOwoKICBjb25zdCBkaWZmID0gSlNPTi5wYXJzZSgoYXdhaXQgcnBjKCd0b29scy9jYWxsJywgeyBuYW1lOiAnZGlmZl9wZXJjaGFuY2UnLCBhcmd1bWVudHM6IHsgYmVmb3JlOiB2YWxpZENvZGUsIGFmdGVyOiB2YWxpZENvZGUgKyAnXG5leHRyYVxuICBvbmVcbicgfSB9KSkuY29udGVudFswXS50ZXh0KTsKICBhc3NlcnQoZGlmZi5hZGRlZExpc3RzLmluY2x1ZGVzKCdleHRyYScpLCAnZGlmZl9wZXJjaGFuY2UgbWlzc2VkIGFkZGVkIGxpc3QnKTsKCiAgY29uc29sZS5sb2coYOKchSBNQ1Agc21va2UgcGFzc2VkOiAke25hbWVzLmxlbmd0aH0gdG9vbHMsIHZhbGlkYXRlL2Zvcm1hdC9kaWZmIE9LYCk7Cn0gZmluYWxseSB7CiAgY2hpbGQua2lsbCgpOwp9Cg==
+#!/usr/bin/env node
+/**
+ * MCP smoke test — spawns the built stdio server and exercises core tools.
+ * Runs in CI after `npm run build`.
+ */
+import { spawn } from 'child_process';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const serverPath = path.join(root, 'dist', 'mcp', 'server.js');
+const child = spawn(process.execPath, [serverPath], { stdio: ['pipe', 'pipe', 'pipe'] });
+
+let buffer = '';
+const pending = new Map();
+let nextId = 1;
+child.stdout.setEncoding('utf8');
+child.stdout.on('data', (chunk) => {
+  buffer += chunk;
+  let idx;
+  while ((idx = buffer.indexOf('\n')) !== -1) {
+    const line = buffer.slice(0, idx).trim();
+    buffer = buffer.slice(idx + 1);
+    if (!line) continue;
+    try {
+      const msg = JSON.parse(line);
+      if (msg.id && pending.has(msg.id)) {
+        const { resolve, reject } = pending.get(msg.id);
+        pending.delete(msg.id);
+        msg.error ? reject(new Error(JSON.stringify(msg.error))) : resolve(msg.result);
+      }
+    } catch { /* ignore non-JSON lines */ }
+  }
+});
+
+function rpc(method, params = {}) {
+  const id = nextId++;
+  return new Promise((resolve, reject) => {
+    pending.set(id, { resolve, reject });
+    child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id, method, params }) + '\n');
+  });
+}
+
+function assert(cond, message) {
+  if (!cond) throw new Error(message);
+}
+
+try {
+  await rpc('initialize', {
+    protocolVersion: '2024-11-05',
+    capabilities: {},
+    clientInfo: { name: 'mcp-smoke', version: '1.0.0' },
+  });
+  const list = await rpc('tools/list');
+  const names = list.tools.map(t => t.name);
+  assert(names.length >= 14, `Expected >= 14 MCP tools, got ${names.length}`);
+  for (const required of ['validate_syntax', 'format_perchance', 'diff_perchance', 'generate_perchance', 'scrape_generator']) {
+    assert(names.includes(required), `Missing MCP tool: ${required}`);
+  }
+
+  const validCode = 'output\n  [greeting], traveller!\ngreeting\n  Hello^2\n  Greetings\n';
+  const badCode = 'output\n  [unclosed\n';
+  const vGood = JSON.parse((await rpc('tools/call', { name: 'validate_syntax', arguments: { code: validCode } })).content[0].text);
+  assert(vGood.valid === true, 'validate_syntax rejected a valid generator');
+  const vBad = JSON.parse((await rpc('tools/call', { name: 'validate_syntax', arguments: { code: badCode } })).content[0].text);
+  assert(vBad.valid === false && vBad.errors.some(e => e.code === 'E001'), 'validate_syntax missed E001');
+
+  const fmt = JSON.parse((await rpc('tools/call', { name: 'format_perchance', arguments: { code: 'output\n    hi  \n' } })).content[0].text);
+  assert(fmt.code === 'output\n  hi\n' && fmt.changed === true, 'format_perchance returned unexpected output');
+
+  const diff = JSON.parse((await rpc('tools/call', { name: 'diff_perchance', arguments: { before: validCode, after: validCode + '\nextra\n  one\n' } })).content[0].text);
+  assert(diff.addedLists.includes('extra'), 'diff_perchance missed added list');
+
+  console.log(`✅ MCP smoke passed: ${names.length} tools, validate/format/diff OK`);
+} finally {
+  child.kill();
+}

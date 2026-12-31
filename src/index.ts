@@ -1,1 +1,35 @@
-Ly8gc3JjL2luZGV4LnRzIOKAlCBQZXJjaGFuY2UgQUkgVG9vbGtpdCBwdWJsaWMgQVBJCgpleHBvcnQgeyB2YWxpZGF0ZVBlcmNoYW5jZSB9IGZyb20gJy4vY29yZS92YWxpZGF0b3IuanMnOwpleHBvcnQgewogIHBhcnNlUGVyY2hhbmNlLCBsaW50UGVyY2hhbmNlLCBmb3JtYXRQZXJjaGFuY2UsIGRpZmZQZXJjaGFuY2UsCiAgdHlwZSBEaWFnbm9zdGljLCB0eXBlIFBlcmNoYW5jZU5vZGUsIHR5cGUgUGVyY2hhbmNlU3RhdHMsCiAgdHlwZSBQYXJzZVJlc3VsdCwgdHlwZSBMaW50UmVzdWx0LCB0eXBlIEZvcm1hdFJlc3VsdCwgdHlwZSBEaWZmUmVzdWx0LAp9IGZyb20gJy4vY29yZS9wZXJjaGFuY2UtcGFyc2VyLmpzJzsKZXhwb3J0IHsgcHJldmlld1JvbGxzLCBhbmFseXplUm9sbHMsIGV4cG9ydEdlbmVyYXRvciwgcGFja0dlbmVyYXRvciB9IGZyb20gJy4vY29yZS9leHBvcnRlci5qcyc7CmV4cG9ydCB7IGxpc3RUZW1wbGF0ZXNSZWdpc3RyeSwgZ2V0VGVtcGxhdGVFbnRyeSwgcmVhZFRlbXBsYXRlLCBpbml0VGVtcGxhdGUgfSBmcm9tICcuL2NvcmUvdGVtcGxhdGUtcmVnaXN0cnkuanMnOwpleHBvcnQgdHlwZSAqIGZyb20gJy4vdHlwZXMvcGVyY2hhbmNlLmpzJzsKCi8vIFNjcmFwaW5nIEFQSSDigJQgbGlnaHR3ZWlnaHQganNkb20tYmFzZWQgZ2VuZXJhdG9yIHNjcmFwaW5nCmV4cG9ydCB7CiAgc2NyYXBlR2VuZXJhdG9yLAogIHNjcmFwZUdlbmVyYXRvcldpdGhKc2RvbSwKICBzY3JhcGVHZW5lcmF0b3JXaXRoUGxheXdyaWdodCwKICBzY3JhcGVNdWx0aXBsZSwKICB0eXBlIFNjcmFwZWRHZW5lcmF0b3IsCn0gZnJvbSAnLi9wbGF5d3JpZ2h0L3NjcmFwZXIuanMnOwpleHBvcnQgewogIGZldGNoSHRtbCwKICBwYXJzZUh0bWwsCiAgZmV0Y2hBbmRQYXJzZUh0bWwsCiAgZmV0Y2hQZXJjaGFuY2VHZW5lcmF0b3JIdG1sLAogIGZldGNoQW5kUGFyc2VQZXJjaGFuY2VHZW5lcmF0b3IsCiAgZXh0cmFjdEdlbmVyYXRvck5hbWVGcm9tVXJsLAogIGV4dHJhY3RHZW5lcmF0b3JGcm9tRG9jdW1lbnQsCiAgZXh0cmFjdERlc2NyaXB0aW9uRnJvbURvY3VtZW50LAp9IGZyb20gJy4vdXRpbHMvaHRtbC1zY3JhcGVyLmpzJzsKCi8vIFBlcmNoYW5jZS1uYXRpdmUgZ2VuZXJhdGlvbiAobm8gZXh0ZXJuYWwgQUkpCmV4cG9ydCB7IFRlbXBsYXRlTGlicmFyeSwgaW1wcm92ZUdlbmVyYXRvckxvY2FsbHkgfSBmcm9tICcuL2FnZW50L3RlbXBsYXRlLWxpYnJhcnkuanMnOwoKZXhwb3J0IGNvbnN0IFZFUlNJT04gPSAnOC4xLjAnOwo=
+// src/index.ts — Perchance AI Toolkit public API
+
+export { validatePerchance } from './core/validator.js';
+export {
+  parsePerchance, lintPerchance, formatPerchance, diffPerchance,
+  type Diagnostic, type PerchanceNode, type PerchanceStats,
+  type ParseResult, type LintResult, type FormatResult, type DiffResult,
+} from './core/perchance-parser.js';
+export { previewRolls, analyzeRolls, exportGenerator, packGenerator } from './core/exporter.js';
+export { listTemplatesRegistry, getTemplateEntry, readTemplate, initTemplate } from './core/template-registry.js';
+export type * from './types/perchance.js';
+
+// Scraping API — lightweight jsdom-based generator scraping
+export {
+  scrapeGenerator,
+  scrapeGeneratorWithJsdom,
+  scrapeGeneratorWithPlaywright,
+  scrapeMultiple,
+  type ScrapedGenerator,
+} from './playwright/scraper.js';
+export {
+  fetchHtml,
+  parseHtml,
+  fetchAndParseHtml,
+  fetchPerchanceGeneratorHtml,
+  fetchAndParsePerchanceGenerator,
+  extractGeneratorNameFromUrl,
+  extractGeneratorFromDocument,
+  extractDescriptionFromDocument,
+} from './utils/html-scraper.js';
+
+// Perchance-native generation (no external AI)
+export { TemplateLibrary, improveGeneratorLocally } from './agent/template-library.js';
+
+export const VERSION = '8.1.0';

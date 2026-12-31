@@ -1,1 +1,27 @@
-JG1ldGEKICB0aXRsZSA9IERpYWxvZ3VlIExpbmUKICBkZXNjcmlwdGlvbiA9IFNob3J0IGxpbmVzIG9mIGRpYWxvZ3VlIHdpdGggc3BlYWtlciBhdHRpdHVkZS4KICB0YWdzID0gZGlhbG9ndWUsIHdyaXRpbmcKCm91dHB1dAogICJbbGluZV0iIFtiZWF0XQoKbGluZQogIFlvdSB7a25vd3xyZW1lbWJlcn0gd2hhdCB5b3UgcHJvbWlzZWQuCiAgSSBuZXZlciBzYWlkIGl0IHdvdWxkIGJlIHtlYXN5fHNhZmV9LgogIHtXYWl0fFN0b3B9IOKAlCBkaWQgeW91IGhlYXIgdGhhdD9eMgogIFRoYXQgaXMgbm90IHRoZSBbdGhpbmddIEkgb3JkZXJlZC4KCnRoaW5nCiAgcGFja2FnZQogIG5hbWUKICBsZXR0ZXJeMgogIGJsYWRlCgpiZWF0CiAgW3RvbmUgPSB7cXVpZXRseXxiaXR0ZXJseXx3aXRoIGEgc21pbGV9XSwgdGhlbiB7Z2xhbmNlcyBhd2F5fGRvZXMgbm90IGJsaW5rfQoKdG9uZQogIHF1aWV0bHkKICBiaXR0ZXJseQogIHdpdGggYSBzbWlsZQo=
+$meta
+  title = Dialogue Line
+  description = Short lines of dialogue with speaker attitude.
+  tags = dialogue, writing
+
+output
+  "[line]" [beat]
+
+line
+  You {know|remember} what you promised.
+  I never said it would be {easy|safe}.
+  {Wait|Stop} — did you hear that?^2
+  That is not the [thing] I ordered.
+
+thing
+  package
+  name
+  letter^2
+  blade
+
+beat
+  [tone = {quietly|bitterly|with a smile}], then {glances away|does not blink}
+
+tone
+  quietly
+  bitterly
+  with a smile

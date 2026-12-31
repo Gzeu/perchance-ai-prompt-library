@@ -1,1 +1,61 @@
-LyoqCiAqIFBlcmNoYW5jZSBzeW50YXggdmFsaWRhdG9yIOKAlCBiYWNrd2FyZHMtY29tcGF0aWJsZSBmYWNhZGUgb3ZlciB0aGUgcmVhbCBwYXJzZXIuCiAqCiAqIE5ldyBjb2RlIHNob3VsZCB1c2UgYGxpbnRQZXJjaGFuY2VgIC8gYHBhcnNlUGVyY2hhbmNlYCBmcm9tCiAqIGAuL3BlcmNoYW5jZS1wYXJzZXIuanNgIGZvciBzdGFibGUgZGlhZ25vc3RpYyBjb2RlcyBhbmQgaGludHMuCiAqLwoKaW1wb3J0IHsgcGFyc2VQZXJjaGFuY2UsIHR5cGUgRGlhZ25vc3RpYyB9IGZyb20gJy4vcGVyY2hhbmNlLXBhcnNlci5qcyc7CgpleHBvcnQgaW50ZXJmYWNlIFZhbGlkYXRpb25FcnJvciB7CiAgbGluZTogbnVtYmVyOwogIG1lc3NhZ2U6IHN0cmluZzsKICBjb2RlOiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgVmFsaWRhdGlvbldhcm5pbmcgewogIGxpbmU6IG51bWJlcjsKICBtZXNzYWdlOiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgR2VuZXJhdG9yU3RhdHMgewogIGxpc3RDb3VudDogbnVtYmVyOwogIHRvdGFsSXRlbXM6IG51bWJlcjsKICBoYXNPdXRwdXQ6IGJvb2xlYW47CiAgaGFzV2VpZ2h0ZWQ6IGJvb2xlYW47CiAgaGFzTmVzdGVkOiBib29sZWFuOwogIGhhc0ltcG9ydHM6IGJvb2xlYW47Cn0KCmV4cG9ydCBpbnRlcmZhY2UgVmFsaWRhdGlvblJlc3VsdCB7CiAgdmFsaWQ6IGJvb2xlYW47CiAgZXJyb3JzOiBWYWxpZGF0aW9uRXJyb3JbXTsKICB3YXJuaW5nczogVmFsaWRhdGlvbldhcm5pbmdbXTsKICBzdGF0czogR2VuZXJhdG9yU3RhdHM7Cn0KCmZ1bmN0aW9uIHdpdGhDb2RlKGQ6IERpYWdub3N0aWMpOiBWYWxpZGF0aW9uRXJyb3IgewogIHJldHVybiB7IGxpbmU6IGQubGluZSwgY29kZTogZC5jb2RlLCBtZXNzYWdlOiBgWyR7ZC5jb2RlfV0gJHtkLm1lc3NhZ2V9YCB9Owp9CgpleHBvcnQgZnVuY3Rpb24gdmFsaWRhdGVQZXJjaGFuY2UoY29kZTogc3RyaW5nKTogVmFsaWRhdGlvblJlc3VsdCB7CiAgY29uc3QgeyBkaWFnbm9zdGljcywgc3RhdHMgfSA9IHBhcnNlUGVyY2hhbmNlKGNvZGUpOwogIGNvbnN0IGVycm9ycyA9IGRpYWdub3N0aWNzLmZpbHRlcihkID0+IGQuc2V2ZXJpdHkgPT09ICdlcnJvcicpLm1hcCh3aXRoQ29kZSk7CiAgY29uc3Qgd2FybmluZ3MgPSBkaWFnbm9zdGljcy5maWx0ZXIoZCA9PiBkLnNldmVyaXR5ID09PSAnd2FybmluZycpLm1hcChkID0+ICh7CiAgICBsaW5lOiBkLmxpbmUsCiAgICBtZXNzYWdlOiBgWyR7ZC5jb2RlfV0gJHtkLm1lc3NhZ2V9YCwKICB9KSk7CiAgcmV0dXJuIHsKICAgIHZhbGlkOiBlcnJvcnMubGVuZ3RoID09PSAwLAogICAgZXJyb3JzLAogICAgd2FybmluZ3MsCiAgICBzdGF0czogewogICAgICBsaXN0Q291bnQ6IHN0YXRzLmxpc3RDb3VudCwKICAgICAgdG90YWxJdGVtczogc3RhdHMudG90YWxJdGVtcywKICAgICAgaGFzT3V0cHV0OiBzdGF0cy5oYXNPdXRwdXQsCiAgICAgIGhhc1dlaWdodGVkOiBzdGF0cy5oYXNXZWlnaHRlZCwKICAgICAgaGFzTmVzdGVkOiBzdGF0cy5oYXNOZXN0ZWQsCiAgICAgIGhhc0ltcG9ydHM6IHN0YXRzLmhhc0ltcG9ydHMsCiAgICB9LAogIH07Cn0K
+/**
+ * Perchance syntax validator — backwards-compatible facade over the real parser.
+ *
+ * New code should use `lintPerchance` / `parsePerchance` from
+ * `./perchance-parser.js` for stable diagnostic codes and hints.
+ */
+
+import { parsePerchance, type Diagnostic } from './perchance-parser.js';
+
+export interface ValidationError {
+  line: number;
+  message: string;
+  code: string;
+}
+
+export interface ValidationWarning {
+  line: number;
+  message: string;
+}
+
+export interface GeneratorStats {
+  listCount: number;
+  totalItems: number;
+  hasOutput: boolean;
+  hasWeighted: boolean;
+  hasNested: boolean;
+  hasImports: boolean;
+}
+
+export interface ValidationResult {
+  valid: boolean;
+  errors: ValidationError[];
+  warnings: ValidationWarning[];
+  stats: GeneratorStats;
+}
+
+function withCode(d: Diagnostic): ValidationError {
+  return { line: d.line, code: d.code, message: `[${d.code}] ${d.message}` };
+}
+
+export function validatePerchance(code: string): ValidationResult {
+  const { diagnostics, stats } = parsePerchance(code);
+  const errors = diagnostics.filter(d => d.severity === 'error').map(withCode);
+  const warnings = diagnostics.filter(d => d.severity === 'warning').map(d => ({
+    line: d.line,
+    message: `[${d.code}] ${d.message}`,
+  }));
+  return {
+    valid: errors.length === 0,
+    errors,
+    warnings,
+    stats: {
+      listCount: stats.listCount,
+      totalItems: stats.totalItems,
+      hasOutput: stats.hasOutput,
+      hasWeighted: stats.hasWeighted,
+      hasNested: stats.hasNested,
+      hasImports: stats.hasImports,
+    },
+  };
+}

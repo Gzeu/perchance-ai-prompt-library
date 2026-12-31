@@ -1,1 +1,25 @@
-JG1ldGEKICB0aXRsZSA9IFZpbGxhZ2UgTmFtZXMKICBkZXNjcmlwdGlvbiA9IEdlbmVyYXRlIGNvbmNpc2Ugc2V0dGxlbWVudCBuYW1lcyBmb3IgbWFwcyBhbmQgd29ybGRidWlsZGluZy4KICB0YWdzID0gbmFtZXMsIHdvcmxkYnVpbGRpbmcKCm91dHB1dAogIHtQb3J0fFVwcGVyfExpdHRsZX0gW3Jvb3RdW2VuZGluZ10KCnJvb3QKICBBc2gKICBCcmFtYmxlXjIKICBEdW4KICBFbGRlcgogIEdvcnNlCiAgTWlsbAogIFN0b25lXjIKICBUaGlzdGxlCgplbmRpbmcKICBmb3JkCiAgaGF2ZW5eMgogIGZpZWxkCiAgd2ljawogIGJyaWRnZQogIGhvbGxvd14yCg==
+$meta
+  title = Village Names
+  description = Generate concise settlement names for maps and worldbuilding.
+  tags = names, worldbuilding
+
+output
+  {Port|Upper|Little} [root][ending]
+
+root
+  Ash
+  Bramble^2
+  Dun
+  Elder
+  Gorse
+  Mill
+  Stone^2
+  Thistle
+
+ending
+  ford
+  haven^2
+  field
+  wick
+  bridge
+  hollow^2

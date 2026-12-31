@@ -1,1 +1,140 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGl0LCBleHBlY3QgfSBmcm9tICdAamVzdC9nbG9iYWxzJzsKaW1wb3J0IHsKICBwYXJzZVBlcmNoYW5jZSwgbGludFBlcmNoYW5jZSwgZm9ybWF0UGVyY2hhbmNlLCBkaWZmUGVyY2hhbmNlLAp9IGZyb20gJy4uLy4uL3NyYy9jb3JlL3BlcmNoYW5jZS1wYXJzZXIuanMnOwppbXBvcnQgeyBwcmV2aWV3Um9sbHMsIGFuYWx5emVSb2xscyB9IGZyb20gJy4uLy4uL3NyYy9jb3JlL2V4cG9ydGVyLmpzJzsKCmRlc2NyaWJlKCdwZXJjaGFuY2UtcGFyc2VyIOKAlCByZWFsIC5wZXJjaGFuY2UgbGludGluZycsICgpID0+IHsKICBjb25zdCBnb29kID0gYCRtZXRhCiAgdGl0bGUgPSBUYXJ0YW4gV2Vhc2VsCiAgdGFncyA9IGZhbnRhc3ksIG5hbWVzCgpvdXRwdXQKICB7VGhlfFllIE9sZGV9IFtwcmVmaXhdW3N1ZmZpeF0g4oCUIFttb29kXQoKcHJlZml4CiAgR2lsZGVkXjIKICBSdXN0eQoKc3VmZml4CiAgR3JpZmZpbl4zCiAgQW5jaG9yCgptb29kCiAgb2YgdGhlIHt3YW5kZXJpbmd8d2Vhcnl9IHRyYXZlbGxlcgpgOwoKICBpdCgnYWNjZXB0cyBhIHdlbGwtZm9ybWVkIGdlbmVyYXRvciB3aXRoICRtZXRhLCBvZGRzIGFuZCBhbHRlcm5hdGlvbnMnLCAoKSA9PiB7CiAgICBjb25zdCByID0gbGludFBlcmNoYW5jZShnb29kKTsKICAgIGV4cGVjdChyLnZhbGlkKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHIuZGlhZ25vc3RpY3MpLnRvSGF2ZUxlbmd0aCgwKTsKICAgIGV4cGVjdChyLnN0YXRzLmhhc091dHB1dCkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChyLnN0YXRzLmhhc1dlaWdodGVkKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHIuc3RhdHMubWV0YUtleXMpLnRvQmVHcmVhdGVyVGhhbigwKTsKICB9KTsKCiAgaXQoJ2RldGVjdHMgYW4gdW5jbG9zZWQgWyBibG9jayAoRTAwMSknLCAoKSA9PiB7CiAgICBjb25zdCByID0gbGludFBlcmNoYW5jZSgnb3V0cHV0XG4gIFttaXNzaW5nID0gMScpOwogICAgZXhwZWN0KHIuZXJyb3JzLnNvbWUoZCA9PiBkLmNvZGUgPT09ICdFMDAxJykpLnRvQmUodHJ1ZSk7CiAgfSk7CgogIGl0KCdkZXRlY3RzIHVuYmFsYW5jZWQgaW5saW5lIGFsdGVybmF0aW9uIChFMDAyKScsICgpID0+IHsKICAgIGNvbnN0IHIgPSBsaW50UGVyY2hhbmNlKCdvdXRwdXRcbiAge29uZXx0d28nKTsKICAgIGV4cGVjdChyLmVycm9ycy5zb21lKGQgPT4gZC5jb2RlID09PSAnRTAwMicpKS50b0JlKHRydWUpOwogIH0pOwoKICBpdCgnZGV0ZWN0cyBlbXB0eSBsaXN0cyAoRTAwNiknLCAoKSA9PiB7CiAgICBjb25zdCByID0gbGludFBlcmNoYW5jZSgnb3V0cHV0XG4gIGhpXG5lbXB0eUxpc3Rcbm90aGVyXG4gIGl0ZW0nKTsKICAgIGV4cGVjdChyLmVycm9ycy5zb21lKGQgPT4gZC5jb2RlID09PSAnRTAwNicgJiYgZC5tZXNzYWdlLmluY2x1ZGVzKCdlbXB0eUxpc3QnKSkpLnRvQmUodHJ1ZSk7CiAgfSk7CgogIGl0KCdkZXRlY3RzIG1peGVkIHRhYnMgYW5kIHNwYWNlcyAoRTAwNCknLCAoKSA9PiB7CiAgICBjb25zdCByID0gbGludFBlcmNoYW5jZSgnb3V0cHV0XG4gIG9uZVxuXHR0d28nKTsKICAgIGV4cGVjdChyLmVycm9ycy5zb21lKGQgPT4gZC5jb2RlID09PSAnRTAwNCcpKS50b0JlKHRydWUpOwogIH0pOwoKICBpdCgnZGV0ZWN0cyBvZGRzIHdpdGhvdXQgYSB3ZWlnaHQgKEUwMDcpJywgKCkgPT4gewogICAgY29uc3QgciA9IGxpbnRQZXJjaGFuY2UoJ291dHB1dFxuICBpdGVtIF4nKTsKICAgIGV4cGVjdChyLmVycm9ycy5zb21lKGQgPT4gZC5jb2RlID09PSAnRTAwNycpKS50b0JlKHRydWUpOwogIH0pOwoKICBpdCgnd2FybnMgb24gdW5kZWZpbmVkIFtyZWZlcmVuY2VzXSAoVzEwMiknLCAoKSA9PiB7CiAgICBjb25zdCByID0gbGludFBlcmNoYW5jZSgnb3V0cHV0XG4gIFtnaG9zdF1cbnJlYWxcbiAgdGhpbmcnKTsKICAgIGV4cGVjdChyLndhcm5pbmdzLnNvbWUoZCA9PiBkLmNvZGUgPT09ICdXMTAyJyAmJiBkLm1lc3NhZ2UuaW5jbHVkZXMoJ2dob3N0JykpKS50b0JlKHRydWUpOwogIH0pOwoKICBpdCgnd2FybnMgb24gYXNzaWdubWVudCBpbnNpZGUgaWYgY29uZGl0aW9uIChXMTA2KScsICgpID0+IHsKICAgIGNvbnN0IHIgPSBsaW50UGVyY2hhbmNlKCdvdXRwdXRcbiAgW2lmICh4ID0gMikgeyJhIn0gZWxzZSB7ImIifV0nKTsKICAgIGV4cGVjdChyLndhcm5pbmdzLnNvbWUoZCA9PiBkLmNvZGUgPT09ICdXMTA2JykpLnRvQmUodHJ1ZSk7CiAgfSk7CgogIGl0KCdyZXNwZWN0cyBzdHJpY3QgbW9kZSBhbmQgbWF4V2FybmluZ3MnLCAoKSA9PiB7CiAgICBjb25zdCBjb2RlID0gJ291dHB1dFxuICBoaSAgICc7CiAgICBleHBlY3QobGludFBlcmNoYW5jZShjb2RlKS52YWxpZCkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChsaW50UGVyY2hhbmNlKGNvZGUsIHsgc3RyaWN0OiB0cnVlIH0pLnZhbGlkKS50b0JlKGZhbHNlKTsKICAgIGV4cGVjdChsaW50UGVyY2hhbmNlKGNvZGUsIHsgbWF4V2FybmluZ3M6IDAgfSkudmFsaWQpLnRvQmUoZmFsc2UpOwogIH0pOwoKICBpdCgnZXhwb3NlcyBzdHJ1Y3R1cmFsIG5vZGVzIGFuZCBwYXJzZSBzdGF0cycsICgpID0+IHsKICAgIGNvbnN0IHIgPSBwYXJzZVBlcmNoYW5jZShnb29kKTsKICAgIGV4cGVjdChyLm5vZGVzLnNvbWUobiA9PiBuLm5hbWUgPT09ICdvdXRwdXQnKSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChyLnJlZmVyZW5jZXMpLnRvQ29udGFpbigncHJlZml4Jyk7CiAgfSk7Cn0pOwoKZGVzY3JpYmUoJ2Zvcm1hdFBlcmNoYW5jZScsICgpID0+IHsKICBpdCgnbm9ybWFsaXplcyBpbmRlbnRhdGlvbiwgQ1JMRiwgdHJhaWxpbmcgd2hpdGVzcGFjZSBhbmQgaXMgaWRlbXBvdGVudCcsICgpID0+IHsKICAgIGNvbnN0IGRpcnR5ID0gJ291dHB1dFxyXG4gICAgW2dyZWV0aW5nXSAgIFxyXG5cclxuZ3JlZXRpbmdcclxuICBoZWxsbyAgIFxyXG4nOwogICAgY29uc3QgZmlyc3QgPSBmb3JtYXRQZXJjaGFuY2UoZGlydHkpOwogICAgZXhwZWN0KGZpcnN0LmNoYW5nZWQpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoZmlyc3QuY29kZSkubm90LnRvQ29udGFpbignXHInKTsKICAgIGV4cGVjdChmaXJzdC5jb2RlKS5ub3QudG9NYXRjaCgvWyBcdF0rJC9tKTsKICAgIGV4cGVjdChmb3JtYXRQZXJjaGFuY2UoZmlyc3QuY29kZSkuY2hhbmdlZCkudG9CZShmYWxzZSk7CiAgICBleHBlY3QobGludFBlcmNoYW5jZShmaXJzdC5jb2RlKS52YWxpZCkudG9CZSh0cnVlKTsKICB9KTsKfSk7CgpkZXNjcmliZSgnZGlmZlBlcmNoYW5jZScsICgpID0+IHsKICBpdCgncmVwb3J0cyBhZGRlZC9yZW1vdmVkIGxpc3RzIGFuZCBvZGRzIGNoYW5nZXMnLCAoKSA9PiB7CiAgICBjb25zdCBiZWZvcmUgPSAnb3V0cHV0XG4gIFthXVxuYVxuICBvbGRcbiAgY29tbW9uXjJcbmJcbiAgYnllXG4nOwogICAgY29uc3QgYWZ0ZXIgPSAnb3V0cHV0XG4gIFthXSBbbmV3TGlzdF1cbmFcbiAgY29tbW9uXjVcbm5ld0xpc3RcbiAgZnJlc2hcbic7CiAgICBjb25zdCBkID0gZGlmZlBlcmNoYW5jZShiZWZvcmUsIGFmdGVyKTsKICAgIGV4cGVjdChkLmFkZGVkTGlzdHMpLnRvQ29udGFpbignbmV3TGlzdCcpOwogICAgZXhwZWN0KGQucmVtb3ZlZExpc3RzKS50b0NvbnRhaW4oJ2InKTsKICAgIGV4cGVjdChkLmNoYW5nZWRMaXN0cy5maW5kKGMgPT4gYy5uYW1lID09PSAnYScpPy5vZGRzQ2hhbmdlcykudG9FcXVhbChbCiAgICAgIHsgaXRlbTogJ2NvbW1vbicsIGJlZm9yZTogJzInLCBhZnRlcjogJzUnIH0sCiAgICBdKTsKICAgIGV4cGVjdChkLnN1bW1hcnkpLnRvQ29udGFpbignMSBsaXN0KHMpIGFkZGVkJyk7CiAgfSk7Cn0pOwoKZGVzY3JpYmUoJ3NlZWRlZCBwcmV2aWV3ICYgcm9sbCBhbmFseXNpcycsICgpID0+IHsKICBjb25zdCBjb2RlID0gYG91dHB1dAogIFtncmVldGluZ10sIFtuYW1lXSEKCmdyZWV0aW5nCiAgSGVsbG9eMwogIEdyZWV0aW5ncwoKbmFtZQogIFJvd2FuCiAgTHlyYQpgOwoKICBpdCgncHJvZHVjZXMgaWRlbnRpY2FsIHJvbGxzIGZvciB0aGUgc2FtZSBzZWVkJywgKCkgPT4gewogICAgZXhwZWN0KHByZXZpZXdSb2xscyhjb2RlLCAxMCwgeyBzZWVkOiA0MiB9KSkudG9FcXVhbChwcmV2aWV3Um9sbHMoY29kZSwgMTAsIHsgc2VlZDogNDIgfSkpOwogIH0pOwoKICBpdCgnaG9ub3VycyBzdGF0aWMgb2RkcyBhbmQgcmVzb2x2ZXMgcmVmZXJlbmNlcycsICgpID0+IHsKICAgIGNvbnN0IHJvbGxzID0gcHJldmlld1JvbGxzKGNvZGUsIDIwMCwgeyBzZWVkOiA3IH0pOwogICAgZXhwZWN0KHJvbGxzLmV2ZXJ5KHIgPT4gL14oSGVsbG98R3JlZXRpbmdzKSwgKFJvd2FufEx5cmEpISQvLnRlc3QocikpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHJvbGxzLmZpbHRlcihyID0+IHIuc3RhcnRzV2l0aCgnSGVsbG8nKSkubGVuZ3RoKS50b0JlR3JlYXRlclRoYW4oMTAwKTsKICB9KTsKCiAgaXQoJ2RldGVjdHMgdW5yZXNvbHZlZCBwbGFjZWhvbGRlcnMgaW4gcm9sbCBvdXRwdXQnLCAoKSA9PiB7CiAgICBjb25zdCBiYWQgPSAnb3V0cHV0XG4gIFttaXNzaW5nXVxuJzsKICAgIGNvbnN0IHIgPSBhbmFseXplUm9sbHMoYmFkLCB7IHNlZWQ6IDEsIHJvbGxzOiAxMCB9KTsKICAgIGV4cGVjdChyLnBhc3NlZCkudG9CZShmYWxzZSk7CiAgICBleHBlY3Qoci5wbGFjZWhvbGRlckNvdW50KS50b0JlKDEwKTsKICB9KTsKfSk7Cg==
+import { describe, it, expect } from '@jest/globals';
+import {
+  parsePerchance, lintPerchance, formatPerchance, diffPerchance,
+} from '../../src/core/perchance-parser.js';
+import { previewRolls, analyzeRolls } from '../../src/core/exporter.js';
+
+describe('perchance-parser — real .perchance linting', () => {
+  const good = `$meta
+  title = Tartan Weasel
+  tags = fantasy, names
+
+output
+  {The|Ye Olde} [prefix][suffix] — [mood]
+
+prefix
+  Gilded^2
+  Rusty
+
+suffix
+  Griffin^3
+  Anchor
+
+mood
+  of the {wandering|weary} traveller
+`;
+
+  it('accepts a well-formed generator with $meta, odds and alternations', () => {
+    const r = lintPerchance(good);
+    expect(r.valid).toBe(true);
+    expect(r.diagnostics).toHaveLength(0);
+    expect(r.stats.hasOutput).toBe(true);
+    expect(r.stats.hasWeighted).toBe(true);
+    expect(r.stats.metaKeys).toBeGreaterThan(0);
+  });
+
+  it('detects an unclosed [ block (E001)', () => {
+    const r = lintPerchance('output\n  [missing = 1');
+    expect(r.errors.some(d => d.code === 'E001')).toBe(true);
+  });
+
+  it('detects unbalanced inline alternation (E002)', () => {
+    const r = lintPerchance('output\n  {one|two');
+    expect(r.errors.some(d => d.code === 'E002')).toBe(true);
+  });
+
+  it('detects empty lists (E006)', () => {
+    const r = lintPerchance('output\n  hi\nemptyList\nother\n  item');
+    expect(r.errors.some(d => d.code === 'E006' && d.message.includes('emptyList'))).toBe(true);
+  });
+
+  it('detects mixed tabs and spaces (E004)', () => {
+    const r = lintPerchance('output\n  one\n\ttwo');
+    expect(r.errors.some(d => d.code === 'E004')).toBe(true);
+  });
+
+  it('detects odds without a weight (E007)', () => {
+    const r = lintPerchance('output\n  item ^');
+    expect(r.errors.some(d => d.code === 'E007')).toBe(true);
+  });
+
+  it('warns on undefined [references] (W102)', () => {
+    const r = lintPerchance('output\n  [ghost]\nreal\n  thing');
+    expect(r.warnings.some(d => d.code === 'W102' && d.message.includes('ghost'))).toBe(true);
+  });
+
+  it('warns on assignment inside if condition (W106)', () => {
+    const r = lintPerchance('output\n  [if (x = 2) {"a"} else {"b"}]');
+    expect(r.warnings.some(d => d.code === 'W106')).toBe(true);
+  });
+
+  it('respects strict mode and maxWarnings', () => {
+    const code = 'output\n  hi   ';
+    expect(lintPerchance(code).valid).toBe(true);
+    expect(lintPerchance(code, { strict: true }).valid).toBe(false);
+    expect(lintPerchance(code, { maxWarnings: 0 }).valid).toBe(false);
+  });
+
+  it('exposes structural nodes and parse stats', () => {
+    const r = parsePerchance(good);
+    expect(r.nodes.some(n => n.name === 'output')).toBe(true);
+    expect(r.references).toContain('prefix');
+  });
+});
+
+describe('formatPerchance', () => {
+  it('normalizes indentation, CRLF, trailing whitespace and is idempotent', () => {
+    const dirty = 'output\r\n    [greeting]   \r\n\r\ngreeting\r\n  hello   \r\n';
+    const first = formatPerchance(dirty);
+    expect(first.changed).toBe(true);
+    expect(first.code).not.toContain('\r');
+    expect(first.code).not.toMatch(/[ \t]+$/m);
+    expect(formatPerchance(first.code).changed).toBe(false);
+    expect(lintPerchance(first.code).valid).toBe(true);
+  });
+});
+
+describe('diffPerchance', () => {
+  it('reports added/removed lists and odds changes', () => {
+    const before = 'output\n  [a]\na\n  old\n  common^2\nb\n  bye\n';
+    const after = 'output\n  [a] [newList]\na\n  common^5\nnewList\n  fresh\n';
+    const d = diffPerchance(before, after);
+    expect(d.addedLists).toContain('newList');
+    expect(d.removedLists).toContain('b');
+    expect(d.changedLists.find(c => c.name === 'a')?.oddsChanges).toEqual([
+      { item: 'common', before: '2', after: '5' },
+    ]);
+    expect(d.summary).toContain('1 list(s) added');
+  });
+});
+
+describe('seeded preview & roll analysis', () => {
+  const code = `output
+  [greeting], [name]!
+
+greeting
+  Hello^3
+  Greetings
+
+name
+  Rowan
+  Lyra
+`;
+
+  it('produces identical rolls for the same seed', () => {
+    expect(previewRolls(code, 10, { seed: 42 })).toEqual(previewRolls(code, 10, { seed: 42 }));
+  });
+
+  it('honours static odds and resolves references', () => {
+    const rolls = previewRolls(code, 200, { seed: 7 });
+    expect(rolls.every(r => /^(Hello|Greetings), (Rowan|Lyra)!$/.test(r))).toBe(true);
+    expect(rolls.filter(r => r.startsWith('Hello')).length).toBeGreaterThan(100);
+  });
+
+  it('detects unresolved placeholders in roll output', () => {
+    const bad = 'output\n  [missing]\n';
+    const r = analyzeRolls(bad, { seed: 1, rolls: 10 });
+    expect(r.passed).toBe(false);
+    expect(r.placeholderCount).toBe(10);
+  });
+});

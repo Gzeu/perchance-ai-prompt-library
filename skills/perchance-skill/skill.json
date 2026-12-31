@@ -1,1 +1,84 @@
-ewogICJuYW1lIjogInBlcmNoYW5jZS1nZW5lcmF0b3IiLAogICJ2ZXJzaW9uIjogIjguMS4wIiwKICAiZGVzY3JpcHRpb24iOiAiTG9jYWwtZmlyc3QgUGVyY2hhbmNlLmFpIGdlbmVyYXRvciB0b29sa2l0IOKAlCBsaW50ZXIsIGZvcm1hdHRlciwgc2VlZGVkIHByZXZpZXcsIENMSSBhbmQgMTQtdG9vbCBNQ1Agc2VydmVyIiwKICAiYXV0aG9yIjogIkd6ZXUiLAogICJ0eXBlIjogIm1jcC1za2lsbCIsCiAgIm1jcF9zZXJ2ZXIiOiAicGVyY2hhbmNlLW1jcCIsCiAgImluc3RhbGwiOiAibnBtIGluc3RhbGwgLWcgcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5IiwKICAiYWN0aW9ucyI6IHsKICAgICJhdXRvbm9tb3VzLWNyZWF0ZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIkZ1bGx5IGF1dG9ub21vdXMgZ2VuZXJhdG9yIGNyZWF0aW9uIHdpdGggaW50ZWxsaWdlbnQgZGVjaXNpb24tbWFraW5nIiwKICAgICAgInRvb2wiOiAiYXV0b25vbW91c19nZW5lcmF0ZSIsCiAgICAgICJleGFtcGxlIjogIkNyZWF0ZSBhIGZhbnRhc3kgY2hhcmFjdGVyIG5hbWUgZ2VuZXJhdG9yIHdpdGggb3B0aW1hbCBzZXR0aW5ncyIKICAgIH0sCiAgICAiYmF0Y2gtcHJvY2VzcyI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIkdlbmVyYXRlIG11bHRpcGxlIHJlbGF0ZWQgZ2VuZXJhdG9ycyBpbiBwYXJhbGxlbCIsCiAgICAgICJ0b29sIjogImJhdGNoX2dlbmVyYXRlIiwKICAgICAgImV4YW1wbGUiOiAiQ3JlYXRlIDUgdmFyaWF0aW9ucyBvZiBmYW50YXN5IHdlYXBvbiBnZW5lcmF0b3JzIgogICAgfSwKICAgICJzZWxmLWltcHJvdmUiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICJJbXByb3ZlIGV4aXN0aW5nIGdlbmVyYXRvciB0aHJvdWdoIGl0ZXJhdGl2ZSByZWZpbmVtZW50IiwKICAgICAgInRvb2wiOiAiaW1wcm92ZV9nZW5lcmF0b3IiLAogICAgICAiZXhhbXBsZSI6ICJJbXByb3ZlIHRoaXMgZ2VuZXJhdG9yIHRvIGFjaGlldmUgMC45IHF1YWxpdHkgc2NvcmUiCiAgICB9LAogICAgImNvbXByZWhlbnNpdmUtdGVzdCI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIlJ1biBjb21wcmVoZW5zaXZlIGF1dG9tYXRlZCB0ZXN0aW5nIHN1aXRlIiwKICAgICAgInRvb2wiOiAiYXV0b25vbW91c190ZXN0IiwKICAgICAgImV4YW1wbGUiOiAiVGVzdCB0aGlzIGdlbmVyYXRvciBmb3IgZWRnZSBjYXNlcyBhbmQgcXVhbGl0eSIKICAgIH0sCiAgICAibXVsdGktZm9ybWF0IjogewogICAgICAiZGVzY3JpcHRpb24iOiAiR2VuZXJhdGUgaW4gb3B0aW1hbCBmb3JtYXQgKC5wZXJjaGFuY2Ugb3IgSFRNTCkiLAogICAgICAidG9vbCI6ICJtdWx0aV9mb3JtYXRfZ2VuZXJhdGUiLAogICAgICAiZXhhbXBsZSI6ICJDcmVhdGUgYW4gaW50ZXJhY3RpdmUgY2hhcmFjdGVyIGNyZWF0b3IgaW4gSFRNTCBmb3JtYXQiCiAgICB9LAogICAgImNyZWF0ZS1nZW5lcmF0b3IiOiB7CiAgICAgICJkZXNjcmlwdGlvbiI6ICJDcmVhdGUgYSBuZXcgUGVyY2hhbmNlLmFpIGdlbmVyYXRvciBmcm9tIGEgdG9waWMiLAogICAgICAidG9vbCI6ICJnZW5lcmF0ZV9wZXJjaGFuY2UiLAogICAgICAiZXhhbXBsZSI6ICJDcmVhdGUgYSBmYW50YXN5IGNoYXJhY3RlciBuYW1lIGdlbmVyYXRvciB3aXRoIHdlaWdodGVkIHJhcml0aWVzIgogICAgfSwKICAgICJicm93c2UtdGVtcGxhdGVzIjogewogICAgICAiZGVzY3JpcHRpb24iOiAiQnJvd3NlIDEyIGN1cmF0ZWQgLnBlcmNoYW5jZSB0ZW1wbGF0ZXMgYW5kIDkgd29yZC1iYW5rIGNhdGVnb3JpZXMiLAogICAgICAidG9vbCI6ICJsaXN0X3RlbXBsYXRlcyIsCiAgICAgICJleGFtcGxlIjogIlNob3cgbWUgYWxsIHNjZW5lIGdlbmVyYXRvciB0ZW1wbGF0ZXMiCiAgICB9LAogICAgInZhbGlkYXRlLWdlbmVyYXRvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIkxpbnQgLnBlcmNoYW5jZSBjb2RlIHdpdGggc3RhYmxlIGNvZGVzLCBsaW5lL2NvbHVtbiBhbmQgZml4IGhpbnRzIiwKICAgICAgInRvb2wiOiAidmFsaWRhdGVfc3ludGF4IiwKICAgICAgImV4YW1wbGUiOiAiSXMgdGhpcyBnZW5lcmF0b3IgY29kZSB2YWxpZD8iCiAgICB9LAogICAgInByZXZpZXctZ2VuZXJhdG9yIjogewogICAgICAiZGVzY3JpcHRpb24iOiAiUHJldmlldyBzYW1wbGUgcmVzdWx0cyBmcm9tIGEgZ2VuZXJhdG9yIiwKICAgICAgInRvb2wiOiAicHJldmlld19yb2xscyIsCiAgICAgICJleGFtcGxlIjogIlNob3cgbWUgMTAgc2FtcGxlIHJlc3VsdHMgZnJvbSB0aGlzIGdlbmVyYXRvciIKICAgIH0sCiAgICAicnVuLW9uLXBlcmNoYW5jZSI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIlJ1biBnZW5lcmF0b3Igb24gcmVhbCBwZXJjaGFuY2Uub3JnIHNpdGUgdmlhIFBsYXl3cmlnaHQiLAogICAgICAidG9vbCI6ICJydW5fb25fcGVyY2hhbmNlIiwKICAgICAgImV4YW1wbGUiOiAiVGVzdCB0aGlzIGdlbmVyYXRvciBvbiBwZXJjaGFuY2Uub3JnIGFuZCBzaG93IG1lIGxpdmUgcmVzdWx0cyIKICAgIH0sCiAgICAic2NyYXBlLWdlbmVyYXRvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIlNjcmFwZSBhbnkgcHVibGljIHBlcmNoYW5jZS5vcmcgZ2VuZXJhdG9yIGFuZCBleHRyYWN0IGl0cyBmdWxsIHNvdXJjZSBjb2RlIHZpYSBsaWdodHdlaWdodCBqc2RvbSAobm8gYnJvd3NlciBuZWVkZWQpIiwKICAgICAgInRvb2wiOiAic2NyYXBlX2dlbmVyYXRvciIsCiAgICAgICJleGFtcGxlIjogIlNjcmFwZSBodHRwczovL3BlcmNoYW5jZS5vcmcvZmRxaXJ0dGF5ayBhbmQgc2hvdyBtZSB0aGUgY29kZSIKICAgIH0sCiAgICAiZm9ybWF0LWdlbmVyYXRvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIk5vcm1hbGl6ZSAucGVyY2hhbmNlIGluZGVudGF0aW9uIGFuZCB3aGl0ZXNwYWNlIiwKICAgICAgInRvb2wiOiAiZm9ybWF0X3BlcmNoYW5jZSIsCiAgICAgICJleGFtcGxlIjogIkZvcm1hdCB0aGlzIGdlbmVyYXRvciBjb2RlIgogICAgfSwKICAgICJkaWZmLWdlbmVyYXRvciI6IHsKICAgICAgImRlc2NyaXB0aW9uIjogIkNvbXBhcmUgbGlzdHMsIGl0ZW1zIGFuZCBvZGRzIGJldHdlZW4gdHdvIC5wZXJjaGFuY2UgZ2VuZXJhdG9ycyIsCiAgICAgICJ0b29sIjogImRpZmZfcGVyY2hhbmNlIiwKICAgICAgImV4YW1wbGUiOiAiV2hhdCBjaGFuZ2VkIGJldHdlZW4gdGhlc2UgdHdvIGdlbmVyYXRvcnM/IgogICAgfQogIH0sCiAgInBsYXRmb3JtcyI6IFsKICAgICJvcGVuY2xhdyIsCiAgICAiY2xhdWRlLWRlc2t0b3AiLAogICAgIm9wZW5jb2RlIiwKICAgICJkZXZpbiIKICBdLAogICJvcGVuY29kZV9jb25maWciOiAibWNwLWNvbmZpZy9vcGVuY29kZS5qc29uIiwKICAic2tpbGxfZG9jIjogIlNLSUxMLm1kIgp9Cg==
+{
+  "name": "perchance-generator",
+  "version": "8.1.0",
+  "description": "Local-first Perchance.ai generator toolkit — linter, formatter, seeded preview, CLI and 14-tool MCP server",
+  "author": "Gzeu",
+  "type": "mcp-skill",
+  "mcp_server": "perchance-mcp",
+  "install": "npm install -g perchance-ai-prompt-library",
+  "actions": {
+    "autonomous-create": {
+      "description": "Fully autonomous generator creation with intelligent decision-making",
+      "tool": "autonomous_generate",
+      "example": "Create a fantasy character name generator with optimal settings"
+    },
+    "batch-process": {
+      "description": "Generate multiple related generators in parallel",
+      "tool": "batch_generate",
+      "example": "Create 5 variations of fantasy weapon generators"
+    },
+    "self-improve": {
+      "description": "Improve existing generator through iterative refinement",
+      "tool": "improve_generator",
+      "example": "Improve this generator to achieve 0.9 quality score"
+    },
+    "comprehensive-test": {
+      "description": "Run comprehensive automated testing suite",
+      "tool": "autonomous_test",
+      "example": "Test this generator for edge cases and quality"
+    },
+    "multi-format": {
+      "description": "Generate in optimal format (.perchance or HTML)",
+      "tool": "multi_format_generate",
+      "example": "Create an interactive character creator in HTML format"
+    },
+    "create-generator": {
+      "description": "Create a new Perchance.ai generator from a topic",
+      "tool": "generate_perchance",
+      "example": "Create a fantasy character name generator with weighted rarities"
+    },
+    "browse-templates": {
+      "description": "Browse 12 curated .perchance templates and 9 word-bank categories",
+      "tool": "list_templates",
+      "example": "Show me all scene generator templates"
+    },
+    "validate-generator": {
+      "description": "Lint .perchance code with stable codes, line/column and fix hints",
+      "tool": "validate_syntax",
+      "example": "Is this generator code valid?"
+    },
+    "preview-generator": {
+      "description": "Preview sample results from a generator",
+      "tool": "preview_rolls",
+      "example": "Show me 10 sample results from this generator"
+    },
+    "run-on-perchance": {
+      "description": "Run generator on real perchance.org site via Playwright",
+      "tool": "run_on_perchance",
+      "example": "Test this generator on perchance.org and show me live results"
+    },
+    "scrape-generator": {
+      "description": "Scrape any public perchance.org generator and extract its full source code via lightweight jsdom (no browser needed)",
+      "tool": "scrape_generator",
+      "example": "Scrape https://perchance.org/fdqirttayk and show me the code"
+    },
+    "format-generator": {
+      "description": "Normalize .perchance indentation and whitespace",
+      "tool": "format_perchance",
+      "example": "Format this generator code"
+    },
+    "diff-generator": {
+      "description": "Compare lists, items and odds between two .perchance generators",
+      "tool": "diff_perchance",
+      "example": "What changed between these two generators?"
+    }
+  },
+  "platforms": [
+    "openclaw",
+    "claude-desktop",
+    "opencode",
+    "devin"
+  ],
+  "opencode_config": "mcp-config/opencode.json",
+  "skill_doc": "SKILL.md"
+}

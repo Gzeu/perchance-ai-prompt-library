@@ -1,1 +1,32 @@
-LyoqCiAqIE1DUCBUb29sOiBmb3JtYXRfcGVyY2hhbmNlCiAqIERldGVybWluaXN0aWNhbGx5IG5vcm1hbGl6ZSBpbmRlbnRhdGlvbiBhbmQgd2hpdGVzcGFjZSBpbiAucGVyY2hhbmNlIGNvZGUuCiAqLwppbXBvcnQgeyBmb3JtYXRQZXJjaGFuY2UgfSBmcm9tICcuLi8uLi9jb3JlL3BlcmNoYW5jZS1wYXJzZXIuanMnOwoKZXhwb3J0IGNvbnN0IGZvcm1hdFRvb2wgPSB7CiAgc2NoZW1hOiB7CiAgICBuYW1lOiAnZm9ybWF0X3BlcmNoYW5jZScsCiAgICBkZXNjcmlwdGlvbjogJ05vcm1hbGl6ZSBpbmRlbnRhdGlvbiwgbGluZSBlbmRpbmdzIGFuZCB0cmFpbGluZyB3aGl0ZXNwYWNlIG9mIC5wZXJjaGFuY2UgY29kZS4nLAogICAgaW5wdXRTY2hlbWE6IHsKICAgICAgdHlwZTogJ29iamVjdCcsCiAgICAgIHByb3BlcnRpZXM6IHsKICAgICAgICBjb2RlOiB7IHR5cGU6ICdzdHJpbmcnLCBkZXNjcmlwdGlvbjogJ1RoZSAucGVyY2hhbmNlIHNvdXJjZSB0byBmb3JtYXQnIH0sCiAgICAgICAgaW5kZW50OiB7IHR5cGU6ICdudW1iZXInLCBkZXNjcmlwdGlvbjogJ1NwYWNlcyBwZXIgaW5kZW50IGxldmVsIChkZWZhdWx0OiAyKScgfSwKICAgICAgfSwKICAgICAgcmVxdWlyZWQ6IFsnY29kZSddLAogICAgfSwKICB9LAogIGhhbmRsZXI6IGFzeW5jIChhcmdzOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPikgPT4gewogICAgY29uc3QgY29kZSA9IHR5cGVvZiBhcmdzLmNvZGUgPT09ICdzdHJpbmcnID8gYXJncy5jb2RlIDogJyc7CiAgICBjb25zdCByZXN1bHQgPSBmb3JtYXRQZXJjaGFuY2UoY29kZSwgewogICAgICBpbmRlbnQ6IHR5cGVvZiBhcmdzLmluZGVudCA9PT0gJ251bWJlcicgPyBhcmdzLmluZGVudCA6IDIsCiAgICB9KTsKICAgIHJldHVybiB7CiAgICAgIGNvbnRlbnQ6IFt7CiAgICAgICAgdHlwZTogJ3RleHQnLAogICAgICAgIHRleHQ6IEpTT04uc3RyaW5naWZ5KHsgY29kZTogcmVzdWx0LmNvZGUsIGNoYW5nZWQ6IHJlc3VsdC5jaGFuZ2VkLCBmaXhlczogcmVzdWx0LmZpeGVzIH0sIG51bGwsIDIpLAogICAgICB9XSwKICAgIH07CiAgfSwKfTsK
+/**
+ * MCP Tool: format_perchance
+ * Deterministically normalize indentation and whitespace in .perchance code.
+ */
+import { formatPerchance } from '../../core/perchance-parser.js';
+
+export const formatTool = {
+  schema: {
+    name: 'format_perchance',
+    description: 'Normalize indentation, line endings and trailing whitespace of .perchance code.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        code: { type: 'string', description: 'The .perchance source to format' },
+        indent: { type: 'number', description: 'Spaces per indent level (default: 2)' },
+      },
+      required: ['code'],
+    },
+  },
+  handler: async (args: Record<string, unknown>) => {
+    const code = typeof args.code === 'string' ? args.code : '';
+    const result = formatPerchance(code, {
+      indent: typeof args.indent === 'number' ? args.indent : 2,
+    });
+    return {
+      content: [{
+        type: 'text',
+        text: JSON.stringify({ code: result.code, changed: result.changed, fixes: result.fixes }, null, 2),
+      }],
+    };
+  },
+};

@@ -1,1 +1,30 @@
-JG1ldGEKICB0aXRsZSA9IFJhbmRvbSBFbmNvdW50ZXIKICBkZXNjcmlwdGlvbiA9IFdobyBpcyB0aGVyZSwgd2hlcmUsIGFuZCB3aGF0IGFyZSB0aGV5IGRvaW5nPwogIHRhZ3MgPSBlbmNvdW50ZXJzLCBycGcsIHRyYXZlbAoKb3V0cHV0CiAgW3dob10gW3doZXJlXSBbYWN0aW9uXQoKd2hvCiAgQSB7d291bmRlZHxkaXNndWlzZWR9IGNvdXJpZXIKICBUd28ge3NvbGRpZXJzfHNjaG9sYXJzfV4yCiAgQSBtZXJjaGFudCB3aXRoIGEge2Jyb2tlbnxsb2NrZWR9IGNhcnQKICBBIHtzaWxlbnR8Y3Vyc2luZ30gdHJhdmVsbGVyCgp3aGVyZQogIGF0IHRoZSBjcm9zc3JvYWRzCiAgYmVzaWRlIGEgY29sbGFwc2VkIHNocmluZV4yCiAgdW5kZXIgdGhlIG9sZCBicmlkZ2UKICBvbiB0aGUgcmlkZ2UgYWJvdmUgdGhlIHJvYWQKCmFjdGlvbgogIGlzIHthcmd1aW5nfGJhcmdhaW5pbmd9IG92ZXIgW29iamVjdF0KICBpcyBsb29raW5nIGZvciBbb2JqZWN0XQogIGhhcyBidWlsdCBhIHtzbWFsbHxoaWRkZW59IGZpcmUgYW5kIG9mZmVycyB0ZWFeMgogIHJlZnVzZXMgdG8gbGV0IGFueW9uZSBwYXNzIHVudGlsIFtvYmplY3RdIGlzIHJldHVybmVkCgpvYmplY3QKICBhIHNlYWxlZCB7bGV0dGVyfGJveH0KICBhIHticmFzc3xzaWx2ZXJ9IGNvbXBhc3MKICBhIGNoaWxkJ3Mgd29vZGVuIHtob3JzZXxtYXNrfQo=
+$meta
+  title = Random Encounter
+  description = Who is there, where, and what are they doing?
+  tags = encounters, rpg, travel
+
+output
+  [who] [where] [action]
+
+who
+  A {wounded|disguised} courier
+  Two {soldiers|scholars}^2
+  A merchant with a {broken|locked} cart
+  A {silent|cursing} traveller
+
+where
+  at the crossroads
+  beside a collapsed shrine^2
+  under the old bridge
+  on the ridge above the road
+
+action
+  is {arguing|bargaining} over [object]
+  is looking for [object]
+  has built a {small|hidden} fire and offers tea^2
+  refuses to let anyone pass until [object] is returned
+
+object
+  a sealed {letter|box}
+  a {brass|silver} compass
+  a child's wooden {horse|mask}

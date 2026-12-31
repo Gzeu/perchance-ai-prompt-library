@@ -1,1 +1,29 @@
-JG1ldGEKICB0aXRsZSA9IFF1ZXN0IEhvb2sKICBkZXNjcmlwdGlvbiA9IFRocmVlLXBhcnQgYWR2ZW50dXJlIGhvb2tzIGZvciB0YWJsZXRvcCBzZXNzaW9ucy4KICB0YWdzID0gcXVlc3RzLCB3cml0aW5nLCBycGcKCm91dHB1dAogIFt3aG9dIHdhbnRzIFtnb2FsXSwgYnV0IFt0d2lzdF0KCndobwogIEEgcmV0aXJlZCB7Y2FydG9ncmFwaGVyfGFzc2Fzc2lufQogIEEge2Rpc2dyYWNlZHxhbWJpdGlvdXN9IG5vYmxlCiAgQSB2aWxsYWdlIHtiYWtlcnxzbWl0aH1eMgogIEFuIHtleGlsZWR8d2FuZGVyaW5nfSBtYWdlCgpnb2FsCiAgdGhlIFthcnRpZmFjdF0gYmFjawogIGEge2xvc3R8c3RvbGVufSBoZWlybG9vbSByZWNvdmVyZWQKICBhIHticmlkZ2V8dG93ZXJ9IHJlYnVpbHQgYmVmb3JlIHdpbnRlcgoKYXJ0aWZhY3QKICBzaWx2ZXIgYXN0cm9sYWJlCiAgc2luZ2luZyBzd29yZAogIHNlYWxlZCBsZXR0ZXJeMgoKdHdpc3QKICB0aGUge3RhcmdldHxjbGllbnR9IGlzIGx5aW5nCiAgdGhlIFthcnRpZmFjdF0gaXMgYWxyZWFkeSBpbiB0b3duCiAgdGhlIGRlYWRsaW5lIGlzIHt0aHJlZSBkYXlzfGEgc2luZ2xlIG5pZ2h0fQogIHNvbWVvbmUgZWxzZSB3YXMgaGlyZWQgdG9vXjIK
+$meta
+  title = Quest Hook
+  description = Three-part adventure hooks for tabletop sessions.
+  tags = quests, writing, rpg
+
+output
+  [who] wants [goal], but [twist]
+
+who
+  A retired {cartographer|assassin}
+  A {disgraced|ambitious} noble
+  A village {baker|smith}^2
+  An {exiled|wandering} mage
+
+goal
+  the [artifact] back
+  a {lost|stolen} heirloom recovered
+  a {bridge|tower} rebuilt before winter
+
+artifact
+  silver astrolabe
+  singing sword
+  sealed letter^2
+
+twist
+  the {target|client} is lying
+  the [artifact] is already in town
+  the deadline is {three days|a single night}
+  someone else was hired too^2

@@ -1,1 +1,34 @@
-JG1ldGEKICB0aXRsZSA9IExvb3QgR2VuZXJhdG9yCiAgZGVzY3JpcHRpb24gPSBJdGVtcyB3aXRoIHdlaWdodGVkIHJhcml0eSB1c2luZyBkeW5hbWljIGFuZCBzdGF0aWMgb2Rkcy4KICB0YWdzID0gbG9vdCwgcnBnLCB3ZWlnaHRlZAoKb3V0cHV0CiAgW3Jhcml0eV0gW2l0ZW1dCgpyYXJpdHkKICBDb21tb25eW3Jhcml0eUNvbW1vbi5nZXRMZW5ndGggKiA0XQogIFVuY29tbW9uXltyYXJpdHlDb21tb24uZ2V0TGVuZ3RoICogMl0KICBSYXJlXjEKCnJhcml0eUNvbW1vbgogIHdvcm4KICBzdHVyZHkKICBwbGFpbgoKaXRlbQogIHtyaW5nfGFtdWxldH0gb2YgW21hdGVyaWFsXQogIFttYXRlcmlhbF0gW2tpbmRdCiAgYW5jaWVudCBba2luZF0gb2YgdGhlIHtmaXJzdHxzZWNvbmR9IHtraW5nfHNhZ2V9CgptYXRlcmlhbAogIGlyb25eNAogIHNpbHZlcl4yCiAgZ2xhc3NeMgogIHN0YXJsaWdodF4xCgpraW5kCiAgZGFnZ2VyCiAgY29tcGFzcwogIGtleQogIGNoYWxpY2VeMgo=
+$meta
+  title = Loot Generator
+  description = Items with weighted rarity using dynamic and static odds.
+  tags = loot, rpg, weighted
+
+output
+  [rarity] [item]
+
+rarity
+  Common^[rarityCommon.getLength * 4]
+  Uncommon^[rarityCommon.getLength * 2]
+  Rare^1
+
+rarityCommon
+  worn
+  sturdy
+  plain
+
+item
+  {ring|amulet} of [material]
+  [material] [kind]
+  ancient [kind] of the {first|second} {king|sage}
+
+material
+  iron^4
+  silver^2
+  glass^2
+  starlight^1
+
+kind
+  dagger
+  compass
+  key
+  chalice^2

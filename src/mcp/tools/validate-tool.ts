@@ -1,1 +1,48 @@
-LyoqCiAqIE1DUCBUb29sOiB2YWxpZGF0ZV9zeW50YXgKICogVmFsaWRhdGVzIC5wZXJjaGFuY2UgZ2VuZXJhdG9yIHN5bnRheCB1c2luZyB0aGUgZnVsbCBQZXJjaGFuY2UgbGludGVyLgogKi8KCmltcG9ydCB7IGxpbnRQZXJjaGFuY2UgfSBmcm9tICcuLi8uLi9jb3JlL3BlcmNoYW5jZS1wYXJzZXIuanMnOwoKZXhwb3J0IGNvbnN0IHZhbGlkYXRlVG9vbCA9IHsKICBzY2hlbWE6IHsKICAgIG5hbWU6ICd2YWxpZGF0ZV9zeW50YXgnLAogICAgZGVzY3JpcHRpb246ICdMaW50IC5wZXJjaGFuY2Ugc3ludGF4IHdpdGggc3RhYmxlIGRpYWdub3N0aWMgY29kZXMsIGxpbmUvY29sdW1uIHBvc2l0aW9ucyBhbmQgZml4IGhpbnRzLicsCiAgICBpbnB1dFNjaGVtYTogewogICAgICB0eXBlOiAnb2JqZWN0JywKICAgICAgcHJvcGVydGllczogewogICAgICAgIGNvZGU6IHsKICAgICAgICAgIHR5cGU6ICdzdHJpbmcnLAogICAgICAgICAgZGVzY3JpcHRpb246ICdUaGUgLnBlcmNoYW5jZSBnZW5lcmF0b3IgY29kZSB0byB2YWxpZGF0ZScsCiAgICAgICAgfSwKICAgICAgICBzdHJpY3Q6IHsKICAgICAgICAgIHR5cGU6ICdib29sZWFuJywKICAgICAgICAgIGRlc2NyaXB0aW9uOiAnVHJlYXQgd2FybmluZ3MgYXMgZmFpbHVyZXMgKGRlZmF1bHQ6IGZhbHNlKScsCiAgICAgICAgfSwKICAgICAgfSwKICAgICAgcmVxdWlyZWQ6IFsnY29kZSddLAogICAgfSwKICB9LAoKICBoYW5kbGVyOiBhc3luYyAoYXJnczogUmVjb3JkPHN0cmluZywgdW5rbm93bj4pID0+IHsKICAgIGNvbnN0IGNvZGUgPSB0eXBlb2YgYXJncy5jb2RlID09PSAnc3RyaW5nJyA/IGFyZ3MuY29kZSA6ICcnOwogICAgY29uc3QgcmVzdWx0ID0gbGludFBlcmNoYW5jZShjb2RlLCB7IHN0cmljdDogQm9vbGVhbihhcmdzLnN0cmljdCkgfSk7CiAgICByZXR1cm4gewogICAgICBjb250ZW50OiBbewogICAgICAgIHR5cGU6ICd0ZXh0JywKICAgICAgICB0ZXh0OiBKU09OLnN0cmluZ2lmeSh7CiAgICAgICAgICB2YWxpZDogcmVzdWx0LnZhbGlkLAogICAgICAgICAgZXJyb3JDb3VudDogcmVzdWx0LmVycm9ycy5sZW5ndGgsCiAgICAgICAgICB3YXJuaW5nQ291bnQ6IHJlc3VsdC53YXJuaW5ncy5sZW5ndGgsCiAgICAgICAgICBlcnJvcnM6IHJlc3VsdC5lcnJvcnMsCiAgICAgICAgICB3YXJuaW5nczogcmVzdWx0Lndhcm5pbmdzLAogICAgICAgICAgc3RhdHM6IHJlc3VsdC5zdGF0cywKICAgICAgICAgIHN1Z2dlc3Rpb246ICFyZXN1bHQuc3RhdHMuaGFzT3V0cHV0CiAgICAgICAgICAgID8gJ0FkZCBhbiAib3V0cHV0IiBsaXN0IGFzIHRoZSBmaXJzdCBsaXN0IHNvIHJlc3VsdHMgZGlzcGxheSBvbiBwZXJjaGFuY2Uub3JnJwogICAgICAgICAgICA6IHVuZGVmaW5lZCwKICAgICAgICB9LCBudWxsLCAyKSwKICAgICAgfV0sCiAgICB9OwogIH0sCn07Cg==
+/**
+ * MCP Tool: validate_syntax
+ * Validates .perchance generator syntax using the full Perchance linter.
+ */
+
+import { lintPerchance } from '../../core/perchance-parser.js';
+
+export const validateTool = {
+  schema: {
+    name: 'validate_syntax',
+    description: 'Lint .perchance syntax with stable diagnostic codes, line/column positions and fix hints.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        code: {
+          type: 'string',
+          description: 'The .perchance generator code to validate',
+        },
+        strict: {
+          type: 'boolean',
+          description: 'Treat warnings as failures (default: false)',
+        },
+      },
+      required: ['code'],
+    },
+  },
+
+  handler: async (args: Record<string, unknown>) => {
+    const code = typeof args.code === 'string' ? args.code : '';
+    const result = lintPerchance(code, { strict: Boolean(args.strict) });
+    return {
+      content: [{
+        type: 'text',
+        text: JSON.stringify({
+          valid: result.valid,
+          errorCount: result.errors.length,
+          warningCount: result.warnings.length,
+          errors: result.errors,
+          warnings: result.warnings,
+          stats: result.stats,
+          suggestion: !result.stats.hasOutput
+            ? 'Add an "output" list as the first list so results display on perchance.org'
+            : undefined,
+        }, null, 2),
+      }],
+    };
+  },
+};

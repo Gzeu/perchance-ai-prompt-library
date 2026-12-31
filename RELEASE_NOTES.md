@@ -1,1 +1,23 @@
-IyBSZWxlYXNlIE5vdGVzCgojIyB2OC4xLjAg4oCUIExvY2FsLWZpcnN0IGRldmVsb3BlciB0b29sY2hhaW4KCiMjIyBBZGRlZAotIFJlYWwgYC5wZXJjaGFuY2VgIHN5bnRheCBsaW50ZXIgKGBwZXJjaGFuY2UtZ2VuIGNoZWNrYCkgd2l0aCBzdGFibGUgZGlhZ25vc3RpYyBjb2RlcyBhbmQgaGludHMKLSBgZm10YCwgYGRpZmZgLCBgdGVzdGAsIGBwYWNrYCwgYHRlbXBsYXRlc2AgYW5kIGBpbml0IC0tZnJvbWAgQ0xJIGNvbW1hbmRzCi0gMTIgY3VyYXRlZCBgLnBlcmNoYW5jZWAgdGVtcGxhdGVzIHdpdGggbWFuaWZlc3QsIENJIGxpbnQgYW5kIHNlZWRlZCByb2xsIHRlc3RzCi0gU2VlZGVkIGRldGVybWluaXN0aWMgcHJldmlldyB3aXRoIHdlaWdodGVkIG9kZHMgYW5kIGlubGluZSBhbHRlcm5hdGlvbgotIGBmb3JtYXRfcGVyY2hhbmNlYCBhbmQgYGRpZmZfcGVyY2hhbmNlYCBNQ1AgdG9vbHMgKDE0IHRvdGFsKSArIE1DUCBzbW9rZSB0ZXN0Ci0gTG9jYWwgd2ViIHdvcmtiZW5jaCB3aXRoIGxpdmUgbGludCBhbmQgdGVtcGxhdGUgbG9hZGluZwoKIyMjIENoYW5nZWQKLSBgdmFsaWRhdGVfc3ludGF4YCBNQ1AgdG9vbCBub3cgcmV0dXJucyBzdHJ1Y3R1cmVkIGRpYWdub3N0aWNzIHdpdGggY29kZXMgYW5kIGhpbnRzCi0gV2ViIHdvcmtiZW5jaCB1cGdyYWRlZCB0byBhIGZ1bGwgbGludC9lZGl0L3ByZXZpZXcgVUkKLSBDSSB0aWdodGVuZWQgdG8gdGVzdHMgKyBzdHJpY3QgVHlwZVNjcmlwdCBidWlsZCArIE1DUCBzbW9rZSB0ZXN0Ci0gUGFja2FnZSBtZXRhZGF0YSBhbmQgcHVibGlzaGVkIGZpbGUgbGlzdCBjbGVhbmVkIHVwCgojIyMgUmVtb3ZlZAotIExlZ2FjeSBzZXJ2aWNlIGludGVncmF0aW9ucywgbGVnYWN5IENMSS9KUyBmaWxlIGFuZCBvYnNvbGV0ZSBkZXBsb3ltZW50IGNvbmZpZ3MKCiMjIHY4LjAuMAotIEZvY3VzZWQgcmV3cml0ZSBpbnRvIGEgUGVyY2hhbmNlLmFpIENMSSArIE1DUCB0b29sa2l0IHdpdGggbG9jYWwgd29yZCBiYW5rcyBhbmQganNkb20gc2NyYXBpbmcK
+# Release Notes
+
+## v8.1.0 — Local-first developer toolchain
+
+### Added
+- Real `.perchance` syntax linter (`perchance-gen check`) with stable diagnostic codes and hints
+- `fmt`, `diff`, `test`, `pack`, `templates` and `init --from` CLI commands
+- 12 curated `.perchance` templates with manifest, CI lint and seeded roll tests
+- Seeded deterministic preview with weighted odds and inline alternation
+- `format_perchance` and `diff_perchance` MCP tools (14 total) + MCP smoke test
+- Local web workbench with live lint and template loading
+
+### Changed
+- `validate_syntax` MCP tool now returns structured diagnostics with codes and hints
+- Web workbench upgraded to a full lint/edit/preview UI
+- CI tightened to tests + strict TypeScript build + MCP smoke test
+- Package metadata and published file list cleaned up
+
+### Removed
+- Legacy service integrations, legacy CLI/JS file and obsolete deployment configs
+
+## v8.0.0
+- Focused rewrite into a Perchance.ai CLI + MCP toolkit with local word banks and jsdom scraping

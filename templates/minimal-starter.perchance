@@ -1,1 +1,17 @@
-JG1ldGEKICB0aXRsZSA9IE1pbmltYWwgU3RhcnRlcgogIGRlc2NyaXB0aW9uID0gQSBjbGVhbiBzdGFydGluZyBwb2ludCBmb3IgYSBQZXJjaGFuY2UgdGV4dCBnZW5lcmF0b3IuCiAgdGFncyA9IHN0YXJ0ZXIsIHBlcmNoYW5jZQoKb3V0cHV0CiAge0F8VGhlfSBbYWRqZWN0aXZlXSBbbm91bl0KCmFkamVjdGl2ZQogIHF1aWV0XjIKICBicmlnaHQKICBmb3Jnb3R0ZW4KCm5vdW4KICBsYW50ZXJuCiAgZG9vcndheV4yCiAgbWFwCg==
+$meta
+  title = Minimal Starter
+  description = A clean starting point for a Perchance text generator.
+  tags = starter, perchance
+
+output
+  {A|The} [adjective] [noun]
+
+adjective
+  quiet^2
+  bright
+  forgotten
+
+noun
+  lantern
+  doorway^2
+  map

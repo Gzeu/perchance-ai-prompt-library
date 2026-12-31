@@ -1,1 +1,40 @@
-JG1ldGEKICB0aXRsZSA9IE1hZ2ljIFNwZWxscwogIGRlc2NyaXB0aW9uID0gU3BlbGwgaWRlYXMgd2l0aCBuYW1lLCBlZmZlY3QgYW5kIGEgcml0dWFsIGNvbXBvbmVudC4KICB0YWdzID0gbWFnaWMsIGl0ZW1zLCBycGcKCm91dHB1dAogIFtuYW1lXSDigJQgW2VmZmVjdF0uIFJlcXVpcmVzIFtjb21wb25lbnRdLgoKbmFtZQogIHtWZWlsfFRocmVhZHxNaXJyb3J9IG9mIFttYXRlcmlhbF0KICBbdmVyYl0gdGhlIFt0YXJnZXRdCiAge0VpZ2h0aHxOaW50aH0gW3RhcmdldF0KCnZlcmIKICBCaW5kCiAgVW5tYWtlCiAgV2FrZQogIFNpbGVuY2VeMgoKdGFyZ2V0CiAgc2hhZG93CiAgb2F0aAogIGVtYmVyCiAgdGlkZV4yCgptYXRlcmlhbAogIGZyb3N0CiAgc2FsdAogIGdsYXNzCiAgYXNoXjIKCmVmZmVjdAogIHtoaWRlc3xiZW5kc30gYSB7ZG9vcnxtZW1vcnl9IGZvciBvbmUgaG91cgogIHR1cm5zIHtpbmt8Ymxvb2R9IGludG8ge3dhdGVyfGxpZ2h0fV4yCiAgbGV0cyB0aGUgY2FzdGVyIGhlYXIge2Zvb3RzdGVwc3x3aGlzcGVyc30gYSBtaWxlIGF3YXkKCmNvbXBvbmVudAogIGEge3BpbmNofHZpYWx9IG9mIFttYXRlcmlhbF0KICBhIHtibGFua3xidXJuZWR9IHBhZ2UKICB0aHJlZSBkcm9wcyBvZiB7cmFpbnxpbmt9Cg==
+$meta
+  title = Magic Spells
+  description = Spell ideas with name, effect and a ritual component.
+  tags = magic, items, rpg
+
+output
+  [name] — [effect]. Requires [component].
+
+name
+  {Veil|Thread|Mirror} of [material]
+  [verb] the [target]
+  {Eighth|Ninth} [target]
+
+verb
+  Bind
+  Unmake
+  Wake
+  Silence^2
+
+target
+  shadow
+  oath
+  ember
+  tide^2
+
+material
+  frost
+  salt
+  glass
+  ash^2
+
+effect
+  {hides|bends} a {door|memory} for one hour
+  turns {ink|blood} into {water|light}^2
+  lets the caster hear {footsteps|whispers} a mile away
+
+component
+  a {pinch|vial} of [material]
+  a {blank|burned} page
+  three drops of {rain|ink}

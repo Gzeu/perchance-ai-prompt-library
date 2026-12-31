@@ -1,1 +1,63 @@
-IyBDaGFuZ2Vsb2cKCiMjIFs4LjEuMF0g4oCUIDIwMjYtMTItMzEKCiMjIyBBZGRlZAotIGBzcmMvY29yZS9wZXJjaGFuY2UtcGFyc2VyLnRzYCDigJQgcmVhbCBgLnBlcmNoYW5jZWAgcGFyc2VyL2xpbnRlciB3aXRoIHN0YWJsZSBkaWFnbm9zdGljIGNvZGVzLCBoaW50cywgZm9ybWF0dGVyIGFuZCBzdHJ1Y3R1cmFsIGRpZmZlcgotIGBwZXJjaGFuY2UtZ2VuIGNoZWNrfGZtdHxkaWZmfHRlc3R8cGFja3x0ZW1wbGF0ZXN8aW5pdGAgQ0xJIGNvbW1hbmRzOyBzZWVkZWQgcHJldmlldyB3aXRoIHdlaWdodGVkIG9kZHMgYW5kIGlubGluZSBhbHRlcm5hdGlvbgotIDEyIGN1cmF0ZWQgYC5wZXJjaGFuY2VgIHRlbXBsYXRlcyB3aXRoIG1hbmlmZXN0IGFuZCBzdHJpY3QgQ0kgbGludCArIHJvbGwgdGVzdHMKLSBgZm9ybWF0X3BlcmNoYW5jZWAgYW5kIGBkaWZmX3BlcmNoYW5jZWAgTUNQIHRvb2xzOyBgc2NyaXB0cy9tY3Atc21va2UubWpzYCBpbiBDSQotIExvY2FsIHdlYiB3b3JrYmVuY2ggd2l0aCBsaXZlIGxpbnQsIGZvcm1hdHRpbmcgYW5kIHRlbXBsYXRlIGxvYWRpbmcKCiMjIyBDaGFuZ2VkCi0gYHZhbGlkYXRlX3N5bnRheGAgbm93IHVzZXMgdGhlIGZ1bGwgbGludGVyIGFuZCByZXR1cm5zIHN0cnVjdHVyZWQgZGlhZ25vc3RpY3MKLSBgcGFja2FnZS5qc29uYCB2ZXJzaW9uLCBkZXNjcmlwdGlvbiwga2V5d29yZHMgYW5kIGBmaWxlc2AgYWxsb3dsaXN0OyBDSSBnYXRlIHN0cmljdAotIERvY3VtZW50YXRpb24gYW5kIGNvbmZpZyBjbGVhbnVwCgojIyMgUmVtb3ZlZAotIExlZ2FjeSBzZXJ2aWNlIGludGVncmF0aW9ucywgbGVnYWN5IENMSSBlbnRyeSBwb2ludCBhbmQgb2Jzb2xldGUgZGVwbG95bWVudCBzY2FmZm9sZGluZwoKLS0tCiMgQ2hhbmdlbG9nCgojIyBbOC4wLjBdIOKAlCAyMDI2LTA3LTIwCgojIyMg8J+SpSBDb21wbGV0ZSByZXdyaXRlIOKAlCBQZXJjaGFuY2UuYWkgRGVkaWNhdGVkIFRvb2xraXQKClRyYW5zZm9ybWVkIGZyb20gYSBnZW5lcmljIGZ1bGwtc3RhY2sgcGxhdGZvcm0gaW50byBhIGZvY3VzZWQgKipQZXJjaGFuY2UuYWkgdG9vbGtpdCoqIHdpdGggTUNQIHNlcnZlciwgYWdlbnQgbGF5ZXIsIFBsYXl3cmlnaHQgYXV0b21hdGlvbiwgYW5kIE9wZW5DbGF3IHNraWxsIHN1cHBvcnQuCgojIyMjIEFkZGVkCi0gYHNyYy9jb3JlL2Ag4oCUIHN5bnRheCBidWlsZGVyLCB3ZWlnaHRlZC1saXN0IHJvbGxlciwgdmFsaWRhdG9yLCBleHBvcnRlcgotIGBzcmMvbWNwL2Ag4oCUIE1DUCBzZXJ2ZXIgKGBucHggcGVyY2hhbmNlLW1jcGApIHdpdGggNiB0b29sczoKICAgLSBgZ2VuZXJhdGVfcGVyY2hhbmNlYCDigJQgZ2VuZXJhdGUgdmlhIGxvY2FsIHRlbXBsYXRlcyAobm8gZXh0ZXJuYWwgQUkpCiAgLSBgbGlzdF90ZW1wbGF0ZXNgIC8gYGdldF90ZW1wbGF0ZWAg4oCUIGJyb3dzZSAxNTArIGJ1aWx0LWluIHRlbXBsYXRlcwogIC0gYHZhbGlkYXRlX3N5bnRheGAg4oCUIHN5bnRheCBlcnJvcnMgKyB3YXJuaW5ncyArIHN0YXRzCiAgLSBgcHJldmlld19yb2xsc2Ag4oCUIGxvY2FsIHByZXZpZXcgd2l0aG91dCBicm93c2VyCiAgLSBgcnVuX29uX3BlcmNoYW5jZWAg4oCUIFBsYXl3cmlnaHQgbGl2ZSBydW4gb24gcGVyY2hhbmNlLm9yZwotIGBzcmMvcGxheXdyaWdodC9gIOKAlCBDaHJvbWl1bSBjb250cm9sbGVyLCBsb2FkZXIsIHJvbGxlciwgc2NyYXBlciwgZXhwb3J0ZXIKLSBgc3JjL2FnZW50L2Ag4oCUIE9wZW5DbGF3IHNraWxsIG1hbmlmZXN0LCBDbGF1ZGUgc3lzdGVtIHByb21wdCwgMyB3b3JrZmxvd3MKLSBgc3JjL2NsaS9gIOKAlCBDTEk6IGBwZXJjaGFuY2UtZ2VuIGNyZWF0ZXxwcmV2aWV3fHZhbGlkYXRlfHJ1bnxzY3JhcGVgCi0gYHNyYy90eXBlcy9wZXJjaGFuY2UuZC50c2Ag4oCUIGZ1bGwgVHlwZVNjcmlwdCB0eXBlcwotIGBza2lsbHMvcGVyY2hhbmNlLXNraWxsL2Ag4oCUIE9wZW5DbGF3IHNraWxsIHBhY2thZ2UKLSBgbWNwLWNvbmZpZy9gIOKAlCBDbGF1ZGUgRGVza3RvcCArIE9wZW5DbGF3IE1DUCBjb25maWdzCi0gYHRzY29uZmlnLmpzb25gLCBgLmdpdGlnbm9yZWAsIGBDSEFOR0VMT0cubWRgCgojIyMjIENoYW5nZWQKLSBgcGFja2FnZS5qc29uYCDigJQgdjguMC4wLCBkdWFsIGJpbiAoYHBlcmNoYW5jZS1nZW5gICsgYHBlcmNoYW5jZS1tY3BgKSwgRVNNIG1vZHVsZQotIGBSRUFETUUubWRgIOKAlCBjb21wbGV0ZSByZXdyaXRlIGZvY3VzZWQgb24gUGVyY2hhbmNlLmFpIHRvb2xraXQKCiMjIyMgUmVtb3ZlZAotIExlZ2FjeSBzZXJ2aWNlIGludGVncmF0aW9ucyByZW1vdmVkCi0gRXhwcmVzcyBSRVNUIEFQSSArIHdlYiBzdHVkaW8KLSBEb2NrZXIgY29uZmlncwotIE11bHRpLWFnZW50IGJyYWluc3Rvcm0gc3lzdGVtIChyZXBsYWNlZCBieSBmb2N1c2VkIGFnZW50IHdvcmtmbG93cykKCi0tLQoKIyMgWzcuMC4wXSDigJQgMjAyNi0wNS0wMQoKLSBVbHRyYSBBZ2VudGljIE11bHRpLUFnZW50IEJyYWluc3Rvcm0gU3lzdGVtCi0gUkVTVCBBUEkgd2l0aCBTd2FnZ2VyIGRvY3MKLSBNdWx0aS1wbGF0Zm9ybSBib3Qgc2NhZmZvbGRpbmcKLSBXZWIgU3R1ZGlvIChWaXRlICsgUmVhY3QpCi0gQ29udGFpbmVyIHNjYWZmb2xkaW5nCg==
+# Changelog
+
+## [8.1.0] — 2026-12-31
+
+### Added
+- `src/core/perchance-parser.ts` — real `.perchance` parser/linter with stable diagnostic codes, hints, formatter and structural differ
+- `perchance-gen check|fmt|diff|test|pack|templates|init` CLI commands; seeded preview with weighted odds and inline alternation
+- 12 curated `.perchance` templates with manifest and strict CI lint + roll tests
+- `format_perchance` and `diff_perchance` MCP tools; `scripts/mcp-smoke.mjs` in CI
+- Local web workbench with live lint, formatting and template loading
+
+### Changed
+- `validate_syntax` now uses the full linter and returns structured diagnostics
+- `package.json` version, description, keywords and `files` allowlist; CI gate strict
+- Documentation and config cleanup
+
+### Removed
+- Legacy service integrations, legacy CLI entry point and obsolete deployment scaffolding
+
+---
+# Changelog
+
+## [8.0.0] — 2026-07-20
+
+### 💥 Complete rewrite — Perchance.ai Dedicated Toolkit
+
+Transformed from a generic full-stack platform into a focused **Perchance.ai toolkit** with MCP server, agent layer, Playwright automation, and OpenClaw skill support.
+
+#### Added
+- `src/core/` — syntax builder, weighted-list roller, validator, exporter
+- `src/mcp/` — MCP server (`npx perchance-mcp`) with 6 tools:
+   - `generate_perchance` — generate via local templates (no external AI)
+  - `list_templates` / `get_template` — browse 150+ built-in templates
+  - `validate_syntax` — syntax errors + warnings + stats
+  - `preview_rolls` — local preview without browser
+  - `run_on_perchance` — Playwright live run on perchance.org
+- `src/playwright/` — Chromium controller, loader, roller, scraper, exporter
+- `src/agent/` — OpenClaw skill manifest, Claude system prompt, 3 workflows
+- `src/cli/` — CLI: `perchance-gen create|preview|validate|run|scrape`
+- `src/types/perchance.d.ts` — full TypeScript types
+- `skills/perchance-skill/` — OpenClaw skill package
+- `mcp-config/` — Claude Desktop + OpenClaw MCP configs
+- `tsconfig.json`, `.gitignore`, `CHANGELOG.md`
+
+#### Changed
+- `package.json` — v8.0.0, dual bin (`perchance-gen` + `perchance-mcp`), ESM module
+- `README.md` — complete rewrite focused on Perchance.ai toolkit
+
+#### Removed
+- Legacy service integrations removed
+- Express REST API + web studio
+- Docker configs
+- Multi-agent brainstorm system (replaced by focused agent workflows)
+
+---
+
+## [7.0.0] — 2026-05-01
+
+- Ultra Agentic Multi-Agent Brainstorm System
+- REST API with Swagger docs
+- Multi-platform bot scaffolding
+- Web Studio (Vite + React)
+- Container scaffolding

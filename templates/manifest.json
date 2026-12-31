@@ -1,1 +1,126 @@
-ewogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAidGVtcGxhdGVzIjogWwogICAgewogICAgICAibmFtZSI6ICJtaW5pbWFsLXN0YXJ0ZXIiLAogICAgICAiZmlsZSI6ICJtaW5pbWFsLXN0YXJ0ZXIucGVyY2hhbmNlIiwKICAgICAgImNhdGVnb3J5IjogImN1c3RvbSIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICJDbGVhbiBzdGFydGVyIHdpdGggJG1ldGEsIGxpc3RzLCBvZGRzIGFuZCBpbmxpbmUgYWx0ZXJuYXRpb24iLAogICAgICAidGFncyI6IFsKICAgICAgICAic3RhcnRlciIsCiAgICAgICAgIm1ldGEiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImZhbnRhc3ktdGF2ZXJuIiwKICAgICAgImZpbGUiOiAiZmFudGFzeS10YXZlcm4ucGVyY2hhbmNlIiwKICAgICAgImNhdGVnb3J5IjogIm5hbWVzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIkZhbnRhc3kgdGF2ZXJuIG5hbWVzIHdpdGggcHJlZml4ZXMsIHN1ZmZpeGVzIGFuZCBlcGl0aGV0cyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJuYW1lcyIsCiAgICAgICAgImZhbnRhc3kiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImhlcm8tY2hhcmFjdGVyIiwKICAgICAgImZpbGUiOiAiaGVyby1jaGFyYWN0ZXIucGVyY2hhbmNlIiwKICAgICAgImNhdGVnb3J5IjogImNoYXJhY3RlcnMiLAogICAgICAiZGVzY3JpcHRpb24iOiAiSGllcmFyY2hpY2FsIGNoYXJhY3RlciBidWlsZGVyIHdpdGggbmVzdGVkIHByb3BlcnRpZXMiLAogICAgICAidGFncyI6IFsKICAgICAgICAiY2hhcmFjdGVycyIsCiAgICAgICAgInJwZyIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiaXRlbS1sb290IiwKICAgICAgImZpbGUiOiAiaXRlbS1sb290LnBlcmNoYW5jZSIsCiAgICAgICJjYXRlZ29yeSI6ICJsb290IiwKICAgICAgImRlc2NyaXB0aW9uIjogIldlaWdodGVkIHJhcml0eSBsb290IGdlbmVyYXRvciBmb3IgZ2FtZXMiLAogICAgICAidGFncyI6IFsKICAgICAgICAibG9vdCIsCiAgICAgICAgInJwZyIsCiAgICAgICAgIm9kZHMiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInF1ZXN0LWhvb2siLAogICAgICAiZmlsZSI6ICJxdWVzdC1ob29rLnBlcmNoYW5jZSIsCiAgICAgICJjYXRlZ29yeSI6ICJxdWVzdHMiLAogICAgICAiZGVzY3JpcHRpb24iOiAiQ29tcGFjdCBxdWVzdCBob29rcyB3aXRoIGEgZ29hbCBhbmQgYSB0d2lzdCIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJxdWVzdHMiLAogICAgICAgICJ3cml0aW5nIgogICAgICBdCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJzY2VuZS1hdG1vc3BoZXJlIiwKICAgICAgImZpbGUiOiAic2NlbmUtYXRtb3NwaGVyZS5wZXJjaGFuY2UiLAogICAgICAiY2F0ZWdvcnkiOiAic2NlbmVzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIkV2b2NhdGl2ZSBzY2VuZSBzZWVkczogcGxhY2UsIHdlYXRoZXIgYW5kIGRldGFpbCIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJzY2VuZXMiLAogICAgICAgICJ3cml0aW5nIgogICAgICBdCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJkaWFsb2d1ZS1saW5lIiwKICAgICAgImZpbGUiOiAiZGlhbG9ndWUtbGluZS5wZXJjaGFuY2UiLAogICAgICAiY2F0ZWdvcnkiOiAiZGlhbG9ndWUiLAogICAgICAiZGVzY3JpcHRpb24iOiAiQ2hhcmFjdGVyIGRpYWxvZ3VlIG9wZW5lcnMgd2l0aCB0b25lIGFuZCBpZi9lbHNlIGJyYW5jaGluZyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJkaWFsb2d1ZSIsCiAgICAgICAgIndyaXRpbmciCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImltYWdlLXByb21wdCIsCiAgICAgICJmaWxlIjogImltYWdlLXByb21wdC5wZXJjaGFuY2UiLAogICAgICAiY2F0ZWdvcnkiOiAiaW1hZ2VzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIlN0cnVjdHVyZWQgcHJvbXB0cyBmb3IgUGVyY2hhbmNlIHRleHQtdG8taW1hZ2UgZ2VuZXJhdG9ycyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJpbWFnZXMiLAogICAgICAgICJwcm9tcHRzIgogICAgICBdCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJ2aWxsYWdlLW5hbWUiLAogICAgICAiZmlsZSI6ICJ2aWxsYWdlLW5hbWUucGVyY2hhbmNlIiwKICAgICAgImNhdGVnb3J5IjogIm5hbWVzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIkZhbnRhc3kgdmlsbGFnZSBhbmQgdG93biBuYW1lcyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJuYW1lcyIsCiAgICAgICAgIndvcmxkYnVpbGRpbmciCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIm1hZ2ljLXNwZWxsIiwKICAgICAgImZpbGUiOiAibWFnaWMtc3BlbGwucGVyY2hhbmNlIiwKICAgICAgImNhdGVnb3J5IjogIml0ZW1zIiwKICAgICAgImRlc2NyaXB0aW9uIjogIlNwZWxsIG5hbWVzIHdpdGggZWZmZWN0cyBhbmQgY29tcG9uZW50cyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJtYWdpYyIsCiAgICAgICAgIml0ZW1zIgogICAgICBdCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJyYW5kb20tZW5jb3VudGVyIiwKICAgICAgImZpbGUiOiAicmFuZG9tLWVuY291bnRlci5wZXJjaGFuY2UiLAogICAgICAiY2F0ZWdvcnkiOiAicXVlc3RzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIlRocmVlLXBhcnQgcmFuZG9tIGVuY291bnRlcnMgZm9yIHRyYXZlbCIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICJlbmNvdW50ZXJzIiwKICAgICAgICAicnBnIgogICAgICBdCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJ3b3JsZC1sb3JlIiwKICAgICAgImZpbGUiOiAid29ybGQtbG9yZS5wZXJjaGFuY2UiLAogICAgICAiY2F0ZWdvcnkiOiAic2NlbmVzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIkNvbXBhY3QgbG9yZSBzZWVkczogZXJhLCBraW5nZG9tIGFuZCBzZWNyZXQiLAogICAgICAidGFncyI6IFsKICAgICAgICAibG9yZSIsCiAgICAgICAgIndvcmxkYnVpbGRpbmciCiAgICAgIF0KICAgIH0KICBdCn0K
+{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "name": "minimal-starter",
+      "file": "minimal-starter.perchance",
+      "category": "custom",
+      "description": "Clean starter with $meta, lists, odds and inline alternation",
+      "tags": [
+        "starter",
+        "meta"
+      ]
+    },
+    {
+      "name": "fantasy-tavern",
+      "file": "fantasy-tavern.perchance",
+      "category": "names",
+      "description": "Fantasy tavern names with prefixes, suffixes and epithets",
+      "tags": [
+        "names",
+        "fantasy"
+      ]
+    },
+    {
+      "name": "hero-character",
+      "file": "hero-character.perchance",
+      "category": "characters",
+      "description": "Hierarchical character builder with nested properties",
+      "tags": [
+        "characters",
+        "rpg"
+      ]
+    },
+    {
+      "name": "item-loot",
+      "file": "item-loot.perchance",
+      "category": "loot",
+      "description": "Weighted rarity loot generator for games",
+      "tags": [
+        "loot",
+        "rpg",
+        "odds"
+      ]
+    },
+    {
+      "name": "quest-hook",
+      "file": "quest-hook.perchance",
+      "category": "quests",
+      "description": "Compact quest hooks with a goal and a twist",
+      "tags": [
+        "quests",
+        "writing"
+      ]
+    },
+    {
+      "name": "scene-atmosphere",
+      "file": "scene-atmosphere.perchance",
+      "category": "scenes",
+      "description": "Evocative scene seeds: place, weather and detail",
+      "tags": [
+        "scenes",
+        "writing"
+      ]
+    },
+    {
+      "name": "dialogue-line",
+      "file": "dialogue-line.perchance",
+      "category": "dialogue",
+      "description": "Character dialogue openers with tone and if/else branching",
+      "tags": [
+        "dialogue",
+        "writing"
+      ]
+    },
+    {
+      "name": "image-prompt",
+      "file": "image-prompt.perchance",
+      "category": "images",
+      "description": "Structured prompts for Perchance text-to-image generators",
+      "tags": [
+        "images",
+        "prompts"
+      ]
+    },
+    {
+      "name": "village-name",
+      "file": "village-name.perchance",
+      "category": "names",
+      "description": "Fantasy village and town names",
+      "tags": [
+        "names",
+        "worldbuilding"
+      ]
+    },
+    {
+      "name": "magic-spell",
+      "file": "magic-spell.perchance",
+      "category": "items",
+      "description": "Spell names with effects and components",
+      "tags": [
+        "magic",
+        "items"
+      ]
+    },
+    {
+      "name": "random-encounter",
+      "file": "random-encounter.perchance",
+      "category": "quests",
+      "description": "Three-part random encounters for travel",
+      "tags": [
+        "encounters",
+        "rpg"
+      ]
+    },
+    {
+      "name": "world-lore",
+      "file": "world-lore.perchance",
+      "category": "scenes",
+      "description": "Compact lore seeds: era, kingdom and secret",
+      "tags": [
+        "lore",
+        "worldbuilding"
+      ]
+    }
+  ]
+}

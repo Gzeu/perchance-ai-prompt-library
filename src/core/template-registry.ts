@@ -1,1 +1,51 @@
-LyoqCiAqIEN1cmF0ZWQgLnBlcmNoYW5jZSB0ZW1wbGF0ZSByZWdpc3RyeSBzaGlwcGVkIHdpdGggdGhlIHBhY2thZ2UuCiAqIEV2ZXJ5IHRlbXBsYXRlIGlzIHZhbGlkYXRlZCBieSBDSSAobGludCArIGRldGVybWluaXN0aWMgcHJldmlldykuCiAqLwppbXBvcnQgZnMgZnJvbSAnZnMnOwppbXBvcnQgcGF0aCBmcm9tICdwYXRoJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ3VybCc7CgpleHBvcnQgaW50ZXJmYWNlIFRlbXBsYXRlRW50cnkgewogIG5hbWU6IHN0cmluZzsKICBmaWxlOiBzdHJpbmc7CiAgY2F0ZWdvcnk6IHN0cmluZzsKICBkZXNjcmlwdGlvbjogc3RyaW5nOwogIHRhZ3M6IHN0cmluZ1tdOwp9CgppbnRlcmZhY2UgTWFuaWZlc3QgewogIHZlcnNpb246IHN0cmluZzsKICB0ZW1wbGF0ZXM6IFRlbXBsYXRlRW50cnlbXTsKfQoKY29uc3QgVEVNUExBVEVTX0RJUiA9IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgnLi4vLi4vdGVtcGxhdGVzLycsIGltcG9ydC5tZXRhLnVybCkpOwoKZnVuY3Rpb24gbG9hZE1hbmlmZXN0KCk6IE1hbmlmZXN0IHsKICBjb25zdCByYXcgPSBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKFRFTVBMQVRFU19ESVIsICdtYW5pZmVzdC5qc29uJyksICd1dGYtOCcpOwogIHJldHVybiBKU09OLnBhcnNlKHJhdykgYXMgTWFuaWZlc3Q7Cn0KCmV4cG9ydCBmdW5jdGlvbiBsaXN0VGVtcGxhdGVzUmVnaXN0cnkoY2F0ZWdvcnk/OiBzdHJpbmcpOiBUZW1wbGF0ZUVudHJ5W10gewogIGNvbnN0IGFsbCA9IGxvYWRNYW5pZmVzdCgpLnRlbXBsYXRlczsKICByZXR1cm4gY2F0ZWdvcnkgPyBhbGwuZmlsdGVyKHQgPT4gdC5jYXRlZ29yeSA9PT0gY2F0ZWdvcnkpIDogYWxsOwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0VGVtcGxhdGVFbnRyeShuYW1lOiBzdHJpbmcpOiBUZW1wbGF0ZUVudHJ5IHwgdW5kZWZpbmVkIHsKICByZXR1cm4gbGlzdFRlbXBsYXRlc1JlZ2lzdHJ5KCkuZmluZCh0ID0+IHQubmFtZSA9PT0gbmFtZSB8fCB0LmZpbGUgPT09IG5hbWUpOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVhZFRlbXBsYXRlKG5hbWU6IHN0cmluZyk6IHsgZW50cnk6IFRlbXBsYXRlRW50cnk7IGNvZGU6IHN0cmluZyB9IHwgdW5kZWZpbmVkIHsKICBjb25zdCBlbnRyeSA9IGdldFRlbXBsYXRlRW50cnkobmFtZSk7CiAgaWYgKCFlbnRyeSkgcmV0dXJuIHVuZGVmaW5lZDsKICByZXR1cm4geyBlbnRyeSwgY29kZTogZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihURU1QTEFURVNfRElSLCBlbnRyeS5maWxlKSwgJ3V0Zi04JykgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGluaXRUZW1wbGF0ZShuYW1lOiBzdHJpbmcsIHRhcmdldERpcjogc3RyaW5nLCBmaWxlbmFtZT86IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgdHBsID0gcmVhZFRlbXBsYXRlKG5hbWUpOwogIGlmICghdHBsKSB0aHJvdyBuZXcgRXJyb3IoYFVua25vd24gdGVtcGxhdGUgIiR7bmFtZX0iLiBSdW4gInBlcmNoYW5jZS1nZW4gdGVtcGxhdGVzIiB0byBsaXN0IGF2YWlsYWJsZSB0ZW1wbGF0ZXMuYCk7CiAgZnMubWtkaXJTeW5jKHRhcmdldERpciwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgY29uc3Qgb3V0ID0gcGF0aC5qb2luKHRhcmdldERpciwgZmlsZW5hbWUgfHwgdHBsLmVudHJ5LmZpbGUpOwogIGZzLndyaXRlRmlsZVN5bmMob3V0LCB0cGwuY29kZSwgJ3V0Zi04Jyk7CiAgcmV0dXJuIG91dDsKfQo=
+/**
+ * Curated .perchance template registry shipped with the package.
+ * Every template is validated by CI (lint + deterministic preview).
+ */
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+export interface TemplateEntry {
+  name: string;
+  file: string;
+  category: string;
+  description: string;
+  tags: string[];
+}
+
+interface Manifest {
+  version: string;
+  templates: TemplateEntry[];
+}
+
+const TEMPLATES_DIR = fileURLToPath(new URL('../../templates/', import.meta.url));
+
+function loadManifest(): Manifest {
+  const raw = fs.readFileSync(path.join(TEMPLATES_DIR, 'manifest.json'), 'utf-8');
+  return JSON.parse(raw) as Manifest;
+}
+
+export function listTemplatesRegistry(category?: string): TemplateEntry[] {
+  const all = loadManifest().templates;
+  return category ? all.filter(t => t.category === category) : all;
+}
+
+export function getTemplateEntry(name: string): TemplateEntry | undefined {
+  return listTemplatesRegistry().find(t => t.name === name || t.file === name);
+}
+
+export function readTemplate(name: string): { entry: TemplateEntry; code: string } | undefined {
+  const entry = getTemplateEntry(name);
+  if (!entry) return undefined;
+  return { entry, code: fs.readFileSync(path.join(TEMPLATES_DIR, entry.file), 'utf-8') };
+}
+
+export function initTemplate(name: string, targetDir: string, filename?: string): string {
+  const tpl = readTemplate(name);
+  if (!tpl) throw new Error(`Unknown template "${name}". Run "perchance-gen templates" to list available templates.`);
+  fs.mkdirSync(targetDir, { recursive: true });
+  const out = path.join(targetDir, filename || tpl.entry.file);
+  fs.writeFileSync(out, tpl.code, 'utf-8');
+  return out;
+}

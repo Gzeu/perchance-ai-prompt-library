@@ -1,1 +1,221 @@
-IyBDb250cmlidXRpbmcgdG8gUGVyY2hhbmNlIEFJIFByb21wdCBMaWJyYXJ5Cgrwn46JIFRoYW5rIHlvdSBmb3IgY29uc2lkZXJpbmcgY29udHJpYnV0aW5nIHRvIG91ciBwcm9qZWN0ISBXZSB3ZWxjb21lIGNvbnRyaWJ1dGlvbnMgZnJvbSB0aGUgY29tbXVuaXR5LgoKIyMg8J+agCBRdWljayBTdGFydAoKMS4gKipGb3JrKiogdGhlIHJlcG9zaXRvcnkKMi4gKipDbG9uZSoqIHlvdXIgZm9yayBsb2NhbGx5CjMuICoqSW5zdGFsbCoqIGRlcGVuZGVuY2llczogYG5wbSBpbnN0YWxsYAo0LiAqKlNldCB1cCoqIHdlYiBkZXBlbmRlbmNpZXM6IGBjZCB3ZWIgJiYgbnBtIGluc3RhbGxgCjUuICoqQ3JlYXRlKiogYSBmZWF0dXJlIGJyYW5jaDogYGdpdCBjaGVja291dCAtYiBmZWF0dXJlL2FtYXppbmctZmVhdHVyZWAKNi4gKipNYWtlKiogeW91ciBjaGFuZ2VzCjcuICoqVGVzdCoqIHlvdXIgY2hhbmdlczogYG5wbSB0ZXN0YAo4LiAqKkNvbW1pdCoqIHlvdXIgY2hhbmdlczogYGdpdCBjb21taXQgLW0gJ2ZlYXQ6IGFkZCBhbWF6aW5nIGZlYXR1cmUnYAo5LiAqKlB1c2gqKiB0byB5b3VyIGJyYW5jaDogYGdpdCBwdXNoIG9yaWdpbiBmZWF0dXJlL2FtYXppbmctZmVhdHVyZWAKMTAuICoqT3BlbioqIGEgUHVsbCBSZXF1ZXN0CgojIyDwn4+X77iPIERldmVsb3BtZW50IFNldHVwCgojIyMgUHJlcmVxdWlzaXRlcwotIE5vZGUuanMgPj0gMTQuMC4wCi0gbnBtID49IDYuMC4wCgojIyMgSW5zdGFsbGF0aW9uCmBgYGJhc2gKIyBDbG9uZSB0aGUgcmVwb3NpdG9yeQpnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL0d6ZXUvcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5LmdpdApjZCBwZXJjaGFuY2UtYWktcHJvbXB0LWxpYnJhcnkKCiMgSW5zdGFsbCBkZXBlbmRlbmNpZXMKbnBtIGluc3RhbGwKCiMgSW5zdGFsbCB3ZWIgZGVwZW5kZW5jaWVzCmNkIHdlYiAmJiBucG0gaW5zdGFsbCAmJiBjZCAuLgoKIyBMaW5rIGZvciBnbG9iYWwgdGVzdGluZwpucG0gbGluawpgYGAKCiMjIyBSdW5uaW5nIFRlc3RzCmBgYGJhc2gKIyBSdW4gYWxsIHRlc3RzCm5wbSB0ZXN0CgojIFJ1biBDTEkgdGVzdHMKbnBtIHJ1biB0ZXN0OmNsaQoKIyBSdW4gc3BlY2lmaWMgdGVzdApucG0gdGVzdCAtLSAtLXRlc3ROYW1lUGF0dGVybj0ic3BlY2lmaWMgdGVzdCIKYGBgCgojIyMgRGV2ZWxvcG1lbnQgU2NyaXB0cwpgYGBiYXNoCiMgU3RhcnQgZGV2ZWxvcG1lbnQgc2VydmVyCm5wbSBydW4gZGV2CgojIFN0YXJ0IHdlYiBpbnRlcmZhY2UKY2Qgd2ViICYmIG5wbSBydW4gZGV2CgojIFJ1biBsaW50aW5nCm5wbSBydW4gbGludAoKIyBUZXN0IENMSSBmdW5jdGlvbmFsaXR5Cm5wbSBydW4gdGVzdDpnZW5lcmF0ZQpucG0gcnVuIHRlc3Q6YmF0Y2gKYGBgCgojIyDwn5OLIENvbnRyaWJ1dGlvbiBHdWlkZWxpbmVzCgojIyMg8J+OqCBBZGRpbmcgTmV3IEFydCBTdHlsZXMKMS4gRWRpdCBgc3JjL2RhdGEvc3R5bGVzLmpzb25gCjIuIEZvbGxvdyB0aGUgZXhpc3Rpbmcgc3RydWN0dXJlOgpgYGBqc29uCnsKICAia2V5IjogInN0eWxlX25hbWUiLAogICJuYW1lIjogIkRpc3BsYXkgTmFtZSIsCiAgImRlc2NyaXB0aW9uIjogIkRldGFpbGVkIGRlc2NyaXB0aW9uIiwKICAiY2F0ZWdvcnkiOiAiQ2F0ZWdvcnkiLAogICJ0YWdzIjogWyJ0YWcxIiwgInRhZzIiXSwKICAidmFyaWFibGVzIjogWyJ2YXJpYWJsZTEiLCAidmFyaWFibGUyIl0sCiAgImFydGlzdHMiOiBbIkFydGlzdCBOYW1lIl0sCiAgImV4YW1wbGVzIjogWyJleGFtcGxlMSIsICJleGFtcGxlMiJdLAogICJwb3B1bGFyaXR5IjogODUsCiAgInJlY29tbWVuZGVkIjogdHJ1ZQp9CmBgYAozLiBBZGQgYXBwcm9wcmlhdGUgdGVzdCBjYXNlcwo0LiBVcGRhdGUgZG9jdW1lbnRhdGlvbgoKIyMjIPCfkajigI3wn46oIEFkZGluZyBBcnRpc3RzCjEuIEVkaXQgYHNyYy9kYXRhL2FydGlzdHMuanNvbmAKMi4gSW5jbHVkZTogbmFtZSwgcGVyaW9kLCBjb3VudHJ5LCBwb3B1bGFyaXR5LCBrZXl3b3JkcwozLiBFbnN1cmUgaGlzdG9yaWNhbCBhY2N1cmFjeQoKIyMjIPCfjq8gQWRkaW5nIFN1YmplY3RzIG9yIFRoZW1lcwoxLiBFZGl0IHJlc3BlY3RpdmUgSlNPTiBmaWxlcyBpbiBgc3JjL2RhdGEvYAoyLiBNYWludGFpbiBjb25zaXN0ZW50IHN0cnVjdHVyZQozLiBBZGQgcmVsZXZhbnQgY2F0ZWdvcmllcyBhbmQgZGVzY3JpcHRpb25zCgojIyMg8J+QmyBCdWcgRml4ZXMKMS4gKipJZGVudGlmeSoqIHRoZSBpc3N1ZSBjbGVhcmx5CjIuICoqV3JpdGUqKiBhIGZhaWxpbmcgdGVzdCBpZiBwb3NzaWJsZQozLiAqKkZpeCoqIHRoZSBpc3N1ZQo0LiAqKkVuc3VyZSoqIHRlc3RzIHBhc3MKNS4gKipVcGRhdGUqKiBkb2N1bWVudGF0aW9uIGlmIG5lZWRlZAoKIyMjIOKcqCBOZXcgRmVhdHVyZXMKMS4gKipEaXNjdXNzKiogbWFqb3IgZmVhdHVyZXMgaW4gYW4gaXNzdWUgZmlyc3QKMi4gKipGb2xsb3cqKiBleGlzdGluZyBjb2RlIHBhdHRlcm5zCjMuICoqQWRkKiogY29tcHJlaGVuc2l2ZSB0ZXN0cwo0LiAqKlVwZGF0ZSoqIGRvY3VtZW50YXRpb24KNS4gKipDb25zaWRlcioqIGJhY2t3YXJkIGNvbXBhdGliaWxpdHkKCiMjIPCfp6ogVGVzdGluZyBHdWlkZWxpbmVzCgojIyMgVGVzdCBDYXRlZ29yaWVzCi0gKipVbml0IFRlc3RzKio6IEluZGl2aWR1YWwgZnVuY3Rpb25zIGFuZCBjb21wb25lbnRzCi0gKipJbnRlZ3JhdGlvbiBUZXN0cyoqOiBDTEkgY29tbWFuZHMgYW5kIHdvcmtmbG93cwotICoqRTJFIFRlc3RzKio6IENvbXBsZXRlIHVzZXIgc2NlbmFyaW9zCgojIyMgV3JpdGluZyBUZXN0cwpgYGBqYXZhc2NyaXB0Ci8vIEV4YW1wbGUgdGVzdCBzdHJ1Y3R1cmUKZGVzY3JpYmUoJ1Byb21wdEdlbmVyYXRvcicsICgpID0+IHsKICBpdCgnc2hvdWxkIGdlbmVyYXRlIHZhbGlkIHByb21wdHMnLCAoKSA9PiB7CiAgICBjb25zdCBnZW5lcmF0b3IgPSBuZXcgUHJvbXB0R2VuZXJhdG9yKCk7CiAgICBjb25zdCByZXN1bHQgPSBnZW5lcmF0b3IuZ2VuZXJhdGUoJ2FuaW1lJywgJ3dhcnJpb3InKTsKICAgIAogICAgZXhwZWN0KHJlc3VsdCkudG9CZURlZmluZWQoKTsKICAgIGV4cGVjdChyZXN1bHQudGV4dCkudG9Db250YWluKCd3YXJyaW9yJyk7CiAgICBleHBlY3QocmVzdWx0Lm1ldGFkYXRhLnN0eWxlKS50b0JlKCdhbmltZScpOwogIH0pOwp9KTsKYGBgCgojIyDwn5OdIENvZGUgU3R5bGUKCiMjIyBKYXZhU2NyaXB0IFN0eWxlIEd1aWRlCi0gVXNlICoqRVM2KyoqIGZlYXR1cmVzCi0gKipTZW1pY29sb25zKiogcmVxdWlyZWQKLSAqKjIgc3BhY2VzKiogZm9yIGluZGVudGF0aW9uCi0gKipjYW1lbENhc2UqKiBmb3IgdmFyaWFibGVzIGFuZCBmdW5jdGlvbnMKLSAqKlBhc2NhbENhc2UqKiBmb3IgY2xhc3NlcwotICoqRGVzY3JpcHRpdmUqKiB2YXJpYWJsZSBuYW1lcwoKIyMjIENvbW1pdCBNZXNzYWdlIEZvcm1hdApXZSBmb2xsb3cgW0NvbnZlbnRpb25hbCBDb21taXRzXShodHRwczovL2NvbnZlbnRpb25hbGNvbW1pdHMub3JnLyk6CgpgYGAKdHlwZShzY29wZSk6IGRlc2NyaXB0aW9uCgpbb3B0aW9uYWwgYm9keV0KCltvcHRpb25hbCBmb290ZXJdCmBgYAoKKipUeXBlczoqKgotIGBmZWF0YDogTmV3IGZlYXR1cmUKLSBgZml4YDogQnVnIGZpeAotIGBkb2NzYDogRG9jdW1lbnRhdGlvbiBjaGFuZ2VzCi0gYHN0eWxlYDogQ29kZSBzdHlsZSBjaGFuZ2VzCi0gYHJlZmFjdG9yYDogQ29kZSByZWZhY3RvcmluZwotIGB0ZXN0YDogQWRkaW5nIHRlc3RzCi0gYGNob3JlYDogTWFpbnRlbmFuY2UgdGFza3MKCioqRXhhbXBsZXM6KioKLSBgZmVhdChjbGkpOiBhZGQgZnV6enkgc2VhcmNoIGZvciBzdHlsZXNgCi0gYGZpeChnZW5lcmF0b3IpOiByZXNvbHZlIHF1YWxpdHkgY2FsY3VsYXRpb24gYnVnYAotIGBkb2NzKHJlYWRtZSk6IHVwZGF0ZSBpbnN0YWxsYXRpb24gaW5zdHJ1Y3Rpb25zYAoKIyMg8J+OryBBcmVhcyBOZWVkaW5nIENvbnRyaWJ1dGlvbgoKIyMjIEhpZ2ggUHJpb3JpdHkKLSDwn46oICoqTW9yZSBhcnQgc3R5bGVzKiogKGVzcGVjaWFsbHkgcmVnaW9uYWwvY3VsdHVyYWwgc3R5bGVzKQotIPCfp6ogKipUZXN0IGNvdmVyYWdlKiogaW1wcm92ZW1lbnQKLSDwn5OWICoqRG9jdW1lbnRhdGlvbioqIGV4cGFuc2lvbgotIPCfjJAgKipJbnRlcm5hdGlvbmFsaXphdGlvbioqIChpMThuKQotIPCflKcgKipQZXJmb3JtYW5jZSoqIG9wdGltaXphdGlvbnMKCiMjIyBNZWRpdW0gUHJpb3JpdHkKLSDwn6e5ICoqTGludGVyIHJ1bGVzKiogYW5kIGN1cmF0ZWQgYC5wZXJjaGFuY2VgIHRlbXBsYXRlcwotIPCfk4ogKipBbmFseXRpY3MqKiBmZWF0dXJlcwotIPCfjrUgKipBdWRpbyBwcm9tcHQqKiBnZW5lcmF0aW9uCi0g8J+TsSAqKk1vYmlsZSB3ZWIqKiBpbnRlcmZhY2UKLSDwn5SMICoqUGx1Z2luIHN5c3RlbSoqCgojIyMgQmVnaW5uZXIgRnJpZW5kbHkKLSDwn5OdICoqRG9jdW1lbnRhdGlvbioqIGltcHJvdmVtZW50cwotIPCfjqggKipDU1MvVUkqKiBlbmhhbmNlbWVudHMKLSDwn6e5ICoqQ29kZSBjbGVhbnVwKioKLSDwn5OLICoqRXhhbXBsZSoqIGFkZGl0aW9ucwotIPCfj7fvuI8gKipJc3N1ZSBsYWJlbGluZyoqCgojIyDwn6SdIENvbW11bml0eSBHdWlkZWxpbmVzCgojIyMgQ29kZSBvZiBDb25kdWN0Ci0gQmUgKipyZXNwZWN0ZnVsKiogYW5kICoqaW5jbHVzaXZlKioKLSAqKkhlbHAqKiBuZXdjb21lcnMKLSAqKkNvbnN0cnVjdGl2ZSoqIGZlZWRiYWNrIG9ubHkKLSAqKkZvY3VzKiogb24gdGhlIHByb2plY3QgZ29hbHMKLSAqKkZvbGxvdyoqIEdpdEh1YidzIFRlcm1zIG9mIFNlcnZpY2UKCiMjIyBHZXR0aW5nIEhlbHAKLSDwn5KsICoqR2l0SHViIERpc2N1c3Npb25zKiogZm9yIHF1ZXN0aW9ucwotIPCfkJsgKipHaXRIdWIgSXNzdWVzKiogZm9yIGJ1Z3MKLSDwn5OnICoqRW1haWwqKiBmb3IgcHJpdmF0ZSBtYXR0ZXJzCi0g8J+TliAqKkRvY3VtZW50YXRpb24qKiBmb3IgZ3VpZGVzCgojIyMgUmVjb2duaXRpb24KQ29udHJpYnV0b3JzIHdpbGwgYmU6Ci0g4q2QICoqTGlzdGVkKiogaW4gQ09OVFJJQlVUT1JTLm1kCi0g8J+PhiAqKk1lbnRpb25lZCoqIGluIHJlbGVhc2Ugbm90ZXMKLSDwn5KdICoqQXBwcmVjaWF0ZWQqKiBpbiBjb21tdW5pdHkgdXBkYXRlcwoKIyMg8J+TnCBMaWNlbnNlCgpCeSBjb250cmlidXRpbmcsIHlvdSBhZ3JlZSB0aGF0IHlvdXIgY29udHJpYnV0aW9ucyB3aWxsIGJlIGxpY2Vuc2VkIHVuZGVyIHRoZSBNSVQgTGljZW5zZS4KCi0tLQoKKipUaGFuayB5b3UgZm9yIG1ha2luZyBQZXJjaGFuY2UgQUkgUHJvbXB0IExpYnJhcnkgYmV0dGVyISDwn46o4pyoKio=
+# Contributing to Perchance AI Prompt Library
+
+🎉 Thank you for considering contributing to our project! We welcome contributions from the community.
+
+## 🚀 Quick Start
+
+1. **Fork** the repository
+2. **Clone** your fork locally
+3. **Install** dependencies: `npm install`
+4. **Set up** web dependencies: `cd web && npm install`
+5. **Create** a feature branch: `git checkout -b feature/amazing-feature`
+6. **Make** your changes
+7. **Test** your changes: `npm test`
+8. **Commit** your changes: `git commit -m 'feat: add amazing feature'`
+9. **Push** to your branch: `git push origin feature/amazing-feature`
+10. **Open** a Pull Request
+
+## 🏗️ Development Setup
+
+### Prerequisites
+- Node.js >= 14.0.0
+- npm >= 6.0.0
+
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/Gzeu/perchance-ai-prompt-library.git
+cd perchance-ai-prompt-library
+
+# Install dependencies
+npm install
+
+# Install web dependencies
+cd web && npm install && cd ..
+
+# Link for global testing
+npm link
+```
+
+### Running Tests
+```bash
+# Run all tests
+npm test
+
+# Run CLI tests
+npm run test:cli
+
+# Run specific test
+npm test -- --testNamePattern="specific test"
+```
+
+### Development Scripts
+```bash
+# Start development server
+npm run dev
+
+# Start web interface
+cd web && npm run dev
+
+# Run linting
+npm run lint
+
+# Test CLI functionality
+npm run test:generate
+npm run test:batch
+```
+
+## 📋 Contribution Guidelines
+
+### 🎨 Adding New Art Styles
+1. Edit `src/data/styles.json`
+2. Follow the existing structure:
+```json
+{
+  "key": "style_name",
+  "name": "Display Name",
+  "description": "Detailed description",
+  "category": "Category",
+  "tags": ["tag1", "tag2"],
+  "variables": ["variable1", "variable2"],
+  "artists": ["Artist Name"],
+  "examples": ["example1", "example2"],
+  "popularity": 85,
+  "recommended": true
+}
+```
+3. Add appropriate test cases
+4. Update documentation
+
+### 👨‍🎨 Adding Artists
+1. Edit `src/data/artists.json`
+2. Include: name, period, country, popularity, keywords
+3. Ensure historical accuracy
+
+### 🎯 Adding Subjects or Themes
+1. Edit respective JSON files in `src/data/`
+2. Maintain consistent structure
+3. Add relevant categories and descriptions
+
+### 🐛 Bug Fixes
+1. **Identify** the issue clearly
+2. **Write** a failing test if possible
+3. **Fix** the issue
+4. **Ensure** tests pass
+5. **Update** documentation if needed
+
+### ✨ New Features
+1. **Discuss** major features in an issue first
+2. **Follow** existing code patterns
+3. **Add** comprehensive tests
+4. **Update** documentation
+5. **Consider** backward compatibility
+
+## 🧪 Testing Guidelines
+
+### Test Categories
+- **Unit Tests**: Individual functions and components
+- **Integration Tests**: CLI commands and workflows
+- **E2E Tests**: Complete user scenarios
+
+### Writing Tests
+```javascript
+// Example test structure
+describe('PromptGenerator', () => {
+  it('should generate valid prompts', () => {
+    const generator = new PromptGenerator();
+    const result = generator.generate('anime', 'warrior');
+    
+    expect(result).toBeDefined();
+    expect(result.text).toContain('warrior');
+    expect(result.metadata.style).toBe('anime');
+  });
+});
+```
+
+## 📝 Code Style
+
+### JavaScript Style Guide
+- Use **ES6+** features
+- **Semicolons** required
+- **2 spaces** for indentation
+- **camelCase** for variables and functions
+- **PascalCase** for classes
+- **Descriptive** variable names
+
+### Commit Message Format
+We follow [Conventional Commits](https://conventionalcommits.org/):
+
+```
+type(scope): description
+
+[optional body]
+
+[optional footer]
+```
+
+**Types:**
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation changes
+- `style`: Code style changes
+- `refactor`: Code refactoring
+- `test`: Adding tests
+- `chore`: Maintenance tasks
+
+**Examples:**
+- `feat(cli): add fuzzy search for styles`
+- `fix(generator): resolve quality calculation bug`
+- `docs(readme): update installation instructions`
+
+## 🎯 Areas Needing Contribution
+
+### High Priority
+- 🎨 **More art styles** (especially regional/cultural styles)
+- 🧪 **Test coverage** improvement
+- 📖 **Documentation** expansion
+- 🌐 **Internationalization** (i18n)
+- 🔧 **Performance** optimizations
+
+### Medium Priority
+- 🧹 **Linter rules** and curated `.perchance` templates
+- 📊 **Analytics** features
+- 🎵 **Audio prompt** generation
+- 📱 **Mobile web** interface
+- 🔌 **Plugin system**
+
+### Beginner Friendly
+- 📝 **Documentation** improvements
+- 🎨 **CSS/UI** enhancements
+- 🧹 **Code cleanup**
+- 📋 **Example** additions
+- 🏷️ **Issue labeling**
+
+## 🤝 Community Guidelines
+
+### Code of Conduct
+- Be **respectful** and **inclusive**
+- **Help** newcomers
+- **Constructive** feedback only
+- **Focus** on the project goals
+- **Follow** GitHub's Terms of Service
+
+### Getting Help
+- 💬 **GitHub Discussions** for questions
+- 🐛 **GitHub Issues** for bugs
+- 📧 **Email** for private matters
+- 📖 **Documentation** for guides
+
+### Recognition
+Contributors will be:
+- ⭐ **Listed** in CONTRIBUTORS.md
+- 🏆 **Mentioned** in release notes
+- 💝 **Appreciated** in community updates
+
+## 📜 License
+
+By contributing, you agree that your contributions will be licensed under the MIT License.
+
+---
+
+**Thank you for making Perchance AI Prompt Library better! 🎨✨**

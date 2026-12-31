@@ -1,1 +1,159 @@
-aW1wb3J0IHsgc2NyYXBlR2VuZXJhdG9yV2l0aEpzZG9tIH0gZnJvbSAnLi4vcGxheXdyaWdodC9zY3JhcGVyLmpzJzsKaW1wb3J0IHsgcHJldmlld1JvbGxzIH0gZnJvbSAnLi4vY29yZS9leHBvcnRlci5qcyc7CmltcG9ydCB7IGxpbnRQZXJjaGFuY2UsIGZvcm1hdFBlcmNoYW5jZSB9IGZyb20gJy4uL2NvcmUvcGVyY2hhbmNlLXBhcnNlci5qcyc7CmltcG9ydCB7IGxpc3RUZW1wbGF0ZXNSZWdpc3RyeSwgcmVhZFRlbXBsYXRlIH0gZnJvbSAnLi4vY29yZS90ZW1wbGF0ZS1yZWdpc3RyeS5qcyc7CmltcG9ydCBmcyBmcm9tICdmcyc7CmltcG9ydCBwYXRoIGZyb20gJ3BhdGgnOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAndXJsJzsKaW1wb3J0IGh0dHAgZnJvbSAnaHR0cCc7CmltcG9ydCB0eXBlIHsgSW5jb21pbmdNZXNzYWdlLCBTZXJ2ZXJSZXNwb25zZSB9IGZyb20gJ2h0dHAnOwoKY29uc3QgX19maWxlbmFtZSA9IGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKTsKY29uc3QgX19kaXJuYW1lID0gcGF0aC5kaXJuYW1lKF9fZmlsZW5hbWUpOwoKZnVuY3Rpb24gc2VuZEpzb24ocmVzOiBTZXJ2ZXJSZXNwb25zZSwgc3RhdHVzOiBudW1iZXIsIGRhdGE6IHVua25vd24pIHsKICByZXMud3JpdGVIZWFkKHN0YXR1cywgeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0pOwogIHJlcy5lbmQoSlNPTi5zdHJpbmdpZnkoZGF0YSkpOwp9CgpmdW5jdGlvbiBzZW5kRmlsZShyZXM6IFNlcnZlclJlc3BvbnNlLCBmaWxlUGF0aDogc3RyaW5nLCBjb250ZW50VHlwZTogc3RyaW5nKSB7CiAgY29uc3QgY29udGVudCA9IGZzLnJlYWRGaWxlU3luYyhmaWxlUGF0aCwgJ3V0Zi04Jyk7CiAgcmVzLndyaXRlSGVhZCgyMDAsIHsgJ0NvbnRlbnQtVHlwZSc6IGNvbnRlbnRUeXBlIH0pOwogIHJlcy5lbmQoY29udGVudCk7Cn0KCmZ1bmN0aW9uIGdldEJvZHkocmVxOiBJbmNvbWluZ01lc3NhZ2UpOiBQcm9taXNlPHN0cmluZz4gewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBsZXQgYm9keSA9ICcnOwogICAgcmVxLm9uKCdkYXRhJywgY2h1bmsgPT4gKGJvZHkgKz0gY2h1bmspKTsKICAgIHJlcS5vbignZW5kJywgKCkgPT4gcmVzb2x2ZShib2R5KSk7CiAgICByZXEub24oJ2Vycm9yJywgcmVqZWN0KTsKICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVVpU2VydmVyKHBvcnQgPSAzMDAwKTogUHJvbWlzZTx2b2lkPiB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgIGNvbnN0IHNlcnZlciA9IGh0dHAuY3JlYXRlU2VydmVyKGFzeW5jIChyZXE6IEluY29taW5nTWVzc2FnZSwgcmVzOiBTZXJ2ZXJSZXNwb25zZSkgPT4gewogICAgICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlcS51cmwgfHwgJy8nLCBgaHR0cDovL2xvY2FsaG9zdDoke3BvcnR9YCk7CgogICAgICAvLyBTZXJ2ZSB0aGUgd2ViIFVJCiAgICAgIGlmICh1cmwucGF0aG5hbWUgPT09ICcvJyB8fCB1cmwucGF0aG5hbWUgPT09ICcvaW5kZXguaHRtbCcpIHsKICAgICAgICBzZW5kRmlsZShyZXMsIHBhdGguam9pbihfX2Rpcm5hbWUsICdpbmRleC5odG1sJyksICd0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLTgnKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIC8vIFNjcmFwZSBlbmRwb2ludCDigJQgdXNlcyBqc2RvbSAobm8gYnJvd3NlciBuZWVkZWQpCiAgICAgIGlmICh1cmwucGF0aG5hbWUgPT09ICcvYXBpL3NjcmFwZScpIHsKICAgICAgICBjb25zdCBnZW5lcmF0b3JVcmwgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgndXJsJyk7CiAgICAgICAgaWYgKCFnZW5lcmF0b3JVcmwpIHsKICAgICAgICAgIHNlbmRKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnTWlzc2luZyB1cmwgcGFyYW1ldGVyJyB9KTsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CgogICAgICAgIHRyeSB7CiAgICAgICAgICBjb25zdCBzY3JhcGVkID0gYXdhaXQgc2NyYXBlR2VuZXJhdG9yV2l0aEpzZG9tKGdlbmVyYXRvclVybCk7CiAgICAgICAgICBjb25zdCB2YWxpZGF0aW9uID0gdmFsaWRhdGVQZXJjaGFuY2Uoc2NyYXBlZC5jb2RlKTsKICAgICAgICAgIGNvbnN0IHByZXZpZXcgPSBwcmV2aWV3Um9sbHMoc2NyYXBlZC5jb2RlLCA4KTsKCiAgICAgICAgICBzZW5kSnNvbihyZXMsIDIwMCwgewogICAgICAgICAgICBzdWNjZXNzOiB0cnVlLAogICAgICAgICAgICB1cmw6IHNjcmFwZWQudXJsLAogICAgICAgICAgICBuYW1lOiBzY3JhcGVkLm5hbWUsCiAgICAgICAgICAgIGNvZGU6IHNjcmFwZWQuY29kZSwKICAgICAgICAgICAgZGVzY3JpcHRpb246IHNjcmFwZWQuZGVzY3JpcHRpb24sCiAgICAgICAgICAgIHNjcmFwZWRBdDogc2NyYXBlZC5zY3JhcGVkQXQsCiAgICAgICAgICAgIHZhbGlkYXRpb246IHsKICAgICAgICAgICAgICB2YWxpZDogdmFsaWRhdGlvbi52YWxpZCwKICAgICAgICAgICAgICBzdGF0czogdmFsaWRhdGlvbi5zdGF0cywKICAgICAgICAgICAgfSwKICAgICAgICAgICAgcHJldmlldywKICAgICAgICAgICAgcHJldmlld0NvdW50OiBwcmV2aWV3Lmxlbmd0aCwKICAgICAgICAgIH0pOwogICAgICAgIH0gY2F0Y2ggKGVycjogYW55KSB7CiAgICAgICAgICBzZW5kSnNvbihyZXMsIDUwMCwgeyBzdWNjZXNzOiBmYWxzZSwgZXJyb3I6IGVyci5tZXNzYWdlIH0pOwogICAgICAgIH0KICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIC8vIFByZXZpZXcgZW5kcG9pbnQg4oCUIGxvY2FsIHJvbGwgcHJldmlldwogICAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL2FwaS9wcmV2aWV3JyAmJiByZXEubWV0aG9kID09PSAnUE9TVCcpIHsKICAgICAgICBjb25zdCBib2R5ID0gSlNPTi5wYXJzZShhd2FpdCBnZXRCb2R5KHJlcSkpOwogICAgICAgIGNvbnN0IGNvZGUgPSBib2R5LmNvZGUgfHwgJyc7CiAgICAgICAgY29uc3QgY291bnQgPSBib2R5LmNvdW50IHx8IDg7CiAgICAgICAgY29uc3Qgcm9sbHMgPSBwcmV2aWV3Um9sbHMoY29kZSwgY291bnQpOwogICAgICAgIGNvbnN0IHZhbGlkYXRpb24gPSB2YWxpZGF0ZVBlcmNoYW5jZShjb2RlKTsKICAgICAgICBzZW5kSnNvbihyZXMsIDIwMCwgewogICAgICAgICAgcm9sbHMsCiAgICAgICAgICB2YWxpZGF0aW9uOiB7CiAgICAgICAgICAgIHZhbGlkOiB2YWxpZGF0aW9uLnZhbGlkLAogICAgICAgICAgICBzdGF0czogdmFsaWRhdGlvbi5zdGF0cywKICAgICAgICAgIH0sCiAgICAgICAgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICAvLyBMaW50IGVuZHBvaW50IOKAlCBmdWxsIGRpYWdub3N0aWNzIHdpdGggY29kZXMsIHBvc2l0aW9ucyBhbmQgaGludHMKICAgICAgaWYgKHVybC5wYXRobmFtZSA9PT0gJy9hcGkvY2hlY2snICYmIHJlcS5tZXRob2QgPT09ICdQT1NUJykgewogICAgICAgIGNvbnN0IGJvZHkgPSBKU09OLnBhcnNlKGF3YWl0IGdldEJvZHkocmVxKSk7CiAgICAgICAgc2VuZEpzb24ocmVzLCAyMDAsIGxpbnRQZXJjaGFuY2UoU3RyaW5nKGJvZHkuY29kZSB8fCAnJyksIHsgc3RyaWN0OiBCb29sZWFuKGJvZHkuc3RyaWN0KSB9KSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICAvLyBGb3JtYXQgZW5kcG9pbnQKICAgICAgaWYgKHVybC5wYXRobmFtZSA9PT0gJy9hcGkvZm9ybWF0JyAmJiByZXEubWV0aG9kID09PSAnUE9TVCcpIHsKICAgICAgICBjb25zdCBib2R5ID0gSlNPTi5wYXJzZShhd2FpdCBnZXRCb2R5KHJlcSkpOwogICAgICAgIHNlbmRKc29uKHJlcywgMjAwLCBmb3JtYXRQZXJjaGFuY2UoU3RyaW5nKGJvZHkuY29kZSB8fCAnJyksIHsKICAgICAgICAgIGluZGVudDogdHlwZW9mIGJvZHkuaW5kZW50ID09PSAnbnVtYmVyJyA/IGJvZHkuaW5kZW50IDogMiwKICAgICAgICB9KSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICAvLyBDdXJhdGVkIHRlbXBsYXRlcwogICAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL2FwaS90ZW1wbGF0ZXMnKSB7CiAgICAgICAgc2VuZEpzb24ocmVzLCAyMDAsIHsgdGVtcGxhdGVzOiBsaXN0VGVtcGxhdGVzUmVnaXN0cnkoKSB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGlmICh1cmwucGF0aG5hbWUgPT09ICcvYXBpL3RlbXBsYXRlJykgewogICAgICAgIGNvbnN0IG5hbWUgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgnbmFtZScpIHx8ICcnOwogICAgICAgIGNvbnN0IHRwbCA9IHJlYWRUZW1wbGF0ZShuYW1lKTsKICAgICAgICBpZiAoIXRwbCkgeyBzZW5kSnNvbihyZXMsIDQwNCwgeyBlcnJvcjogJ1RlbXBsYXRlIG5vdCBmb3VuZCcgfSk7IHJldHVybjsgfQogICAgICAgIHNlbmRKc29uKHJlcywgMjAwLCB0cGwpOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgLy8gVmFsaWRhdGUgZW5kcG9pbnQgKGxlZ2FjeSkKICAgICAgaWYgKHVybC5wYXRobmFtZSA9PT0gJy9hcGkvdmFsaWRhdGUnICYmIHJlcS5tZXRob2QgPT09ICdQT1NUJykgewogICAgICAgIGNvbnN0IGJvZHkgPSBKU09OLnBhcnNlKGF3YWl0IGdldEJvZHkocmVxKSk7CiAgICAgICAgY29uc3QgY29kZSA9IGJvZHkuY29kZSB8fCAnJzsKICAgICAgICBzZW5kSnNvbihyZXMsIDIwMCwgbGludFBlcmNoYW5jZShjb2RlKSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICAvLyBEb3dubG9hZCBlbmRwb2ludAogICAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL2FwaS9kb3dubG9hZCcgJiYgcmVxLm1ldGhvZCA9PT0gJ1BPU1QnKSB7CiAgICAgICAgY29uc3QgYm9keSA9IEpTT04ucGFyc2UoYXdhaXQgZ2V0Qm9keShyZXEpKTsKICAgICAgICBjb25zdCBjb2RlID0gYm9keS5jb2RlIHx8ICcnOwogICAgICAgIGNvbnN0IGZpbGVuYW1lID0gYm9keS5maWxlbmFtZSB8fCAnZ2VuZXJhdG9yLnBlcmNoYW5jZSc7CiAgICAgICAgY29uc3QgaGVhZGVyID0gYC8vIEdlbmVyYXRlZCBieSBQZXJjaGFuY2UgQUkgVG9vbGtpdFxuLy8gaHR0cHM6Ly9naXRodWIuY29tL0d6ZXUvcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5XG4vLyBQYXN0ZSB0aGlzIGF0IGh0dHBzOi8vcGVyY2hhbmNlLm9yZy9taW5pbWFsI2VkaXRcblxuYDsKICAgICAgICByZXMud3JpdGVIZWFkKDIwMCwgewogICAgICAgICAgJ0NvbnRlbnQtVHlwZSc6ICd0ZXh0L3BsYWluJywKICAgICAgICAgICdDb250ZW50LURpc3Bvc2l0aW9uJzogYGF0dGFjaG1lbnQ7IGZpbGVuYW1lPSIke2ZpbGVuYW1lfSJgLAogICAgICAgIH0pOwogICAgICAgIHJlcy5lbmQoaGVhZGVyICsgY29kZSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICAvLyBOb3QgZm91bmQKICAgICAgc2VuZEpzb24ocmVzLCA0MDQsIHsgZXJyb3I6ICdOb3QgZm91bmQuIFRyeSAvJyB9KTsKICAgIH0pOwoKICAgIHNlcnZlci5saXN0ZW4ocG9ydCwgKCkgPT4gewogICAgICBjb25zb2xlLmxvZyhgXG7wn46yIFBlcmNoYW5jZSBVSSAg4oCUICBodHRwOi8vbG9jYWxob3N0OiR7cG9ydH1gKTsKICAgICAgY29uc29sZS5sb2coJ1NjcmFwZSBwZXJjaGFuY2Uub3JnIGdlbmVyYXRvcnMgaW4geW91ciBicm93c2VyLCBubyBicm93c2VyIG5lZWRlZC4nKTsKICAgICAgcmVzb2x2ZSgpOwogICAgfSk7CgogICAgc2VydmVyLm9uKCdlcnJvcicsIHJlamVjdCk7CiAgfSk7Cn0K
+import { scrapeGeneratorWithJsdom } from '../playwright/scraper.js';
+import { previewRolls } from '../core/exporter.js';
+import { lintPerchance, formatPerchance } from '../core/perchance-parser.js';
+import { listTemplatesRegistry, readTemplate } from '../core/template-registry.js';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import http from 'http';
+import type { IncomingMessage, ServerResponse } from 'http';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+function sendJson(res: ServerResponse, status: number, data: unknown) {
+  res.writeHead(status, { 'Content-Type': 'application/json' });
+  res.end(JSON.stringify(data));
+}
+
+function sendFile(res: ServerResponse, filePath: string, contentType: string) {
+  const content = fs.readFileSync(filePath, 'utf-8');
+  res.writeHead(200, { 'Content-Type': contentType });
+  res.end(content);
+}
+
+function getBody(req: IncomingMessage): Promise<string> {
+  return new Promise((resolve, reject) => {
+    let body = '';
+    req.on('data', chunk => (body += chunk));
+    req.on('end', () => resolve(body));
+    req.on('error', reject);
+  });
+}
+
+export function createUiServer(port = 3000): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const server = http.createServer(async (req: IncomingMessage, res: ServerResponse) => {
+      const url = new URL(req.url || '/', `http://localhost:${port}`);
+
+      // Serve the web UI
+      if (url.pathname === '/' || url.pathname === '/index.html') {
+        sendFile(res, path.join(__dirname, 'index.html'), 'text/html; charset=utf-8');
+        return;
+      }
+
+      // Scrape endpoint — uses jsdom (no browser needed)
+      if (url.pathname === '/api/scrape') {
+        const generatorUrl = url.searchParams.get('url');
+        if (!generatorUrl) {
+          sendJson(res, 400, { error: 'Missing url parameter' });
+          return;
+        }
+
+        try {
+          const scraped = await scrapeGeneratorWithJsdom(generatorUrl);
+          const validation = validatePerchance(scraped.code);
+          const preview = previewRolls(scraped.code, 8);
+
+          sendJson(res, 200, {
+            success: true,
+            url: scraped.url,
+            name: scraped.name,
+            code: scraped.code,
+            description: scraped.description,
+            scrapedAt: scraped.scrapedAt,
+            validation: {
+              valid: validation.valid,
+              stats: validation.stats,
+            },
+            preview,
+            previewCount: preview.length,
+          });
+        } catch (err: any) {
+          sendJson(res, 500, { success: false, error: err.message });
+        }
+        return;
+      }
+
+      // Preview endpoint — local roll preview
+      if (url.pathname === '/api/preview' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        const code = body.code || '';
+        const count = body.count || 8;
+        const rolls = previewRolls(code, count);
+        const validation = validatePerchance(code);
+        sendJson(res, 200, {
+          rolls,
+          validation: {
+            valid: validation.valid,
+            stats: validation.stats,
+          },
+        });
+        return;
+      }
+
+      // Lint endpoint — full diagnostics with codes, positions and hints
+      if (url.pathname === '/api/check' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        sendJson(res, 200, lintPerchance(String(body.code || ''), { strict: Boolean(body.strict) }));
+        return;
+      }
+
+      // Format endpoint
+      if (url.pathname === '/api/format' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        sendJson(res, 200, formatPerchance(String(body.code || ''), {
+          indent: typeof body.indent === 'number' ? body.indent : 2,
+        }));
+        return;
+      }
+
+      // Curated templates
+      if (url.pathname === '/api/templates') {
+        sendJson(res, 200, { templates: listTemplatesRegistry() });
+        return;
+      }
+
+      if (url.pathname === '/api/template') {
+        const name = url.searchParams.get('name') || '';
+        const tpl = readTemplate(name);
+        if (!tpl) { sendJson(res, 404, { error: 'Template not found' }); return; }
+        sendJson(res, 200, tpl);
+        return;
+      }
+
+      // Validate endpoint (legacy)
+      if (url.pathname === '/api/validate' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        const code = body.code || '';
+        sendJson(res, 200, lintPerchance(code));
+        return;
+      }
+
+      // Download endpoint
+      if (url.pathname === '/api/download' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        const code = body.code || '';
+        const filename = body.filename || 'generator.perchance';
+        const header = `// Generated by Perchance AI Toolkit\n// https://github.com/Gzeu/perchance-ai-prompt-library\n// Paste this at https://perchance.org/minimal#edit\n\n`;
+        res.writeHead(200, {
+          'Content-Type': 'text/plain',
+          'Content-Disposition': `attachment; filename="${filename}"`,
+        });
+        res.end(header + code);
+        return;
+      }
+
+      // Not found
+      sendJson(res, 404, { error: 'Not found. Try /' });
+    });
+
+    server.listen(port, () => {
+      console.log(`\n🎲 Perchance UI  —  http://localhost:${port}`);
+      console.log('Scrape perchance.org generators in your browser, no browser needed.');
+      resolve();
+    });
+
+    server.on('error', reject);
+  });
+}

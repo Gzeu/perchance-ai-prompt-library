@@ -1,1 +1,18 @@
-IyBDT0RFT1dORVJTIC0gR3pldS9wZXJjaGFuY2UtYWktcHJvbXB0LWxpYnJhcnkKIyBBbGwgY2hhbmdlcyByZXF1aXJlIHJldmlldyBmcm9tIEBHemV1CgojIERlZmF1bHQgb3duZXIgZm9yIGV2ZXJ5dGhpbmcKKiBAR3pldQoKIyBDcml0aWNhbCBjb25maWcgZmlsZXMgLSBhbHdheXMgcmVxdWlyZSBvd25lciByZXZpZXcKLmdpdGh1Yi8gQEd6ZXUKcGFja2FnZS5qc29uIEBHemV1CnBhY2thZ2UtbG9jay5qc29uIEBHemV1CkRvY2tlcmZpbGUgQEd6ZXUKdmVyY2VsLmpzb24gQEd6ZXUKdHNjb25maWcuanNvbiBAR3pldQoKIyBTb3VyY2UgY29kZQpzcmMvIEBHemV1CmJpbi8gQEd6ZXUKd2ViLyBAR3pldQo=
+# CODEOWNERS - Gzeu/perchance-ai-prompt-library
+# All changes require review from @Gzeu
+
+# Default owner for everything
+* @Gzeu
+
+# Critical config files - always require owner review
+.github/ @Gzeu
+package.json @Gzeu
+package-lock.json @Gzeu
+Dockerfile @Gzeu
+vercel.json @Gzeu
+tsconfig.json @Gzeu
+
+# Source code
+src/ @Gzeu
+bin/ @Gzeu
+web/ @Gzeu

@@ -1,1 +1,291 @@
-LyoqCiAqIEV4cG9ydCAucGVyY2hhbmNlIGZpbGVzLCBzZWVkZWQgbG9jYWwgcHJldmlldywgcm9sbCBhbmFseXNpcyBhbmQgSFRNTCBwYWNrcy4KICovCmltcG9ydCBmcyBmcm9tICdmcyc7CmltcG9ydCBwYXRoIGZyb20gJ3BhdGgnOwoKZXhwb3J0IGludGVyZmFjZSBFeHBvcnRPcHRpb25zIHsKICBmaWxlbmFtZT86IHN0cmluZzsKICBvdXRwdXREaXI/OiBzdHJpbmc7CiAgY2xpcGJvYXJkPzogYm9vbGVhbjsKICBhZGRIZWFkZXI/OiBib29sZWFuOwp9CgpleHBvcnQgaW50ZXJmYWNlIFByZXZpZXdPcHRpb25zIHsKICBzZWVkPzogbnVtYmVyOwp9CgpleHBvcnQgaW50ZXJmYWNlIEFuYWx5emVPcHRpb25zIGV4dGVuZHMgUHJldmlld09wdGlvbnMgewogIHJvbGxzPzogbnVtYmVyOwp9CgpleHBvcnQgaW50ZXJmYWNlIFJvbGxBbmFseXNpcyB7CiAgc2VlZD86IG51bWJlcjsKICByb2xsczogbnVtYmVyOwogIHNhbXBsZXM6IHN0cmluZ1tdOwogIHVuaXF1ZUNvdW50OiBudW1iZXI7CiAgZW1wdHlDb3VudDogbnVtYmVyOwogIHBsYWNlaG9sZGVyQ291bnQ6IG51bWJlcjsKICBzdXNwaWNpb3VzQ291bnQ6IG51bWJlcjsKICB0b3BTYW1wbGVzOiBBcnJheTx7IHRleHQ6IHN0cmluZzsgY291bnQ6IG51bWJlciB9PjsKICBwYXNzZWQ6IGJvb2xlYW47Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBleHBvcnRHZW5lcmF0b3IoCiAgY29kZTogc3RyaW5nLAogIG9wdGlvbnM6IEV4cG9ydE9wdGlvbnMgPSB7fQopOiBQcm9taXNlPHsgZmlsZXBhdGg/OiBzdHJpbmc7IGNvcGllZDogYm9vbGVhbiB9PiB7CiAgY29uc3QgewogICAgZmlsZW5hbWUgPSBgZ2VuZXJhdG9yLSR7RGF0ZS5ub3coKX0ucGVyY2hhbmNlYCwKICAgIG91dHB1dERpciA9ICcuL291dHB1dCcsCiAgICBjbGlwYm9hcmQgPSBmYWxzZSwKICAgIGFkZEhlYWRlciA9IHRydWUKICB9ID0gb3B0aW9uczsKCiAgbGV0IGZpbmFsQ29kZSA9IGNvZGU7CiAgaWYgKGFkZEhlYWRlcikgewogICAgZmluYWxDb2RlID0gYC8vIEdlbmVyYXRlZCBieSBQZXJjaGFuY2UgQUkgVG9vbGtpdFxuLy8gaHR0cHM6Ly9naXRodWIuY29tL0d6ZXUvcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5XG4vLyBQYXN0ZSB0aGlzIGF0IGh0dHBzOi8vcGVyY2hhbmNlLm9yZy9taW5pbWFsI2VkaXRcblxuJHtjb2RlfWA7CiAgfQoKICBsZXQgZmlsZXBhdGg6IHN0cmluZyB8IHVuZGVmaW5lZDsKICBpZiAob3V0cHV0RGlyKSB7CiAgICBpZiAoIWZzLmV4aXN0c1N5bmMob3V0cHV0RGlyKSkgewogICAgICBmcy5ta2RpclN5bmMob3V0cHV0RGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgIH0KICAgIGZpbGVwYXRoID0gcGF0aC5qb2luKG91dHB1dERpciwgZmlsZW5hbWUpOwogICAgZnMud3JpdGVGaWxlU3luYyhmaWxlcGF0aCwgZmluYWxDb2RlLCAndXRmLTgnKTsKICB9CgogIGxldCBjb3BpZWQgPSBmYWxzZTsKICBpZiAoY2xpcGJvYXJkKSB7CiAgICB0cnkgewogICAgICBjb25zdCB7IGRlZmF1bHQ6IGNsaXBib2FyZHkgfSA9IGF3YWl0IGltcG9ydCgnY2xpcGJvYXJkeScpOwogICAgICBhd2FpdCBjbGlwYm9hcmR5LndyaXRlKGZpbmFsQ29kZSk7CiAgICAgIGNvcGllZCA9IHRydWU7CiAgICB9IGNhdGNoIHsKICAgICAgLy8gY2xpcGJvYXJkIG5vdCBhdmFpbGFibGUgaW4gaGVhZGxlc3MKICAgIH0KICB9CgogIHJldHVybiB7IGZpbGVwYXRoLCBjb3BpZWQgfTsKfQoKZnVuY3Rpb24gbXVsYmVycnkzMihzZWVkOiBudW1iZXIpOiAoKSA9PiBudW1iZXIgewogIGxldCBhID0gc2VlZCA+Pj4gMDsKICByZXR1cm4gKCkgPT4gewogICAgYSA9IChhICsgMHg2RDJCNzlGNSkgPj4+IDA7CiAgICBsZXQgdCA9IGE7CiAgICB0ID0gTWF0aC5pbXVsKHQgXiAodCA+Pj4gMTUpLCB0IHwgMSk7CiAgICB0IF49IHQgKyBNYXRoLmltdWwodCBeICh0ID4+PiA3KSwgdCB8IDYxKTsKICAgIHJldHVybiAoKHQgXiAodCA+Pj4gMTQpKSA+Pj4gMCkgLyA0Mjk0OTY3Mjk2OwogIH07Cn0KCi8qKiBTYWZlIGFyaXRobWV0aWMgZXZhbHVhdG9yIGZvciBzaW1wbGUgbnVtZXJpYyBkeW5hbWljLW9kZHMgZXhwcmVzc2lvbnMuICovCmZ1bmN0aW9uIGV2YWxTYWZlTnVtYmVyKGV4cHI6IHN0cmluZyk6IG51bWJlciB7CiAgY29uc3QgY2xlYW4gPSBleHByLnJlcGxhY2UoL1xzKy9nLCAnJyk7CiAgaWYgKCEvXlswLTkrXC0qLygpLl0rJC8udGVzdChjbGVhbikpIHJldHVybiAxOwogIHRyeSB7CiAgICAvLyBPbmx5IGRpZ2l0cyBhbmQgYXJpdGhtZXRpYyBvcGVyYXRvcnMgcmVhY2ggdGhpcyBwb2ludC4KICAgIGNvbnN0IHZhbHVlID0gRnVuY3Rpb24oYCJ1c2Ugc3RyaWN0IjsgcmV0dXJuICgke2NsZWFufSk7YCkoKTsKICAgIHJldHVybiBOdW1iZXIuaXNGaW5pdGUodmFsdWUpICYmIHZhbHVlID4gMCA/IHZhbHVlIDogMDsKICB9IGNhdGNoIHsKICAgIHJldHVybiAxOwogIH0KfQoKaW50ZXJmYWNlIFBhcnNlZEl0ZW0gewogIHRleHQ6IHN0cmluZzsKICB3ZWlnaHQ6IG51bWJlcjsKfQoKaW50ZXJmYWNlIFNpbXBsZUdlbmVyYXRvciB7CiAgbGlzdHM6IFJlY29yZDxzdHJpbmcsIFBhcnNlZEl0ZW1bXT47CiAgcHJvcHM6IFJlY29yZDxzdHJpbmcsIHN0cmluZz47CiAgb3V0cHV0OiBzdHJpbmdbXTsKICB0aXRsZTogc3RyaW5nOwp9CgpmdW5jdGlvbiBwYXJzZVNpbXBsZUdlbmVyYXRvcihjb2RlOiBzdHJpbmcpOiBTaW1wbGVHZW5lcmF0b3IgewogIGNvbnN0IGxpc3RzOiBSZWNvcmQ8c3RyaW5nLCBQYXJzZWRJdGVtW10+ID0ge307CiAgY29uc3QgcHJvcHM6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gPSB7fTsKICBsZXQgb3V0cHV0OiBzdHJpbmdbXSA9IFtdOwogIGxldCBjdXJyZW50TGlzdCA9ICcnOwogIGxldCBpbkZ1bmN0aW9uID0gZmFsc2U7CgogIGZvciAoY29uc3QgcmF3TGluZSBvZiBjb2RlLnJlcGxhY2UoL15cdUZFRkYvLCAnJykuc3BsaXQoL1xyP1xuLykpIHsKICAgIGNvbnN0IHRyaW1tZWQgPSByYXdMaW5lLnRyaW0oKTsKICAgIGlmICghdHJpbW1lZCB8fCB0cmltbWVkLnN0YXJ0c1dpdGgoJy8vJykpIGNvbnRpbnVlOwogICAgaWYgKCFyYXdMaW5lLnN0YXJ0c1dpdGgoJyAnKSAmJiAhcmF3TGluZS5zdGFydHNXaXRoKCdcdCcpKSB7CiAgICAgIGluRnVuY3Rpb24gPSAvXClccyo9PlxzKiQvLnRlc3QodHJpbW1lZCk7CiAgICAgIGlmICh0cmltbWVkID09PSAnJG1ldGEnIHx8IHRyaW1tZWQuc3RhcnRzV2l0aCgnaW1wb3J0ICcpIHx8IC9ce2ltcG9ydDovLnRlc3QodHJpbW1lZCkpIHsKICAgICAgICBjdXJyZW50TGlzdCA9ICcnOwogICAgICAgIGNvbnRpbnVlOwogICAgICB9CiAgICAgIGNvbnN0IHByb3AgPSB0cmltbWVkLm1hdGNoKC9eKFwkP1tccHtMfV8kXVtccHtMfVxwe059XyRdKilccyo9XHMqKC4qKSQvdSk7CiAgICAgIGlmIChwcm9wKSB7CiAgICAgICAgaWYgKHByb3BbMV0gPT09ICckb3V0cHV0JyB8fCBwcm9wWzFdID09PSAnb3V0cHV0Jykgb3V0cHV0ID0gW3Byb3BbMl1dOwogICAgICAgIGN1cnJlbnRMaXN0ID0gJyc7CiAgICAgICAgY29udGludWU7CiAgICAgIH0KICAgICAgY3VycmVudExpc3QgPSB0cmltbWVkOwogICAgICBsaXN0c1tjdXJyZW50TGlzdF0gPSBbXTsKICAgICAgY29udGludWU7CiAgICB9CiAgICBpZiAoaW5GdW5jdGlvbiB8fCAhY3VycmVudExpc3QpIGNvbnRpbnVlOwogICAgY29uc3QgY2xlYW4gPSB0cmltbWVkLnJlcGxhY2UoL1xzK1wvXC8uKiQvLCAnJykudHJpbSgpOwogICAgaWYgKCFjbGVhbikgY29udGludWU7CiAgICBjb25zdCBjaGlsZFByb3AgPSBjbGVhbi5tYXRjaCgvXihbXHB7TH1fJF1bXHB7TH1ccHtOfV8kXSopXHMqPVxzKiguKykkL3UpOwogICAgaWYgKGNoaWxkUHJvcCkgewogICAgICBwcm9wc1tgJHtjdXJyZW50TGlzdH0uJHtjaGlsZFByb3BbMV19YF0gPSBjaGlsZFByb3BbMl07CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgY29uc3Qgb2Rkc0lkeCA9IGNsZWFuLmxhc3RJbmRleE9mKCdeJyk7CiAgICBsZXQgdGV4dCA9IGNsZWFuOwogICAgbGV0IHdlaWdodCA9IDE7CiAgICBpZiAob2Rkc0lkeCAhPT0gLTEgJiYgIS9cW1teXF1dKlxeLy50ZXN0KGNsZWFuKSkgewogICAgICBjb25zdCBvZGRzID0gY2xlYW4uc2xpY2Uob2Rkc0lkeCArIDEpLnRyaW0oKTsKICAgICAgdGV4dCA9IGNsZWFuLnNsaWNlKDAsIG9kZHNJZHgpLnRyaW0oKTsKICAgICAgaWYgKG9kZHMuc3RhcnRzV2l0aCgnWycpICYmIG9kZHMuZW5kc1dpdGgoJ10nKSkgd2VpZ2h0ID0gZXZhbFNhZmVOdW1iZXIob2Rkcy5zbGljZSgxLCAtMSkpOwogICAgICBlbHNlIGlmICgvXlxkKlwuP1xkKyQvLnRlc3Qob2RkcykpIHdlaWdodCA9IE51bWJlcihvZGRzKTsKICAgICAgZWxzZSB7IHRleHQgPSBjbGVhbjsgd2VpZ2h0ID0gMTsgfQogICAgfQogICAgaWYgKHRleHQpIGxpc3RzW2N1cnJlbnRMaXN0XS5wdXNoKHsgdGV4dCwgd2VpZ2h0IH0pOwogIH0KCiAgaWYgKCFvdXRwdXQubGVuZ3RoKSB7CiAgICBvdXRwdXQgPSAobGlzdHNbJ291dHB1dCddIHx8IGxpc3RzWydnZW5lcmF0ZSddIHx8IFtdKS5tYXAoaSA9PiBpLnRleHQpOwogIH0KICBjb25zdCB0aXRsZSA9IGNvZGUubWF0Y2goL15ccyp0aXRsZVxzKj1ccyooLispJC9tKT8uWzFdPy50cmltKCkgfHwgJ1BlcmNoYW5jZSBHZW5lcmF0b3InOwogIHJldHVybiB7IGxpc3RzLCBwcm9wcywgb3V0cHV0LCB0aXRsZSB9Owp9CgpmdW5jdGlvbiBwaWNrPFQ+KGl0ZW1zOiBUW10sIHJhbmQ6ICgpID0+IG51bWJlcik6IFQgfCB1bmRlZmluZWQgewogIGlmICghaXRlbXMubGVuZ3RoKSByZXR1cm4gdW5kZWZpbmVkOwogIHJldHVybiBpdGVtc1tNYXRoLmZsb29yKHJhbmQoKSAqIGl0ZW1zLmxlbmd0aCldOwp9CgpmdW5jdGlvbiBwaWNrV2VpZ2h0ZWQoaXRlbXM6IFBhcnNlZEl0ZW1bXSwgcmFuZDogKCkgPT4gbnVtYmVyKTogc3RyaW5nIHsKICBjb25zdCB0b3RhbCA9IGl0ZW1zLnJlZHVjZSgoc3VtLCBpdGVtKSA9PiBzdW0gKyAoTnVtYmVyLmlzRmluaXRlKGl0ZW0ud2VpZ2h0KSA/IE1hdGgubWF4KDAsIGl0ZW0ud2VpZ2h0KSA6IDEpLCAwKTsKICBpZiAodG90YWwgPD0gMCkgcmV0dXJuICcnOwogIGxldCByID0gcmFuZCgpICogdG90YWw7CiAgZm9yIChjb25zdCBpdGVtIG9mIGl0ZW1zKSB7CiAgICByIC09IE1hdGgubWF4KDAsIGl0ZW0ud2VpZ2h0KTsKICAgIGlmIChyIDw9IDApIHJldHVybiBpdGVtLnRleHQ7CiAgfQogIHJldHVybiBpdGVtc1tpdGVtcy5sZW5ndGggLSAxXS50ZXh0Owp9Cgpjb25zdCBSRUZfUkUgPSAvXFsoW1xwe0x9XHB7Tn1fXSspXF0vZ3U7CmNvbnN0IERPVFRFRF9SRUZfUkUgPSAvXFsoW1xwe0x9XHB7Tn1fXSsoPzpcLltccHtMfVxwe059X10rKSspXF0vZ3U7CmNvbnN0IEFMVF9SRSA9IC9ceyhbXnt9XSopXH0vZzsKCmZ1bmN0aW9uIHJlc29sdmVUZW1wbGF0ZXMoCiAgdGV4dDogc3RyaW5nLAogIGdlbjogU2ltcGxlR2VuZXJhdG9yLAogIHJhbmQ6ICgpID0+IG51bWJlciwKICBkZXB0aCA9IDAKKTogc3RyaW5nIHsKICBpZiAoZGVwdGggPiAxMikgcmV0dXJuIHRleHQ7CiAgLy8gSW5saW5lIGFsdGVybmF0aW9uIHthfGJeM3xjfQogIGxldCByZXN1bHQgPSB0ZXh0LnJlcGxhY2UoQUxUX1JFLCAoX20sIGJvZHk6IHN0cmluZykgPT4gewogICAgY29uc3QgcGFydHMgPSBib2R5LnNwbGl0KCd8JykubWFwKHAgPT4gewogICAgICBjb25zdCBpZHggPSBwLmxhc3RJbmRleE9mKCdeJyk7CiAgICAgIGlmIChpZHggPT09IC0xKSByZXR1cm4geyB0ZXh0OiBwLCB3ZWlnaHQ6IDEgfTsKICAgICAgY29uc3QgdyA9IE51bWJlcihwLnNsaWNlKGlkeCArIDEpLnRyaW0oKSk7CiAgICAgIHJldHVybiB7IHRleHQ6IHAuc2xpY2UoMCwgaWR4KS50cmltKCksIHdlaWdodDogTnVtYmVyLmlzRmluaXRlKHcpICYmIHcgPiAwID8gdyA6IDEgfTsKICAgIH0pOwogICAgcmV0dXJuIHBpY2tXZWlnaHRlZChwYXJ0cywgcmFuZCk7CiAgfSk7CiAgLy8gRG90dGVkIGhpZXJhcmNoeSBwcm9wZXJ0aWVzOiBbaGVyby5uYW1lXQogIHJlc3VsdCA9IHJlc3VsdC5yZXBsYWNlKERPVFRFRF9SRUZfUkUsIChfbSwgcGF0aDogc3RyaW5nKSA9PiB7CiAgICBjb25zdCB2YWx1ZSA9IGdlbi5wcm9wc1twYXRoXTsKICAgIHJldHVybiB2YWx1ZSA9PT0gdW5kZWZpbmVkID8gYFske3BhdGh9XWAgOiByZXNvbHZlVGVtcGxhdGVzKHZhbHVlLCBnZW4sIHJhbmQsIGRlcHRoICsgMSk7CiAgfSk7CiAgLy8gW2xpc3ROYW1lXSByZWZlcmVuY2VzCiAgcmVzdWx0ID0gcmVzdWx0LnJlcGxhY2UoUkVGX1JFLCAoX20sIG5hbWU6IHN0cmluZykgPT4gewogICAgY29uc3QgaXRlbXMgPSBnZW4ubGlzdHNbbmFtZV07CiAgICBpZiAoaXRlbXMgJiYgaXRlbXMubGVuZ3RoKSByZXR1cm4gcmVzb2x2ZVRlbXBsYXRlcyhwaWNrV2VpZ2h0ZWQoaXRlbXMsIHJhbmQpLCBnZW4sIHJhbmQsIGRlcHRoICsgMSk7CiAgICBpZiAobmFtZSA9PT0gJ3RoaXMnIHx8IG5hbWUgPT09ICdyb290JykgcmV0dXJuICcnOwogICAgcmV0dXJuIGBbJHtuYW1lfV1gOwogIH0pOwogIHJldHVybiByZXN1bHQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBwcmV2aWV3Um9sbHMoY29kZTogc3RyaW5nLCBjb3VudCA9IDUsIG9wdHM6IFByZXZpZXdPcHRpb25zID0ge30pOiBzdHJpbmdbXSB7CiAgY29uc3QgZ2VuID0gcGFyc2VTaW1wbGVHZW5lcmF0b3IoY29kZSk7CiAgY29uc3QgcmFuZCA9IG9wdHMuc2VlZCA9PT0gdW5kZWZpbmVkID8gTWF0aC5yYW5kb20gOiBtdWxiZXJyeTMyKG9wdHMuc2VlZCk7CiAgY29uc3Qgb3V0cHV0SXRlbXMgPSBnZW4ub3V0cHV0Lmxlbmd0aAogICAgPyBnZW4ub3V0cHV0Lm1hcCh0ZXh0ID0+ICh7IHRleHQsIHdlaWdodDogMSB9KSkKICAgIDogW3sgdGV4dDogJyhubyBvdXRwdXQgbGlzdCBmb3VuZCknLCB3ZWlnaHQ6IDEgfV07CiAgY29uc3QgcmVzdWx0czogc3RyaW5nW10gPSBbXTsKICBmb3IgKGxldCBpID0gMDsgaSA8IGNvdW50OyBpKyspIHsKICAgIHJlc3VsdHMucHVzaChyZXNvbHZlVGVtcGxhdGVzKHBpY2tXZWlnaHRlZChvdXRwdXRJdGVtcywgcmFuZCksIGdlbiwgcmFuZCkpOwogIH0KICByZXR1cm4gcmVzdWx0czsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFuYWx5emVSb2xscyhjb2RlOiBzdHJpbmcsIG9wdHM6IEFuYWx5emVPcHRpb25zID0ge30pOiBSb2xsQW5hbHlzaXMgewogIGNvbnN0IHJvbGxzID0gTWF0aC5tYXgoMSwgTWF0aC5taW4oMTAwMCwgb3B0cy5yb2xscyA/PyAxMDApKTsKICBjb25zdCBzYW1wbGVzID0gcHJldmlld1JvbGxzKGNvZGUsIHJvbGxzLCB7IHNlZWQ6IG9wdHMuc2VlZCB9KTsKICBjb25zdCBjb3VudHMgPSBuZXcgTWFwPHN0cmluZywgbnVtYmVyPigpOwogIGxldCBlbXB0eUNvdW50ID0gMDsKICBsZXQgcGxhY2Vob2xkZXJDb3VudCA9IDA7CiAgbGV0IHN1c3BpY2lvdXNDb3VudCA9IDA7CiAgZm9yIChjb25zdCBzIG9mIHNhbXBsZXMpIHsKICAgIGNvdW50cy5zZXQocywgKGNvdW50cy5nZXQocykgPz8gMCkgKyAxKTsKICAgIGlmICghcy50cmltKCkpIGVtcHR5Q291bnQrKzsKICAgIGlmICgvXFtbXHB7TH1ccHtOfV9dK1xdfFx7W159XSpcfS91LnRlc3QocykpIHBsYWNlaG9sZGVyQ291bnQrKzsKICAgIGlmICgvXGIodW5kZWZpbmVkfE5hTnxudWxsKVxiLy50ZXN0KHMpKSBzdXNwaWNpb3VzQ291bnQrKzsKICB9CiAgY29uc3QgdG9wU2FtcGxlcyA9IFsuLi5jb3VudHMuZW50cmllcygpXQogICAgLnNvcnQoKGEsIGIpID0+IGJbMV0gLSBhWzFdKQogICAgLnNsaWNlKDAsIDUpCiAgICAubWFwKChbdGV4dCwgY291bnRdKSA9PiAoeyB0ZXh0LCBjb3VudCB9KSk7CiAgcmV0dXJuIHsKICAgIHNlZWQ6IG9wdHMuc2VlZCwKICAgIHJvbGxzLAogICAgc2FtcGxlczogc2FtcGxlcy5zbGljZSgwLCAxMCksCiAgICB1bmlxdWVDb3VudDogY291bnRzLnNpemUsCiAgICBlbXB0eUNvdW50LAogICAgcGxhY2Vob2xkZXJDb3VudCwKICAgIHN1c3BpY2lvdXNDb3VudCwKICAgIHRvcFNhbXBsZXMsCiAgICBwYXNzZWQ6IGVtcHR5Q291bnQgPT09IDAgJiYgcGxhY2Vob2xkZXJDb3VudCA9PT0gMCAmJiBzdXNwaWNpb3VzQ291bnQgPT09IDAsCiAgfTsKfQoKLyoqIENyZWF0ZSBhIHNlbGYtY29udGFpbmVkIEhUTUwgcHJldmlldyBmaWxlIChubyBzZXJ2ZXIsIG5vIENETikuICovCmV4cG9ydCBmdW5jdGlvbiBwYWNrR2VuZXJhdG9yKGNvZGU6IHN0cmluZywgdGl0bGU/OiBzdHJpbmcpOiBzdHJpbmcgewogIGNvbnN0IG5hbWUgPSB0aXRsZSB8fCBjb2RlLm1hdGNoKC9eXHMqdGl0bGVccyo9XHMqKC4rKSQvbSk/LlsxXT8udHJpbSgpIHx8ICdQZXJjaGFuY2UgR2VuZXJhdG9yJzsKICBjb25zdCBlc2NhcGVkID0gY29kZS5yZXBsYWNlKC8mL2csICcmYW1wOycpLnJlcGxhY2UoLzwvZywgJyZsdDsnKS5yZXBsYWNlKC8+L2csICcmZ3Q7Jyk7CiAgY29uc3Qgc2FmZU5hbWUgPSBuYW1lLnJlcGxhY2UoL1smPD4iJ10vZywgYyA9PiAoeyAnJic6ICcmYW1wOycsICc8JzogJyZsdDsnLCAnPic6ICcmZ3Q7JywgJyInOiAnJnF1b3Q7JywgIiciOiAnJiMzOTsnIH0pW2NdISk7CiAgY29uc3QgYnVuZGxlZCA9IHByZXZpZXdSb2xscyhjb2RlLCAxMikubWFwKHMgPT4gcy5yZXBsYWNlKC9bJjw+IiddL2csIGMgPT4gKHsgJyYnOiAnJmFtcDsnLCAnPCc6ICcmbHQ7JywgJz4nOiAnJmd0OycsICciJzogJyZxdW90OycsICInIjogJyYjMzk7JyB9KVtjXSEpKTsKICBjb25zdCBpdGVtcyA9IGJ1bmRsZWQubWFwKHMgPT4gYCAgICAgIDxsaT4ke3N9PC9saT5gKS5qb2luKCdcbicpOwogIHJldHVybiBgPCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0idXRmLTgiPgogIDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj4KICA8dGl0bGU+JHtzYWZlTmFtZX0g4oCUIGxvY2FsIHByZXZpZXc8L3RpdGxlPgogIDxzdHlsZT4KICAgIGJvZHl7bWFyZ2luOjA7cGFkZGluZzoycmVtO2JhY2tncm91bmQ6IzBmMTcyYTtjb2xvcjojZTJlOGYwO2ZvbnQ6MTZweC8xLjYgc3lzdGVtLXVpLHNhbnMtc2VyaWZ9CiAgICBtYWlue21heC13aWR0aDo3NjBweDttYXJnaW46YXV0b31oMXtmb250LXNpemU6MS41cmVtfW9se2JhY2tncm91bmQ6IzFlMjkzYjtwYWRkaW5nOjEuNXJlbSAxLjVyZW0gMS41cmVtIDNyZW07Ym9yZGVyLXJhZGl1czoxMnB4fQogICAgbGl7cGFkZGluZzouMzVyZW0gMH1wcmV7d2hpdGUtc3BhY2U6cHJlLXdyYXA7YmFja2dyb3VuZDojMDIwNjE3O3BhZGRpbmc6MXJlbTtib3JkZXItcmFkaXVzOjEycHg7Y29sb3I6Izk0YTNiODtmb250LXNpemU6LjgycmVtO21heC1oZWlnaHQ6MzIwcHg7b3ZlcmZsb3c6YXV0b30KICAgIGZvb3RlcnttYXJnaW4tdG9wOjFyZW07Y29sb3I6Izk0YTNiODtmb250LXNpemU6Ljg1cmVtfQogIDwvc3R5bGU+CjwvaGVhZD4KPGJvZHk+CiAgPG1haW4+CiAgICA8aDE+JHtzYWZlTmFtZX08L2gxPgogICAgPHA+MTIgbG9jYWwgcHJldmlldyByb2xscyAoZ2VuZXJhdGVkIG9mZmxpbmUgYnkgPGNvZGU+cGVyY2hhbmNlLWdlbiBwYWNrPC9jb2RlPikuPC9wPgogICAgPG9sPgoke2l0ZW1zfQogICAgPC9vbD4KICAgIDxkZXRhaWxzPjxzdW1tYXJ5PlNvdXJjZSAoLnBlcmNoYW5jZSk8L3N1bW1hcnk+PHByZT4ke2VzY2FwZWR9PC9wcmU+PC9kZXRhaWxzPgogICAgPGZvb3Rlcj5QYXN0ZSB0aGUgc291cmNlIGludG8gPGEgaHJlZj0iaHR0cHM6Ly9wZXJjaGFuY2Uub3JnL21pbmltYWwjZWRpdCIgc3R5bGU9ImNvbG9yOiMzOGJkZjgiPnBlcmNoYW5jZS5vcmcvbWluaW1hbCNlZGl0PC9hPiB0byBydW4gaXQgbGl2ZS48L2Zvb3Rlcj4KICA8L21haW4+CjwvYm9keT4KPC9odG1sPgpgOwp9Cg==
+/**
+ * Export .perchance files, seeded local preview, roll analysis and HTML packs.
+ */
+import fs from 'fs';
+import path from 'path';
+
+export interface ExportOptions {
+  filename?: string;
+  outputDir?: string;
+  clipboard?: boolean;
+  addHeader?: boolean;
+}
+
+export interface PreviewOptions {
+  seed?: number;
+}
+
+export interface AnalyzeOptions extends PreviewOptions {
+  rolls?: number;
+}
+
+export interface RollAnalysis {
+  seed?: number;
+  rolls: number;
+  samples: string[];
+  uniqueCount: number;
+  emptyCount: number;
+  placeholderCount: number;
+  suspiciousCount: number;
+  topSamples: Array<{ text: string; count: number }>;
+  passed: boolean;
+}
+
+export async function exportGenerator(
+  code: string,
+  options: ExportOptions = {}
+): Promise<{ filepath?: string; copied: boolean }> {
+  const {
+    filename = `generator-${Date.now()}.perchance`,
+    outputDir = './output',
+    clipboard = false,
+    addHeader = true
+  } = options;
+
+  let finalCode = code;
+  if (addHeader) {
+    finalCode = `// Generated by Perchance AI Toolkit\n// https://github.com/Gzeu/perchance-ai-prompt-library\n// Paste this at https://perchance.org/minimal#edit\n\n${code}`;
+  }
+
+  let filepath: string | undefined;
+  if (outputDir) {
+    if (!fs.existsSync(outputDir)) {
+      fs.mkdirSync(outputDir, { recursive: true });
+    }
+    filepath = path.join(outputDir, filename);
+    fs.writeFileSync(filepath, finalCode, 'utf-8');
+  }
+
+  let copied = false;
+  if (clipboard) {
+    try {
+      const { default: clipboardy } = await import('clipboardy');
+      await clipboardy.write(finalCode);
+      copied = true;
+    } catch {
+      // clipboard not available in headless
+    }
+  }
+
+  return { filepath, copied };
+}
+
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Safe arithmetic evaluator for simple numeric dynamic-odds expressions. */
+function evalSafeNumber(expr: string): number {
+  const clean = expr.replace(/\s+/g, '');
+  if (!/^[0-9+\-*/().]+$/.test(clean)) return 1;
+  try {
+    // Only digits and arithmetic operators reach this point.
+    const value = Function(`"use strict"; return (${clean});`)();
+    return Number.isFinite(value) && value > 0 ? value : 0;
+  } catch {
+    return 1;
+  }
+}
+
+interface ParsedItem {
+  text: string;
+  weight: number;
+}
+
+interface SimpleGenerator {
+  lists: Record<string, ParsedItem[]>;
+  props: Record<string, string>;
+  output: string[];
+  title: string;
+}
+
+function parseSimpleGenerator(code: string): SimpleGenerator {
+  const lists: Record<string, ParsedItem[]> = {};
+  const props: Record<string, string> = {};
+  let output: string[] = [];
+  let currentList = '';
+  let inFunction = false;
+
+  for (const rawLine of code.replace(/^\uFEFF/, '').split(/\r?\n/)) {
+    const trimmed = rawLine.trim();
+    if (!trimmed || trimmed.startsWith('//')) continue;
+    if (!rawLine.startsWith(' ') && !rawLine.startsWith('\t')) {
+      inFunction = /\)\s*=>\s*$/.test(trimmed);
+      if (trimmed === '$meta' || trimmed.startsWith('import ') || /\{import:/.test(trimmed)) {
+        currentList = '';
+        continue;
+      }
+      const prop = trimmed.match(/^(\$?[\p{L}_$][\p{L}\p{N}_$]*)\s*=\s*(.*)$/u);
+      if (prop) {
+        if (prop[1] === '$output' || prop[1] === 'output') output = [prop[2]];
+        currentList = '';
+        continue;
+      }
+      currentList = trimmed;
+      lists[currentList] = [];
+      continue;
+    }
+    if (inFunction || !currentList) continue;
+    const clean = trimmed.replace(/\s+\/\/.*$/, '').trim();
+    if (!clean) continue;
+    const childProp = clean.match(/^([\p{L}_$][\p{L}\p{N}_$]*)\s*=\s*(.+)$/u);
+    if (childProp) {
+      props[`${currentList}.${childProp[1]}`] = childProp[2];
+      continue;
+    }
+    const oddsIdx = clean.lastIndexOf('^');
+    let text = clean;
+    let weight = 1;
+    if (oddsIdx !== -1 && !/\[[^\]]*\^/.test(clean)) {
+      const odds = clean.slice(oddsIdx + 1).trim();
+      text = clean.slice(0, oddsIdx).trim();
+      if (odds.startsWith('[') && odds.endsWith(']')) weight = evalSafeNumber(odds.slice(1, -1));
+      else if (/^\d*\.?\d+$/.test(odds)) weight = Number(odds);
+      else { text = clean; weight = 1; }
+    }
+    if (text) lists[currentList].push({ text, weight });
+  }
+
+  if (!output.length) {
+    output = (lists['output'] || lists['generate'] || []).map(i => i.text);
+  }
+  const title = code.match(/^\s*title\s*=\s*(.+)$/m)?.[1]?.trim() || 'Perchance Generator';
+  return { lists, props, output, title };
+}
+
+function pick<T>(items: T[], rand: () => number): T | undefined {
+  if (!items.length) return undefined;
+  return items[Math.floor(rand() * items.length)];
+}
+
+function pickWeighted(items: ParsedItem[], rand: () => number): string {
+  const total = items.reduce((sum, item) => sum + (Number.isFinite(item.weight) ? Math.max(0, item.weight) : 1), 0);
+  if (total <= 0) return '';
+  let r = rand() * total;
+  for (const item of items) {
+    r -= Math.max(0, item.weight);
+    if (r <= 0) return item.text;
+  }
+  return items[items.length - 1].text;
+}
+
+const REF_RE = /\[([\p{L}\p{N}_]+)\]/gu;
+const DOTTED_REF_RE = /\[([\p{L}\p{N}_]+(?:\.[\p{L}\p{N}_]+)+)\]/gu;
+const ALT_RE = /\{([^{}]*)\}/g;
+
+function resolveTemplates(
+  text: string,
+  gen: SimpleGenerator,
+  rand: () => number,
+  depth = 0
+): string {
+  if (depth > 12) return text;
+  // Inline alternation {a|b^3|c}
+  let result = text.replace(ALT_RE, (_m, body: string) => {
+    const parts = body.split('|').map(p => {
+      const idx = p.lastIndexOf('^');
+      if (idx === -1) return { text: p, weight: 1 };
+      const w = Number(p.slice(idx + 1).trim());
+      return { text: p.slice(0, idx).trim(), weight: Number.isFinite(w) && w > 0 ? w : 1 };
+    });
+    return pickWeighted(parts, rand);
+  });
+  // Dotted hierarchy properties: [hero.name]
+  result = result.replace(DOTTED_REF_RE, (_m, path: string) => {
+    const value = gen.props[path];
+    return value === undefined ? `[${path}]` : resolveTemplates(value, gen, rand, depth + 1);
+  });
+  // [listName] references
+  result = result.replace(REF_RE, (_m, name: string) => {
+    const items = gen.lists[name];
+    if (items && items.length) return resolveTemplates(pickWeighted(items, rand), gen, rand, depth + 1);
+    if (name === 'this' || name === 'root') return '';
+    return `[${name}]`;
+  });
+  return result;
+}
+
+export function previewRolls(code: string, count = 5, opts: PreviewOptions = {}): string[] {
+  const gen = parseSimpleGenerator(code);
+  const rand = opts.seed === undefined ? Math.random : mulberry32(opts.seed);
+  const outputItems = gen.output.length
+    ? gen.output.map(text => ({ text, weight: 1 }))
+    : [{ text: '(no output list found)', weight: 1 }];
+  const results: string[] = [];
+  for (let i = 0; i < count; i++) {
+    results.push(resolveTemplates(pickWeighted(outputItems, rand), gen, rand));
+  }
+  return results;
+}
+
+export function analyzeRolls(code: string, opts: AnalyzeOptions = {}): RollAnalysis {
+  const rolls = Math.max(1, Math.min(1000, opts.rolls ?? 100));
+  const samples = previewRolls(code, rolls, { seed: opts.seed });
+  const counts = new Map<string, number>();
+  let emptyCount = 0;
+  let placeholderCount = 0;
+  let suspiciousCount = 0;
+  for (const s of samples) {
+    counts.set(s, (counts.get(s) ?? 0) + 1);
+    if (!s.trim()) emptyCount++;
+    if (/\[[\p{L}\p{N}_]+\]|\{[^}]*\}/u.test(s)) placeholderCount++;
+    if (/\b(undefined|NaN|null)\b/.test(s)) suspiciousCount++;
+  }
+  const topSamples = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5)
+    .map(([text, count]) => ({ text, count }));
+  return {
+    seed: opts.seed,
+    rolls,
+    samples: samples.slice(0, 10),
+    uniqueCount: counts.size,
+    emptyCount,
+    placeholderCount,
+    suspiciousCount,
+    topSamples,
+    passed: emptyCount === 0 && placeholderCount === 0 && suspiciousCount === 0,
+  };
+}
+
+/** Create a self-contained HTML preview file (no server, no CDN). */
+export function packGenerator(code: string, title?: string): string {
+  const name = title || code.match(/^\s*title\s*=\s*(.+)$/m)?.[1]?.trim() || 'Perchance Generator';
+  const escaped = code.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const safeName = name.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const bundled = previewRolls(code, 12).map(s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!));
+  const items = bundled.map(s => `      <li>${s}</li>`).join('\n');
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${safeName} — local preview</title>
+  <style>
+    body{margin:0;padding:2rem;background:#0f172a;color:#e2e8f0;font:16px/1.6 system-ui,sans-serif}
+    main{max-width:760px;margin:auto}h1{font-size:1.5rem}ol{background:#1e293b;padding:1.5rem 1.5rem 1.5rem 3rem;border-radius:12px}
+    li{padding:.35rem 0}pre{white-space:pre-wrap;background:#020617;padding:1rem;border-radius:12px;color:#94a3b8;font-size:.82rem;max-height:320px;overflow:auto}
+    footer{margin-top:1rem;color:#94a3b8;font-size:.85rem}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>${safeName}</h1>
+    <p>12 local preview rolls (generated offline by <code>perchance-gen pack</code>).</p>
+    <ol>
+${items}
+    </ol>
+    <details><summary>Source (.perchance)</summary><pre>${escaped}</pre></details>
+    <footer>Paste the source into <a href="https://perchance.org/minimal#edit" style="color:#38bdf8">perchance.org/minimal#edit</a> to run it live.</footer>
+  </main>
+</body>
+</html>
+`;
+}

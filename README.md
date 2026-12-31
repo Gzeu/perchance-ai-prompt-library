@@ -1,1 +1,182 @@
-IyDwn46yIFBlcmNoYW5jZSBBSSBUb29sa2l0Cgo+ICoqTG9jYWwtZmlyc3QgQ0xJLCBsaW50ZXIsIGZvcm1hdHRlciwgTUNQIHNlcnZlciBhbmQgd2ViIHdvcmtiZW5jaCBmb3IgW1BlcmNoYW5jZS5haV0oaHR0cHM6Ly9wZXJjaGFuY2Uub3JnKSoqCgpbIVtMaWNlbnNlOiBNSVRdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTGljZW5zZS1NSVQtZ3JlZW4uc3ZnKV0oTElDRU5TRSkKWyFbTm9kZV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9ub2RlLSUzRSUzRDIwLWJyaWdodGdyZWVuKV0ocGFja2FnZS5qc29uKQpbIVtWZXJzaW9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL3ZlcnNpb24tOC4xLjAtYmx1ZSldKENIQU5HRUxPRy5tZCkKWyFbTUNQXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL01DUC0xNCUyMHRvb2xzLXB1cnBsZSldKHNyYy9tY3Avc2VydmVyLnRzKQpbIVtMb2NhbC1maXJzdF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS8xMDAlMjUtbG9jYWwtMGI3Mjg1KV0oUkVBRE1FLm1kKQoKQnVpbGQsIGxpbnQsIGZvcm1hdCwgdGVzdCBhbmQgcHJldmlldyBgLnBlcmNoYW5jZWAgZ2VuZXJhdG9ycyAqKndpdGhvdXQgYW4gQVBJIGtleSBvciBhbiBleHRlcm5hbCBBSSBwcm92aWRlcioqLiBFdmVyeXRoaW5nIHJ1bnMgbG9jYWxseSBvbiBOb2RlIDIwKzogdGVtcGxhdGUgd29yZCBiYW5rcywgYSByZWFsIGAucGVyY2hhbmNlYCBzeW50YXggbGludGVyLCBkZXRlcm1pbmlzdGljIHNlZWRlZCByb2xscywgYSBjdXJhdGVkIHRlbXBsYXRlIHJlZ2lzdHJ5LCBhIDE0LXRvb2wgTUNQIHNlcnZlciwgYW5kIGEgemVyby1kZXBlbmRlbmN5IHdlYiB3b3JrYmVuY2guCgohW0xvY2FsIHdvcmtiZW5jaF0oYXNzZXRzL3NjcmVlbnNob3QucG5nKQoKLS0tCgojIyBXaHkgdGhpcyBleGlzdHMKClBlcmNoYW5jZSBoYXMgaHVuZHJlZHMgb2YgdGhvdXNhbmRzIG9mIHB1YmxpYyBnZW5lcmF0b3JzLCBidXQgYWxtb3N0IG5vIGRldmVsb3BlciB0b29saW5nIGZvciB0aGUgYC5wZXJjaGFuY2VgIGxhbmd1YWdlIGl0c2VsZi4gVGhpcyBwcm9qZWN0IGlzIHRoZSBtaXNzaW5nIHRvb2xjaGFpbjoKCnwgU3RhZ2UgfCBDb21tYW5kIHwgV2hhdCBpdCBkb2VzIHwKfC0tLS0tLS18LS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tfAp8IFN0YXJ0IHwgYHBlcmNoYW5jZS1nZW4gaW5pdCAuL215LWdlbiAtLWZyb20gZmFudGFzeS10YXZlcm5gIHwgU2NhZmZvbGQgZnJvbSAxMiBjdXJhdGVkLCBDSS10ZXN0ZWQgdGVtcGxhdGVzIHwKfCBCdWlsZCB8IGBwZXJjaGFuY2UtZ2VuIGNyZWF0ZSAiZmFudGFzeSB0YXZlcm4iIC0tc3R5bGUgd2VpZ2h0ZWRgIHwgR2VuZXJhdGUgYC5wZXJjaGFuY2VgIGZyb20gbG9jYWwgd29yZCBiYW5rcyB8CnwgKipMaW50KiogfCBgcGVyY2hhbmNlLWdlbiBjaGVjayAuL2dlbi5wZXJjaGFuY2UgLS1qc29uYCB8IFJlYWwgc3ludGF4IGRpYWdub3N0aWNzIHdpdGggc3RhYmxlIGNvZGVzLCBsaW5lcywgaGludHM7IENJLXJlYWR5IHwKfCAqKkZvcm1hdCoqIHwgYHBlcmNoYW5jZS1nZW4gZm10IC4vZ2VuLnBlcmNoYW5jZSAtLXdyaXRlYCB8IERldGVybWluaXN0aWMgMi1zcGFjZSBpbmRlbnRhdGlvbiwgTEYgZW5kaW5ncywgbm8gdHJhaWxpbmcgc3BhY2VzIHwKfCAqKlRlc3QqKiB8IGBwZXJjaGFuY2UtZ2VuIHRlc3QgLi9nZW4ucGVyY2hhbmNlIC0tc2VlZCA0MiAtLXJvbGxzIDEwMGAgfCBEZXRlcm1pbmlzdGljIHJvbGwgaGVhbHRoIGNoZWNrICh1bnJlc29sdmVkIHJlZnMsIGVtcHR5IG91dHB1dCwgYE5hTmAvYHVuZGVmaW5lZGApIHwKfCBQcmV2aWV3IHwgYHBlcmNoYW5jZS1nZW4gcHJldmlldyAuL2dlbi5wZXJjaGFuY2UgLS1zZWVkIDQyYCB8IFdlaWdodGVkIGxvY2FsIHJvbGxzLCBge2F8Yn1gIGFsdGVybmF0aW9ucywgbmVzdGVkIGBbcmVmc11gIHwKfCAqKkRpZmYqKiB8IGBwZXJjaGFuY2UtZ2VuIGRpZmYgb2xkLnBlcmNoYW5jZSBuZXcucGVyY2hhbmNlYCB8IFN0cnVjdHVyYWwgbGlzdC9pdGVtL29kZHMgZGlmZiB8CnwgKipQYWNrKiogfCBgcGVyY2hhbmNlLWdlbiBwYWNrIC4vZ2VuLnBlcmNoYW5jZWAgfCBTZWxmLWNvbnRhaW5lZCBvZmZsaW5lIEhUTUwgcHJldmlldyAobm8gc2VydmVyLCBubyBDRE4pIHwKfCBTY3JhcGUgfCBgcGVyY2hhbmNlLWdlbiBzY3JhcGUgaHR0cHM6Ly9wZXJjaGFuY2Uub3JnL25hbWVgIHwgQ2xvbmUgYSBwdWJsaWMgZ2VuZXJhdG9yIHZpYSBqc2RvbSAoUGxheXdyaWdodCBvcHRpb25hbCBmYWxsYmFjaykgfAp8IFJ1biBsaXZlIHwgYHBlcmNoYW5jZS1nZW4gcnVuIC4vZ2VuLnBlcmNoYW5jZSAtLXJvbGxzIDEwYCB8IExpdmUgZXhlY3V0aW9uIG9uIHBlcmNoYW5jZS5vcmcgdmlhIFBsYXl3cmlnaHQgfAp8IFdlYiBVSSB8IGBwZXJjaGFuY2UtZ2VuIHVpYCB8IExvY2FsIHdvcmtiZW5jaCBhdCBgaHR0cDovL2xvY2FsaG9zdDozMDAwYCB8CnwgQWdlbnRzIHwgYHBlcmNoYW5jZS1tY3BgIHwgMTQgTUNQIHRvb2xzIGZvciBDbGF1ZGUgRGVza3RvcCwgT3BlbkNsYXcgb3IgYW55IE1DUCBjbGllbnQgfAoKLS0tCgojIyBJbnN0YWxsCgpSZXF1aXJlcyAqKk5vZGUuanMgPj0gMjAqKi4KCmBgYGJhc2gKbnBtIGluc3RhbGwgLWcgcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5CmBgYAoKPiAqKk5vdGU6KiogdmVyc2lvbiBgOC4xLjBgIGlzIHB1Ymxpc2hlZCBmcm9tIHRoaXMgcmVwb3NpdG9yeS4gSWYgbnBtIHN0aWxsIHNlcnZlcyBhbiBvbGRlciBgMy54YCByZWxlYXNlLCBpbnN0YWxsIGRpcmVjdGx5IGZyb20gR2l0SHViIHVudGlsIHRoZSByZWxlYXNlIHdvcmtmbG93IGZpbmlzaGVzOgo+IGBgYGJhc2gKPiBnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL0d6ZXUvcGVyY2hhbmNlLWFpLXByb21wdC1saWJyYXJ5LmdpdAo+IGNkIHBlcmNoYW5jZS1haS1wcm9tcHQtbGlicmFyeSAmJiBucG0gY2kgJiYgbnBtIHJ1biBidWlsZCAmJiBucG0gbGluawo+IGBgYAoKLS0tCgojIyBRdWljayBTdGFydAoKYGBgYmFzaAojIFNjYWZmb2xkIGEgcmVhbCB0ZW1wbGF0ZSBhbmQgaW5zcGVjdCBpdApwZXJjaGFuY2UtZ2VuIGluaXQgLi9teS1nZW4gLS1mcm9tIGZhbnRhc3ktdGF2ZXJuCnBlcmNoYW5jZS1nZW4gY2hlY2sgLi9teS1nZW4vZmFudGFzeS10YXZlcm4ucGVyY2hhbmNlCnBlcmNoYW5jZS1nZW4gcHJldmlldyAuL215LWdlbi9mYW50YXN5LXRhdmVybi5wZXJjaGFuY2UgLS1zZWVkIDQyIC0tY291bnQgNQoKIyBHZW5lcmF0ZSBhIG5ldyBvbmUgZnJvbSBsb2NhbCB3b3JkIGJhbmtzCnBlcmNoYW5jZS1nZW4gY3JlYXRlICJmYW50YXN5IHRhdmVybiBuYW1lIiAtLXN0eWxlIHdlaWdodGVkIC0tY2F0ZWdvcnkgbmFtZXMKCiMgTGludCBpbiBDSSAobm9uLXplcm8gZXhpdCBvbiBlcnJvcnMpCnBlcmNoYW5jZS1nZW4gY2hlY2sgLi9teS1nZW5lcmF0b3IucGVyY2hhbmNlIC0tc3RyaWN0IC0tanNvbiA+IGxpbnQuanNvbgpgYGAKCiMjIyBQcm9ncmFtbWF0aWMgQVBJCgpgYGB0eXBlc2NyaXB0CmltcG9ydCB7CiAgcGFyc2VQZXJjaGFuY2UsIGxpbnRQZXJjaGFuY2UsIGZvcm1hdFBlcmNoYW5jZSwgZGlmZlBlcmNoYW5jZSwKICBwcmV2aWV3Um9sbHMsIGFuYWx5emVSb2xscywgcGFja0dlbmVyYXRvciwgc2NyYXBlR2VuZXJhdG9yLAp9IGZyb20gJ3BlcmNoYW5jZS1haS1wcm9tcHQtbGlicmFyeSc7Cgpjb25zdCBsaW50ID0gbGludFBlcmNoYW5jZSgnb3V0cHV0XG4gIFttaXNzaW5nXVxuJyk7CmNvbnNvbGUubG9nKGxpbnQudmFsaWQpOyAvLyBmYWxzZSDigJQgVzEwMiB1bmRlZmluZWQgcmVmZXJlbmNlCgpjb25zdCByb2xscyA9IHByZXZpZXdSb2xscygnb3V0cHV0XG4gIEhlbGxvLCBbbmFtZV0hXG5uYW1lXG4gIHRyYXZlbGxlclxuICB3YW5kZXJlcl4zXG4nLCA1LCB7IHNlZWQ6IDQyIH0pOwpgYGAKCi0tLQoKIyMgVGhlIGAucGVyY2hhbmNlYCBsaW50ZXIgKFAxKQoKYHNyYy9jb3JlL3BlcmNoYW5jZS1wYXJzZXIudHNgIGlzIGEgcHVycG9zZS1idWlsdCBwYXJzZXIgZm9yIHRoZSByZWFsIFBlcmNoYW5jZSBEU0w6IGAkbWV0YWAsIGxpc3QgaGllcmFyY2hpZXMsIGBrZXkgPSB2YWx1ZWAgcHJvcGVydGllcywgYG5hbWUoKSA9PmAgZnVuY3Rpb25zLCBgJG91dHB1dGAsIGBeTmAgLyBgXltleHByXWAgb2RkcywgYHthfGJ8Y31gIGFsdGVybmF0aW9ucywgYFtqc11gIGJsb2NrcyBhbmQgYGltcG9ydGAgbGluZXMuCgp8IENvZGUgfCBTZXZlcml0eSB8IE1lYW5pbmcgfAp8LS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS0tfAp8IGBFMDAxYCB8IGVycm9yIHwgVW5jbG9zZWQgYFsuLi5dYCBKUy9pbnRlcnBvbGF0aW9uIGJsb2NrIHwKfCBgRTAwMmAgfCBlcnJvciB8IFVuYmFsYW5jZWQgYHsuLi59YCBpbmxpbmUgYWx0ZXJuYXRpb24gfAp8IGBFMDAzYCB8IGVycm9yIHwgVW5jbG9zZWQgc3RyaW5nIGxpdGVyYWwgfAp8IGBFMDA0YCB8IGVycm9yIHwgTWl4ZWQgdGFicyBhbmQgc3BhY2VzIHwKfCBgRTAwNWAgfCBlcnJvciB8IE9ycGhhbiBpbmRlbnRlZCBsaW5lIHwKfCBgRTAwNmAgfCBlcnJvciB8IEVtcHR5IGxpc3QgLyBlbXB0eSBgXmAgb2RkcyB8CnwgYEUwMDdgIHwgZXJyb3IgfCBPZGRzIGBeYCB3aXRoIG5vIHdlaWdodCB8CnwgYEUwMDhgIHwgZXJyb3IgfCBJbnZhbGlkIHRvcC1sZXZlbCBoZWFkZXIgfAp8IGBXMTAxYCB8IHdhcm5pbmcgfCBEdXBsaWNhdGUgbGlzdC9wcm9wZXJ0eSBkZWZpbml0aW9uIHwKfCBgVzEwMmAgfCB3YXJuaW5nIHwgVW5kZWZpbmVkIGBbbGlzdF1gIHJlZmVyZW5jZSB8CnwgYFcxMDNgIHwgd2FybmluZyB8IE1pc3NpbmcgYG91dHB1dGAgbGlzdCAvIGAkb3V0cHV0YCB8CnwgYFcxMDRgIHwgd2FybmluZyB8IFRyYWlsaW5nIHdoaXRlc3BhY2UgKGF1dG8tZml4YWJsZSkgfAp8IGBXMTA1YCB8IHdhcm5pbmcgfCBTdXNwaWNpb3VzIHN0YXRpYyBvZGRzIHdlaWdodCB8CnwgYFcxMDZgIHwgd2FybmluZyB8IEFzc2lnbm1lbnQgYD1gIGluc2lkZSBgaWYgKC4uLilgIGNvbmRpdGlvbiB8CnwgYFcxMDdgIHwgd2FybmluZyB8IE5lc3RlZCBgWy4uLl1gIGluc2lkZSBhbiBpZi9lbHNlIGJyYW5jaCAoZW5naW5lIGxpbWl0YXRpb24pIHwKfCBgVzEwOWAgfCB3YXJuaW5nIHwgTWl4ZWQgYCYmYCAvIGB8fGAgd2l0aG91dCBwYXJlbnRoZXNlcyB8CgpgYGBiYXNoCnBlcmNoYW5jZS1nZW4gY2hlY2sgLi9nZW4ucGVyY2hhbmNlICAgICAgICAgIyBodW1hbi1yZWFkYWJsZSArIGhpbnRzCnBlcmNoYW5jZS1nZW4gY2hlY2sgLi9nZW4ucGVyY2hhbmNlIC0tanNvbiAgIyBDSSAvIGVkaXRvciBpbnRlZ3JhdGlvbgpwZXJjaGFuY2UtZ2VuIGNoZWNrIC4vZ2VuLnBlcmNoYW5jZSAtLXN0cmljdCAtLW1heC13YXJuaW5ncyAwCnBlcmNoYW5jZS1nZW4gZm10IC4vZ2VuLnBlcmNoYW5jZSAtLWNoZWNrICAgIyBmb3JtYXR0aW5nIGdhdGUKYGBgCgotLS0KCiMjIEN1cmF0ZWQgdGVtcGxhdGVzCgpgdGVtcGxhdGVzL21hbmlmZXN0Lmpzb25gIGxpc3RzICoqMTIgcmVhZHktdG8tcnVuIGAucGVyY2hhbmNlYCB0ZW1wbGF0ZXMqKiwgZWFjaCBsaW50ZWQgd2l0aCBgLS1zdHJpY3RgIGFuZCByb2xsLXRlc3RlZCB3aXRoIGEgZml4ZWQgc2VlZCBpbiBDSToKCmBtaW5pbWFsLXN0YXJ0ZXJgLCBgZmFudGFzeS10YXZlcm5gLCBgaGVyby1jaGFyYWN0ZXJgLCBgaXRlbS1sb290YCwgYHF1ZXN0LWhvb2tgLCBgc2NlbmUtYXRtb3NwaGVyZWAsIGBkaWFsb2d1ZS1saW5lYCwgYGltYWdlLXByb21wdGAsIGB2aWxsYWdlLW5hbWVgLCBgbWFnaWMtc3BlbGxgLCBgcmFuZG9tLWVuY291bnRlcmAsIGB3b3JsZC1sb3JlYC4KCmBgYGJhc2gKcGVyY2hhbmNlLWdlbiB0ZW1wbGF0ZXMKcGVyY2hhbmNlLWdlbiBpbml0IC4vb3V0cHV0IC0tZnJvbSBoZXJvLWNoYXJhY3RlcgpgYGAKCi0tLQoKIyMgTUNQIFNlcnZlciAoQ2xhdWRlIERlc2t0b3AgLyBPcGVuQ2xhdyAvIGFueSBNQ1AgY2xpZW50KQoKYGBganNvbgp7CiAgIm1jcFNlcnZlcnMiOiB7CiAgICAicGVyY2hhbmNlIjogewogICAgICAiY29tbWFuZCI6ICJucHgiLAogICAgICAiYXJncyI6IFsicGVyY2hhbmNlLW1jcCJdCiAgICB9CiAgfQp9CmBgYAoKKioxNCB0b29sczoqKiBgZ2VuZXJhdGVfcGVyY2hhbmNlYCwgYGxpc3RfdGVtcGxhdGVzYCwgYGdldF90ZW1wbGF0ZWAsIGB2YWxpZGF0ZV9zeW50YXhgLCBgZm9ybWF0X3BlcmNoYW5jZWAsIGBkaWZmX3BlcmNoYW5jZWAsIGBwcmV2aWV3X3JvbGxzYCwgYHJ1bl9vbl9wZXJjaGFuY2VgLCBgYXV0b25vbW91c19nZW5lcmF0ZWAsIGBiYXRjaF9nZW5lcmF0ZWAsIGBpbXByb3ZlX2dlbmVyYXRvcmAsIGBhdXRvbm9tb3VzX3Rlc3RgLCBgbXVsdGlfZm9ybWF0X2dlbmVyYXRlYCwgYHNjcmFwZV9nZW5lcmF0b3JgLgoKYHZhbGlkYXRlX3N5bnRheGAgcmV0dXJucyBzdHJ1Y3R1cmVkIGRpYWdub3N0aWNzIHdpdGggY29kZXMsIGxpbmUvY29sdW1uIGFuZCBmaXggaGludHMuIGBzY3JpcHRzL21jcC1zbW9rZS5tanNgIHNwYXducyB0aGUgYnVpbHQgc2VydmVyIGluIENJIGFuZCBleGVyY2lzZXMgdGhlIHByb3RvY29sIGVuZC10by1lbmQuCgotLS0KCiMjIFNjcmFwaW5nCgpUaGUgc2NyYXBlciB1c2VzIGBodHRwczovL3BlcmNoYW5jZS5vcmcvYXBpL2Rvd25sb2FkR2VuZXJhdG9yP2dlbmVyYXRvck5hbWU9PG5hbWU+YCBhbmQgZXh0cmFjdHMgYG1vZGVsVGV4dGAgZnJvbSBgI3ByZWxvYWRlZC1nZW5lcmF0b3ItZGF0YWAgd2l0aCAqKmpzZG9tKiog4oCUIG5vIGJyb3dzZXIgcmVxdWlyZWQuIFBsYXl3cmlnaHQgaXMgYW4gb3B0aW9uYWwgZmFsbGJhY2suCgpgYGBiYXNoCnBlcmNoYW5jZS1nZW4gc2NyYXBlIGh0dHBzOi8vcGVyY2hhbmNlLm9yZy9mZHFpcnR0YXlrCmBgYAoKLS0tCgojIyBXZWIgd29ya2JlbmNoCgpgYGBiYXNoCnBlcmNoYW5jZS1nZW4gdWkgICAjIGh0dHA6Ly9sb2NhbGhvc3Q6MzAwMApgYGAKClNjcmFwZSBhIGdlbmVyYXRvciBvciBsb2FkIGEgY3VyYXRlZCB0ZW1wbGF0ZSwgZWRpdCB0aGUgYC5wZXJjaGFuY2VgIHNvdXJjZSwgcnVuIHRoZSBsaXZlIGxpbnRlciwgZm9ybWF0IHdpdGggb25lIGNsaWNrLCBhbmQgcHJldmlldyBsb2NhbCByb2xscy4gQnVpbHQgb24gTm9kZSdzIGBodHRwYCBtb2R1bGUgd2l0aCBubyBmcm9udGVuZCBmcmFtZXdvcmsgb3IgQ0ROLgoKLS0tCgojIyBEZXZlbG9wbWVudAoKYGBgYmFzaApucG0gY2kKbnBtIHRlc3QgICAgICAgICAgICAjIGplc3QgKHVuaXQsIGludGVncmF0aW9uLCBlMmUsIHRlbXBsYXRlIENJIGNoZWNrcykKbnBtIHJ1biBidWlsZCAgICAgICAjIHRzYyAtLXN0cmljdCAtPiBkaXN0Lwpub2RlIHNjcmlwdHMvbWNwLXNtb2tlLm1qcwpgYGAKCkNJIHJ1bnMgYG5wbSBjaWAsIGBucG0gdGVzdGAsIGBucG0gcnVuIGJ1aWxkYCBhbmQgdGhlIE1DUCBzbW9rZSB0ZXN0IG9uIGV2ZXJ5IHB1c2ggYW5kIFBSLgoKLS0tCgpNSVQgTGljZW5zZSDCqSBbR3pldV0oaHR0cHM6Ly9naXRodWIuY29tL0d6ZXUpCg==
+# 🎲 Perchance AI Toolkit
+
+> **Local-first CLI, linter, formatter, MCP server and web workbench for [Perchance.ai](https://perchance.org)**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](package.json)
+[![Version](https://img.shields.io/badge/version-8.1.0-blue)](CHANGELOG.md)
+[![MCP](https://img.shields.io/badge/MCP-14%20tools-purple)](src/mcp/server.ts)
+[![Local-first](https://img.shields.io/badge/100%25-local-0b7285)](README.md)
+
+Build, lint, format, test and preview `.perchance` generators **without an API key or an external AI provider**. Everything runs locally on Node 20+: template word banks, a real `.perchance` syntax linter, deterministic seeded rolls, a curated template registry, a 14-tool MCP server, and a zero-dependency web workbench.
+
+![Local workbench](assets/screenshot.png)
+
+---
+
+## Why this exists
+
+Perchance has hundreds of thousands of public generators, but almost no developer tooling for the `.perchance` language itself. This project is the missing toolchain:
+
+| Stage | Command | What it does |
+|-------|---------|--------------|
+| Start | `perchance-gen init ./my-gen --from fantasy-tavern` | Scaffold from 12 curated, CI-tested templates |
+| Build | `perchance-gen create "fantasy tavern" --style weighted` | Generate `.perchance` from local word banks |
+| **Lint** | `perchance-gen check ./gen.perchance --json` | Real syntax diagnostics with stable codes, lines, hints; CI-ready |
+| **Format** | `perchance-gen fmt ./gen.perchance --write` | Deterministic 2-space indentation, LF endings, no trailing spaces |
+| **Test** | `perchance-gen test ./gen.perchance --seed 42 --rolls 100` | Deterministic roll health check (unresolved refs, empty output, `NaN`/`undefined`) |
+| Preview | `perchance-gen preview ./gen.perchance --seed 42` | Weighted local rolls, `{a|b}` alternations, nested `[refs]` |
+| **Diff** | `perchance-gen diff old.perchance new.perchance` | Structural list/item/odds diff |
+| **Pack** | `perchance-gen pack ./gen.perchance` | Self-contained offline HTML preview (no server, no CDN) |
+| Scrape | `perchance-gen scrape https://perchance.org/name` | Clone a public generator via jsdom (Playwright optional fallback) |
+| Run live | `perchance-gen run ./gen.perchance --rolls 10` | Live execution on perchance.org via Playwright |
+| Web UI | `perchance-gen ui` | Local workbench at `http://localhost:3000` |
+| Agents | `perchance-mcp` | 14 MCP tools for Claude Desktop, OpenClaw or any MCP client |
+
+---
+
+## Install
+
+Requires **Node.js >= 20**.
+
+```bash
+npm install -g perchance-ai-prompt-library
+```
+
+> **Note:** version `8.1.0` is published from this repository. If npm still serves an older `3.x` release, install directly from GitHub until the release workflow finishes:
+> ```bash
+> git clone https://github.com/Gzeu/perchance-ai-prompt-library.git
+> cd perchance-ai-prompt-library && npm ci && npm run build && npm link
+> ```
+
+---
+
+## Quick Start
+
+```bash
+# Scaffold a real template and inspect it
+perchance-gen init ./my-gen --from fantasy-tavern
+perchance-gen check ./my-gen/fantasy-tavern.perchance
+perchance-gen preview ./my-gen/fantasy-tavern.perchance --seed 42 --count 5
+
+# Generate a new one from local word banks
+perchance-gen create "fantasy tavern name" --style weighted --category names
+
+# Lint in CI (non-zero exit on errors)
+perchance-gen check ./my-generator.perchance --strict --json > lint.json
+```
+
+### Programmatic API
+
+```typescript
+import {
+  parsePerchance, lintPerchance, formatPerchance, diffPerchance,
+  previewRolls, analyzeRolls, packGenerator, scrapeGenerator,
+} from 'perchance-ai-prompt-library';
+
+const lint = lintPerchance('output\n  [missing]\n');
+console.log(lint.valid); // false — W102 undefined reference
+
+const rolls = previewRolls('output\n  Hello, [name]!\nname\n  traveller\n  wanderer^3\n', 5, { seed: 42 });
+```
+
+---
+
+## The `.perchance` linter (P1)
+
+`src/core/perchance-parser.ts` is a purpose-built parser for the real Perchance DSL: `$meta`, list hierarchies, `key = value` properties, `name() =>` functions, `$output`, `^N` / `^[expr]` odds, `{a|b|c}` alternations, `[js]` blocks and `import` lines.
+
+| Code | Severity | Meaning |
+|------|----------|---------|
+| `E001` | error | Unclosed `[...]` JS/interpolation block |
+| `E002` | error | Unbalanced `{...}` inline alternation |
+| `E003` | error | Unclosed string literal |
+| `E004` | error | Mixed tabs and spaces |
+| `E005` | error | Orphan indented line |
+| `E006` | error | Empty list / empty `^` odds |
+| `E007` | error | Odds `^` with no weight |
+| `E008` | error | Invalid top-level header |
+| `W101` | warning | Duplicate list/property definition |
+| `W102` | warning | Undefined `[list]` reference |
+| `W103` | warning | Missing `output` list / `$output` |
+| `W104` | warning | Trailing whitespace (auto-fixable) |
+| `W105` | warning | Suspicious static odds weight |
+| `W106` | warning | Assignment `=` inside `if (...)` condition |
+| `W107` | warning | Nested `[...]` inside an if/else branch (engine limitation) |
+| `W109` | warning | Mixed `&&` / `||` without parentheses |
+
+```bash
+perchance-gen check ./gen.perchance         # human-readable + hints
+perchance-gen check ./gen.perchance --json  # CI / editor integration
+perchance-gen check ./gen.perchance --strict --max-warnings 0
+perchance-gen fmt ./gen.perchance --check   # formatting gate
+```
+
+---
+
+## Curated templates
+
+`templates/manifest.json` lists **12 ready-to-run `.perchance` templates**, each linted with `--strict` and roll-tested with a fixed seed in CI:
+
+`minimal-starter`, `fantasy-tavern`, `hero-character`, `item-loot`, `quest-hook`, `scene-atmosphere`, `dialogue-line`, `image-prompt`, `village-name`, `magic-spell`, `random-encounter`, `world-lore`.
+
+```bash
+perchance-gen templates
+perchance-gen init ./output --from hero-character
+```
+
+---
+
+## MCP Server (Claude Desktop / OpenClaw / any MCP client)
+
+```json
+{
+  "mcpServers": {
+    "perchance": {
+      "command": "npx",
+      "args": ["perchance-mcp"]
+    }
+  }
+}
+```
+
+**14 tools:** `generate_perchance`, `list_templates`, `get_template`, `validate_syntax`, `format_perchance`, `diff_perchance`, `preview_rolls`, `run_on_perchance`, `autonomous_generate`, `batch_generate`, `improve_generator`, `autonomous_test`, `multi_format_generate`, `scrape_generator`.
+
+`validate_syntax` returns structured diagnostics with codes, line/column and fix hints. `scripts/mcp-smoke.mjs` spawns the built server in CI and exercises the protocol end-to-end.
+
+---
+
+## Scraping
+
+The scraper uses `https://perchance.org/api/downloadGenerator?generatorName=<name>` and extracts `modelText` from `#preloaded-generator-data` with **jsdom** — no browser required. Playwright is an optional fallback.
+
+```bash
+perchance-gen scrape https://perchance.org/fdqirttayk
+```
+
+---
+
+## Web workbench
+
+```bash
+perchance-gen ui   # http://localhost:3000
+```
+
+Scrape a generator or load a curated template, edit the `.perchance` source, run the live linter, format with one click, and preview local rolls. Built on Node's `http` module with no frontend framework or CDN.
+
+---
+
+## Development
+
+```bash
+npm ci
+npm test            # jest (unit, integration, e2e, template CI checks)
+npm run build       # tsc --strict -> dist/
+node scripts/mcp-smoke.mjs
+```
+
+CI runs `npm ci`, `npm test`, `npm run build` and the MCP smoke test on every push and PR.
+
+---
+
+MIT License © [Gzeu](https://github.com/Gzeu)

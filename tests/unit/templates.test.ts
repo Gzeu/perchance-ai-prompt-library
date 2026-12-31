@@ -1,1 +1,43 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGl0LCBleHBlY3QgfSBmcm9tICdAamVzdC9nbG9iYWxzJzsKaW1wb3J0IGZzIGZyb20gJ2ZzJzsKaW1wb3J0IHBhdGggZnJvbSAncGF0aCc7CmltcG9ydCB7IGxpbnRQZXJjaGFuY2UsIGZvcm1hdFBlcmNoYW5jZSB9IGZyb20gJy4uLy4uL3NyYy9jb3JlL3BlcmNoYW5jZS1wYXJzZXIuanMnOwppbXBvcnQgeyBhbmFseXplUm9sbHMgfSBmcm9tICcuLi8uLi9zcmMvY29yZS9leHBvcnRlci5qcyc7Cgpjb25zdCBURU1QTEFURVNfRElSID0gcGF0aC5yZXNvbHZlKHByb2Nlc3MuY3dkKCksICd0ZW1wbGF0ZXMnKTsKY29uc3QgbWFuaWZlc3QgPSBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oVEVNUExBVEVTX0RJUiwgJ21hbmlmZXN0Lmpzb24nKSwgJ3V0Zi04JykpIGFzIHsKICB2ZXJzaW9uOiBzdHJpbmc7CiAgdGVtcGxhdGVzOiBBcnJheTx7IG5hbWU6IHN0cmluZzsgZmlsZTogc3RyaW5nOyBjYXRlZ29yeTogc3RyaW5nOyBkZXNjcmlwdGlvbjogc3RyaW5nOyB0YWdzOiBzdHJpbmdbXSB9PjsKfTsKCmRlc2NyaWJlKCdjdXJhdGVkIHRlbXBsYXRlIHJlZ2lzdHJ5JywgKCkgPT4gewogIGl0KCdoYXMgYXQgbGVhc3QgMTIgZW50cmllcyB3aXRoIHVuaXF1ZSBuYW1lcyBhbmQgdmFsaWQgbWV0YWRhdGEnLCAoKSA9PiB7CiAgICBleHBlY3QobWFuaWZlc3QudGVtcGxhdGVzLmxlbmd0aCkudG9CZUdyZWF0ZXJUaGFuT3JFcXVhbCgxMik7CiAgICBjb25zdCBuYW1lcyA9IG1hbmlmZXN0LnRlbXBsYXRlcy5tYXAodCA9PiB0Lm5hbWUpOwogICAgZXhwZWN0KG5ldyBTZXQobmFtZXMpLnNpemUpLnRvQmUobmFtZXMubGVuZ3RoKTsKICAgIGZvciAoY29uc3QgdCBvZiBtYW5pZmVzdC50ZW1wbGF0ZXMpIHsKICAgICAgZXhwZWN0KHQuZGVzY3JpcHRpb24ubGVuZ3RoKS50b0JlR3JlYXRlclRoYW4oMTApOwogICAgICBleHBlY3QoQXJyYXkuaXNBcnJheSh0LnRhZ3MpKS50b0JlKHRydWUpOwogICAgICBleHBlY3QodC5jYXRlZ29yeSkudG9CZVRydXRoeSgpOwogICAgfQogIH0pOwoKICBpdCgna2VlcHMgbWFuaWZlc3QgaW4gc3luYyB3aXRoIC5wZXJjaGFuY2UgZmlsZXMgb24gZGlzaycsICgpID0+IHsKICAgIGNvbnN0IG9uRGlzayA9IGZzLnJlYWRkaXJTeW5jKFRFTVBMQVRFU19ESVIpLmZpbHRlcihmID0+IGYuZW5kc1dpdGgoJy5wZXJjaGFuY2UnKSkuc29ydCgpOwogICAgY29uc3QgbGlzdGVkID0gbWFuaWZlc3QudGVtcGxhdGVzLm1hcCh0ID0+IHQuZmlsZSkuc29ydCgpOwogICAgZXhwZWN0KGxpc3RlZCkudG9FcXVhbChvbkRpc2spOwogIH0pOwoKICBmb3IgKGNvbnN0IGVudHJ5IG9mIG1hbmlmZXN0LnRlbXBsYXRlcykgewogICAgaXQoYCIke2VudHJ5Lm5hbWV9IiBsaW50cyBjbGVhbmx5LCBpcyBmb3JtYXR0ZWQgYW5kIHByb2R1Y2VzIGNsZWFuIHJvbGxzYCwgKCkgPT4gewogICAgICBjb25zdCBjb2RlID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihURU1QTEFURVNfRElSLCBlbnRyeS5maWxlKSwgJ3V0Zi04Jyk7CiAgICAgIGNvbnN0IGxpbnQgPSBsaW50UGVyY2hhbmNlKGNvZGUsIHsgc3RyaWN0OiB0cnVlIH0pOwogICAgICBjb25zdCBkaWFncyA9IGxpbnQuZGlhZ25vc3RpY3MubWFwKGQgPT4gYCR7ZC5jb2RlfSBMJHtkLmxpbmV9OiAke2QubWVzc2FnZX1gKS5qb2luKCc7ICcpOwogICAgICBleHBlY3QobGludC52YWxpZCkudG9CZSh0cnVlKTsKICAgICAgZXhwZWN0KGRpYWdzKS50b0JlKCcnKTsKICAgICAgZXhwZWN0KGZvcm1hdFBlcmNoYW5jZShjb2RlKS5jaGFuZ2VkKS50b0JlKGZhbHNlKTsKICAgICAgY29uc3Qgcm9sbHMgPSBhbmFseXplUm9sbHMoY29kZSwgeyBzZWVkOiA0Miwgcm9sbHM6IDUwIH0pOwogICAgICBleHBlY3Qocm9sbHMucGFzc2VkKS50b0JlKHRydWUpOwogICAgfSk7CiAgfQp9KTsK
+import { describe, it, expect } from '@jest/globals';
+import fs from 'fs';
+import path from 'path';
+import { lintPerchance, formatPerchance } from '../../src/core/perchance-parser.js';
+import { analyzeRolls } from '../../src/core/exporter.js';
+
+const TEMPLATES_DIR = path.resolve(process.cwd(), 'templates');
+const manifest = JSON.parse(fs.readFileSync(path.join(TEMPLATES_DIR, 'manifest.json'), 'utf-8')) as {
+  version: string;
+  templates: Array<{ name: string; file: string; category: string; description: string; tags: string[] }>;
+};
+
+describe('curated template registry', () => {
+  it('has at least 12 entries with unique names and valid metadata', () => {
+    expect(manifest.templates.length).toBeGreaterThanOrEqual(12);
+    const names = manifest.templates.map(t => t.name);
+    expect(new Set(names).size).toBe(names.length);
+    for (const t of manifest.templates) {
+      expect(t.description.length).toBeGreaterThan(10);
+      expect(Array.isArray(t.tags)).toBe(true);
+      expect(t.category).toBeTruthy();
+    }
+  });
+
+  it('keeps manifest in sync with .perchance files on disk', () => {
+    const onDisk = fs.readdirSync(TEMPLATES_DIR).filter(f => f.endsWith('.perchance')).sort();
+    const listed = manifest.templates.map(t => t.file).sort();
+    expect(listed).toEqual(onDisk);
+  });
+
+  for (const entry of manifest.templates) {
+    it(`"${entry.name}" lints cleanly, is formatted and produces clean rolls`, () => {
+      const code = fs.readFileSync(path.join(TEMPLATES_DIR, entry.file), 'utf-8');
+      const lint = lintPerchance(code, { strict: true });
+      const diags = lint.diagnostics.map(d => `${d.code} L${d.line}: ${d.message}`).join('; ');
+      expect(lint.valid).toBe(true);
+      expect(diags).toBe('');
+      expect(formatPerchance(code).changed).toBe(false);
+      const rolls = analyzeRolls(code, { seed: 42, rolls: 50 });
+      expect(rolls.passed).toBe(true);
+    });
+  }
+});

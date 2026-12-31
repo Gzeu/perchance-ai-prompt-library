@@ -1,1 +1,26 @@
-IyBQcm9qZWN0IFN0YXR1cwoKKipQcm9qZWN0OioqIFBlcmNoYW5jZSBBSSBQcm9tcHQgTGlicmFyeQoqKlZlcnNpb246KiogOC4xLjAKKipTdGF0dXM6KiogQWN0aXZlIGRldmVsb3BtZW50IOKAlCBsb2NhbC1maXJzdCBDTEksIGxpbnRlciAmIE1DUCB0b29sa2l0CgotLS0KCiMjIHY4LjEuMCBIaWdobGlnaHRzCgotICoqUmVhbCBgLnBlcmNoYW5jZWAgcGFyc2VyICYgbGludGVyKiog4oCUIHN0YWJsZSBkaWFnbm9zdGljIGNvZGVzIChFMDAx4oCTRTAwOCwgVzEwMeKAk1cxMDkpLCBsaW5lL2NvbHVtbiBwb3NpdGlvbnMsIGZpeCBoaW50cywgYC0tanNvbmAgLyBgLS1zdHJpY3RgIENJIGdhdGVzCi0gKipGb3JtYXR0ZXIqKiDigJQgYHBlcmNoYW5jZSBmbXRgIHdpdGggZGV0ZXJtaW5pc3RpYyAyLXNwYWNlIGluZGVudGF0aW9uIGFuZCBgLS1jaGVja2AgbW9kZQotICoqRGV0ZXJtaW5pc3RpYyBwcmV2aWV3ICYgcm9sbCB0ZXN0cyoqIOKAlCBgLS1zZWVkYCwgd2VpZ2h0ZWQgb2RkcywgYHthfGJ9YCBhbHRlcm5hdGlvbiwgYHBlcmNoYW5jZSB0ZXN0YCBoZWFsdGggY2hlY2tzCi0gKipTdHJ1Y3R1cmFsIGRpZmYgJiBvZmZsaW5lIHBhY2sqKiDigJQgYHBlcmNoYW5jZSBkaWZmYCwgYHBlcmNoYW5jZSBwYWNrYAotICoqMTIgY3VyYXRlZCBgLnBlcmNoYW5jZWAgdGVtcGxhdGVzKiog4oCUIGB0ZW1wbGF0ZXMvbWFuaWZlc3QuanNvbmAsIGBwZXJjaGFuY2UgdGVtcGxhdGVzYCwgYHBlcmNoYW5jZSBpbml0IC0tZnJvbWAsIGFsbCBsaW50ZWQgYW5kIHJvbGwtdGVzdGVkIGluIENJCi0gKioxNCBNQ1AgdG9vbHMqKiDigJQgYWRkZWQgYGZvcm1hdF9wZXJjaGFuY2VgIGFuZCBgZGlmZl9wZXJjaGFuY2VgLCB1cGdyYWRlZCBgdmFsaWRhdGVfc3ludGF4YCwgTUNQIHNtb2tlIHRlc3QgaW4gQ0kKLSAqKkxvY2FsIHdlYiB3b3JrYmVuY2gqKiDigJQgc2NyYXBlLCBsaW50LCBmb3JtYXQgYW5kIHByZXZpZXcgaW4gdGhlIGJyb3dzZXIgKGBwZXJjaGFuY2UtZ2VuIHVpYCkKLSAqKkZyb250LWRvb3IgY2xlYW51cCoqIOKAlCByZW1vdmVkIGxlZ2FjeSBpbnRlZ3JhdGlvbnMsIERvY2tlciBmaWxlcyBhbmQgb2Jzb2xldGUgY29uZmlnczsgYWNjdXJhdGUgZGVzY3JpcHRpb24vdG9waWNzOyBzdHJpY3QgQ0kgKHRlc3RzICsgdHNjIGJ1aWxkICsgTUNQIHNtb2tlKQoKIyMgUmVxdWlyZW1lbnRzCi0gTm9kZS5qcyA+PSAyMAotIFBsYXl3cmlnaHQgKG9wdGlvbmFsLCBmb3IgYHJ1bmAgYW5kIHNjcmFwZSBmYWxsYmFjaykKLSAqKk5vIEFQSSBrZXlzIG9yIGV4dGVybmFsIEFJIHByb3ZpZGVycyoqIOKAlCAxMDAlIGxvY2FsIGdlbmVyYXRpb24KCiMjIENJIEdhdGUKYG5wbSBjaWAg4oaSIGBucG0gdGVzdGAg4oaSIGBucG0gcnVuIGJ1aWxkYCDihpIgYG5vZGUgc2NyaXB0cy9tY3Atc21va2UubWpzYAo=
+# Project Status
+
+**Project:** Perchance AI Prompt Library
+**Version:** 8.1.0
+**Status:** Active development — local-first CLI, linter & MCP toolkit
+
+---
+
+## v8.1.0 Highlights
+
+- **Real `.perchance` parser & linter** — stable diagnostic codes (E001–E008, W101–W109), line/column positions, fix hints, `--json` / `--strict` CI gates
+- **Formatter** — `perchance fmt` with deterministic 2-space indentation and `--check` mode
+- **Deterministic preview & roll tests** — `--seed`, weighted odds, `{a|b}` alternation, `perchance test` health checks
+- **Structural diff & offline pack** — `perchance diff`, `perchance pack`
+- **12 curated `.perchance` templates** — `templates/manifest.json`, `perchance templates`, `perchance init --from`, all linted and roll-tested in CI
+- **14 MCP tools** — added `format_perchance` and `diff_perchance`, upgraded `validate_syntax`, MCP smoke test in CI
+- **Local web workbench** — scrape, lint, format and preview in the browser (`perchance-gen ui`)
+- **Front-door cleanup** — removed legacy integrations, Docker files and obsolete configs; accurate description/topics; strict CI (tests + tsc build + MCP smoke)
+
+## Requirements
+- Node.js >= 20
+- Playwright (optional, for `run` and scrape fallback)
+- **No API keys or external AI providers** — 100% local generation
+
+## CI Gate
+`npm ci` → `npm test` → `npm run build` → `node scripts/mcp-smoke.mjs`

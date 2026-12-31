@@ -1,1 +1,331 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKiogUGVyY2hhbmNlIEFJIFRvb2xraXQgQ0xJIOKAlCBwZXJjaGFuY2UtZ2VuICovCmltcG9ydCB7IENvbW1hbmQgfSBmcm9tICdjb21tYW5kZXInOwppbXBvcnQgZnMgZnJvbSAnZnMnOwppbXBvcnQgeyBjcmVhdGVHZW5lcmF0b3JXb3JrZmxvdyB9IGZyb20gJy4uL2FnZW50L3dvcmtmbG93cy9jcmVhdGUtZ2VuZXJhdG9yLmpzJzsKaW1wb3J0IHsgZXhwb3J0R2VuZXJhdG9yLCBwcmV2aWV3Um9sbHMsIGFuYWx5emVSb2xscywgcGFja0dlbmVyYXRvciB9IGZyb20gJy4uL2NvcmUvZXhwb3J0ZXIuanMnOwppbXBvcnQgeyB2YWxpZGF0ZVBlcmNoYW5jZSB9IGZyb20gJy4uL2NvcmUvdmFsaWRhdG9yLmpzJzsKaW1wb3J0IHsgbGludFBlcmNoYW5jZSwgZm9ybWF0UGVyY2hhbmNlLCBkaWZmUGVyY2hhbmNlIH0gZnJvbSAnLi4vY29yZS9wZXJjaGFuY2UtcGFyc2VyLmpzJzsKaW1wb3J0IHsgbGlzdFRlbXBsYXRlc1JlZ2lzdHJ5LCByZWFkVGVtcGxhdGUsIGluaXRUZW1wbGF0ZSB9IGZyb20gJy4uL2NvcmUvdGVtcGxhdGUtcmVnaXN0cnkuanMnOwoKY29uc3QgcHJvZ3JhbSA9IG5ldyBDb21tYW5kKCk7Cgpwcm9ncmFtCiAgLm5hbWUoJ3BlcmNoYW5jZS1nZW4nKQogIC5kZXNjcmlwdGlvbign8J+OsiBQZXJjaGFuY2UuYWkgR2VuZXJhdG9yIFRvb2xraXQg4oCUIGJ1aWxkLCBjaGVjaywgbGludCwgdGVzdCBhbmQgcHJldmlldyAucGVyY2hhbmNlIGdlbmVyYXRvcnMgbG9jYWxseScpCiAgLnZlcnNpb24oJzguMS4wJyk7CgpmdW5jdGlvbiBoYW5kbGVFcnJvcihlcnJvcjogdW5rbm93biwgY29udGV4dDogc3RyaW5nKTogdm9pZCB7CiAgY29uc29sZS5lcnJvcihgXG7inYwgRXJyb3IgaW4gJHtjb250ZXh0fTpgKTsKICBpZiAoZXJyb3IgaW5zdGFuY2VvZiBFcnJvcikgewogICAgY29uc29sZS5lcnJvcihgICAgJHtlcnJvci5tZXNzYWdlfWApOwogICAgaWYgKC9FTk9FTlR8ZmlsZSBub3QgZm91bmQvaS50ZXN0KGVycm9yLm1lc3NhZ2UpKSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoJ1xu8J+SoSBTb2x1dGlvbjogY2hlY2sgdGhlIGZpbGUgcGF0aCBhbmQgdHJ5IGFuIGFic29sdXRlIHBhdGguJyk7CiAgICB9CiAgfSBlbHNlIHsKICAgIGNvbnNvbGUuZXJyb3IoJyAgIFVua25vd24gZXJyb3Igb2NjdXJyZWQnKTsKICB9CiAgY29uc29sZS5lcnJvcignXG7wn5OaIEZvciBoZWxwLCBydW46IHBlcmNoYW5jZS1nZW4gLS1oZWxwJyk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CgpmdW5jdGlvbiByZWFkRmlsZShmaWxlOiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiBmcy5yZWFkRmlsZVN5bmMoZmlsZSwgJ3V0Zi04Jyk7Cn0KCi8vIENSRUFURQpwcm9ncmFtCiAgLmNvbW1hbmQoJ2NyZWF0ZSA8dG9waWM+JykKICAuZGVzY3JpcHRpb24oJ0NyZWF0ZSBhIC5wZXJjaGFuY2UgZ2VuZXJhdG9yIGZyb20gbG9jYWwgd29yZCBiYW5rcycpCiAgLm9wdGlvbignLWMsIC0tY2F0ZWdvcnkgPGNhdGVnb3J5PicsICdDYXRlZ29yeTogbmFtZXN8Y2hhcmFjdGVyc3xzY2VuZXN8aXRlbXN8ZGlhbG9ndWV8aW1hZ2VzfGxvb3R8cXVlc3RzfGN1c3RvbScsICdjdXN0b20nKQogIC5vcHRpb24oJy1zLCAtLXN0eWxlIDxzdHlsZT4nLCAnU3R5bGU6IHNpbXBsZXx3ZWlnaHRlZHxuZXN0ZWR8Y29tcGxleCcsICduZXN0ZWQnKQogIC5vcHRpb24oJy1uLCAtLWNvdW50IDxudW1iZXI+JywgJ0l0ZW1zIHBlciBsaXN0JywgJzE1JykKICAub3B0aW9uKCctbywgLS1vdXRwdXQgPGRpcj4nLCAnT3V0cHV0IGRpcmVjdG9yeScsICcuL291dHB1dCcpCiAgLm9wdGlvbignLS1jbGlwYm9hcmQnLCAnQ29weSB0byBjbGlwYm9hcmQnKQogIC5vcHRpb24oJy0tcnVuJywgJ1J1biBvbiBwZXJjaGFuY2Uub3JnIGFmdGVyIGdlbmVyYXRpbmcgKHJlcXVpcmVzIFBsYXl3cmlnaHQpJykKICAuYWN0aW9uKGFzeW5jICh0b3BpYywgb3B0cykgPT4gewogICAgdHJ5IHsKICAgICAgY29uc29sZS5sb2coYFxu8J+OsiBHZW5lcmF0aW5nOiAiJHt0b3BpY30iXG5gKTsKICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgY3JlYXRlR2VuZXJhdG9yV29ya2Zsb3codG9waWMsIHsKICAgICAgICBjYXRlZ29yeTogb3B0cy5jYXRlZ29yeSwKICAgICAgICBzdHlsZTogb3B0cy5zdHlsZSwKICAgICAgICBpdGVtQ291bnQ6IHBhcnNlSW50KG9wdHMuY291bnQpLAogICAgICB9KTsKICAgICAgYXdhaXQgZXhwb3J0R2VuZXJhdG9yKHJlc3VsdC5jb2RlLCB7CiAgICAgICAgZmlsZW5hbWU6IHJlc3VsdC5maWxlbmFtZSwKICAgICAgICBvdXRwdXREaXI6IG9wdHMub3V0cHV0LAogICAgICAgIGNsaXBib2FyZDogb3B0cy5jbGlwYm9hcmQsCiAgICAgIH0pOwogICAgICBjb25zb2xlLmxvZygnXG7inIUgR2VuZXJhdG9yIGNyZWF0ZWQhJyk7CiAgICAgIGNvbnNvbGUubG9nKGDwn5OBIFNhdmVkIHRvOiAke29wdHMub3V0cHV0fS8ke3Jlc3VsdC5maWxlbmFtZX1gKTsKICAgICAgY29uc29sZS5sb2coJ1xu8J+OryBQcmV2aWV3IHJvbGxzOicpOwogICAgICByZXN1bHQucHJldmlld1JvbGxzPy5mb3JFYWNoKChyLCBpKSA9PiBjb25zb2xlLmxvZyhgICAke2kgKyAxfS4gJHtyfWApKTsKICAgICAgY29uc29sZS5sb2coJ1xu8J+MkCBQYXN0ZSBhdDogaHR0cHM6Ly9wZXJjaGFuY2Uub3JnL21pbmltYWwjZWRpdCcpOwogICAgICBpZiAob3B0cy5ydW4pIHsKICAgICAgICBjb25zb2xlLmxvZygnXG7wn5qAIFJ1bm5pbmcgb24gcGVyY2hhbmNlLm9yZy4uLicpOwogICAgICAgIGNvbnN0IHsgcnVuT25QZXJjaGFuY2UgfSA9IGF3YWl0IGltcG9ydCgnLi4vcGxheXdyaWdodC9yb2xsZXIuanMnKTsKICAgICAgICBjb25zdCBydW4gPSBhd2FpdCBydW5PblBlcmNoYW5jZSh7IGNvZGU6IHJlc3VsdC5jb2RlLCByb2xsczogMTAgfSk7CiAgICAgICAgY29uc29sZS5sb2coJ1xu8J+OsiBMaXZlIHJlc3VsdHM6Jyk7CiAgICAgICAgcnVuLnJlc3VsdHMuZm9yRWFjaCgociwgaSkgPT4gY29uc29sZS5sb2coYCAgJHtpICsgMX0uICR7cn1gKSk7CiAgICAgIH0KICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGhhbmRsZUVycm9yKGVycm9yLCAnY3JlYXRlIGNvbW1hbmQnKTsKICAgIH0KICB9KTsKCi8vIFBSRVZJRVcgKHdpdGggb3B0aW9uYWwgZGV0ZXJtaW5pc3RpYyBzZWVkKQpwcm9ncmFtCiAgLmNvbW1hbmQoJ3ByZXZpZXcgPGZpbGU+JykKICAuZGVzY3JpcHRpb24oJ1ByZXZpZXcgcm9sbHMgZnJvbSBhIC5wZXJjaGFuY2UgZmlsZSAoc3VwcG9ydHMgd2VpZ2h0ZWQgb2Rkcywge2F8Yn0gYW5kIC0tc2VlZCknKQogIC5vcHRpb24oJy1uLCAtLWNvdW50IDxudW1iZXI+JywgJ051bWJlciBvZiByb2xscycsICcxMCcpCiAgLm9wdGlvbignLS1zZWVkIDxudW1iZXI+JywgJ0RldGVybWluaXN0aWMgUFJORyBzZWVkJykKICAuYWN0aW9uKChmaWxlLCBvcHRzKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCByZXN1bHRzID0gcHJldmlld1JvbGxzKHJlYWRGaWxlKGZpbGUpLCBwYXJzZUludChvcHRzLmNvdW50KSwgewogICAgICAgIHNlZWQ6IG9wdHMuc2VlZCA9PT0gdW5kZWZpbmVkID8gdW5kZWZpbmVkIDogTnVtYmVyKG9wdHMuc2VlZCksCiAgICAgIH0pOwogICAgICBjb25zb2xlLmxvZyhgXG7wn46yIFByZXZpZXcgKCR7cmVzdWx0cy5sZW5ndGh9IHJvbGxzJHtvcHRzLnNlZWQgIT09IHVuZGVmaW5lZCA/IGAsIHNlZWQgJHtvcHRzLnNlZWR9YCA6ICcnfSk6YCk7CiAgICAgIHJlc3VsdHMuZm9yRWFjaCgociwgaSkgPT4gY29uc29sZS5sb2coYCAgJHtpICsgMX0uICR7cn1gKSk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBoYW5kbGVFcnJvcihlcnJvciwgJ3ByZXZpZXcgY29tbWFuZCcpOwogICAgfQogIH0pOwoKLy8gVkFMSURBVEUgKGxlZ2FjeSBhbGlhcykKcHJvZ3JhbQogIC5jb21tYW5kKCd2YWxpZGF0ZSA8ZmlsZT4nKQogIC5kZXNjcmlwdGlvbignVmFsaWRhdGUgLnBlcmNoYW5jZSBzeW50YXggKGxlZ2FjeSBhbGlhcyBmb3IgImNoZWNrIiknKQogIC5hY3Rpb24oKGZpbGUpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IHZhbGlkYXRlUGVyY2hhbmNlKHJlYWRGaWxlKGZpbGUpKTsKICAgICAgY29uc29sZS5sb2coYFxuJHtyZXN1bHQudmFsaWQgPyAn4pyFIFZhbGlkJyA6ICfinYwgSW52YWxpZCd9YCk7CiAgICAgIHJlc3VsdC5lcnJvcnMuZm9yRWFjaChlID0+IGNvbnNvbGUubG9nKGAgIEVycm9yIGxpbmUgJHtlLmxpbmV9OiAke2UubWVzc2FnZX1gKSk7CiAgICAgIHJlc3VsdC53YXJuaW5ncy5mb3JFYWNoKHcgPT4gY29uc29sZS5sb2coYCAgV2FybmluZyBsaW5lICR7dy5saW5lfTogJHt3Lm1lc3NhZ2V9YCkpOwogICAgICBjb25zb2xlLmxvZyhgXG5TdGF0czogJHtyZXN1bHQuc3RhdHMubGlzdENvdW50fSBsaXN0cywgJHtyZXN1bHQuc3RhdHMudG90YWxJdGVtc30gaXRlbXNgKTsKICAgICAgcHJvY2Vzcy5leGl0Q29kZSA9IHJlc3VsdC52YWxpZCA/IDAgOiAxOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgaGFuZGxlRXJyb3IoZXJyb3IsICd2YWxpZGF0ZSBjb21tYW5kJyk7CiAgICB9CiAgfSk7CgovLyBDSEVDSyAvIExJTlQg4oCUIHJlYWwgc3ludGF4IGxpbnRlciB3aXRoIG1hY2hpbmUtcmVhZGFibGUgb3V0cHV0CnByb2dyYW0KICAuY29tbWFuZCgnY2hlY2sgPGZpbGU+JykKICAuYWxpYXMoJ2xpbnQnKQogIC5kZXNjcmlwdGlvbignTGludCAucGVyY2hhbmNlIHN5bnRheCB3aXRoIHN0YWJsZSBkaWFnbm9zdGljIGNvZGVzIChDSS1yZWFkeSknKQogIC5vcHRpb24oJy0tanNvbicsICdPdXRwdXQgSlNPTicpCiAgLm9wdGlvbignLS1zdHJpY3QnLCAnVHJlYXQgd2FybmluZ3MgYXMgZmFpbHVyZXMnKQogIC5vcHRpb24oJy0tbWF4LXdhcm5pbmdzIDxudW1iZXI+JywgJ01heGltdW0gYWxsb3dlZCB3YXJuaW5ncycpCiAgLmFjdGlvbigoZmlsZSwgb3B0cykgPT4gewogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzdWx0ID0gbGludFBlcmNoYW5jZShyZWFkRmlsZShmaWxlKSwgewogICAgICAgIHN0cmljdDogQm9vbGVhbihvcHRzLnN0cmljdCksCiAgICAgICAgbWF4V2FybmluZ3M6IG9wdHMubWF4V2FybmluZ3MgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IE51bWJlcihvcHRzLm1heFdhcm5pbmdzKSwKICAgICAgfSk7CiAgICAgIGlmIChvcHRzLmpzb24pIHsKICAgICAgICBjb25zb2xlLmxvZyhKU09OLnN0cmluZ2lmeShyZXN1bHQsIG51bGwsIDIpKTsKICAgICAgfSBlbHNlIHsKICAgICAgICBjb25zb2xlLmxvZyhgXG4ke3Jlc3VsdC52YWxpZCA/ICfinIUgTm8gbGludCBlcnJvcnMnIDogJ+KdjCBMaW50IGZhaWxlZCd9YCk7CiAgICAgICAgZm9yIChjb25zdCBkIG9mIHJlc3VsdC5kaWFnbm9zdGljcykgewogICAgICAgICAgY29uc29sZS5sb2coYCAgJHtkLnNldmVyaXR5LnRvVXBwZXJDYXNlKCkucGFkRW5kKDcpfSAke2QuY29kZX0gICR7ZmlsZX06JHtkLmxpbmV9OiR7ZC5jb2x1bW59ICAke2QubWVzc2FnZX1gKTsKICAgICAgICAgIGlmIChkLmhpbnQpIGNvbnNvbGUubG9nKGAgICAgICAgICAgIOKGsyAke2QuaGludH1gKTsKICAgICAgICB9CiAgICAgICAgY29uc29sZS5sb2coYFxuJHtyZXN1bHQuc3RhdHMubGlzdENvdW50fSBsaXN0cywgJHtyZXN1bHQuc3RhdHMudG90YWxJdGVtc30gaXRlbXMsIGAgKwogICAgICAgICAgYCR7cmVzdWx0LmVycm9ycy5sZW5ndGh9IGVycm9yKHMpLCAke3Jlc3VsdC53YXJuaW5ncy5sZW5ndGh9IHdhcm5pbmcocylgKTsKICAgICAgfQogICAgICBpZiAoIXJlc3VsdC52YWxpZCkgcHJvY2Vzcy5leGl0Q29kZSA9IDE7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBoYW5kbGVFcnJvcihlcnJvciwgJ2NoZWNrIGNvbW1hbmQnKTsKICAgIH0KICB9KTsKCi8vIEZNVCDigJQgZGV0ZXJtaW5pc3RpYyBmb3JtYXR0ZXIKcHJvZ3JhbQogIC5jb21tYW5kKCdmbXQgPGZpbGU+JykKICAuZGVzY3JpcHRpb24oJ05vcm1hbGl6ZSBpbmRlbnRhdGlvbiwgbGluZSBlbmRpbmdzIGFuZCB0cmFpbGluZyB3aGl0ZXNwYWNlJykKICAub3B0aW9uKCctLXdyaXRlJywgJ1dyaXRlIHRoZSBmb3JtYXR0ZWQgZmlsZSBpbiBwbGFjZScpCiAgLm9wdGlvbignLS1jaGVjaycsICdFeGl0IDEgaWYgZm9ybWF0dGluZyBjaGFuZ2VzIGFyZSBuZWVkZWQnKQogIC5vcHRpb24oJy0taW5kZW50IDxudW1iZXI+JywgJ1NwYWNlcyBwZXIgaW5kZW50IGxldmVsJywgJzInKQogIC5hY3Rpb24oKGZpbGUsIG9wdHMpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGNvZGUgPSByZWFkRmlsZShmaWxlKTsKICAgICAgY29uc3QgcmVzdWx0ID0gZm9ybWF0UGVyY2hhbmNlKGNvZGUsIHsgaW5kZW50OiBOdW1iZXIob3B0cy5pbmRlbnQpIH0pOwogICAgICBpZiAob3B0cy5jaGVjaykgewogICAgICAgIGNvbnNvbGUubG9nKHJlc3VsdC5jaGFuZ2VkID8gYOKdjCAke2ZpbGV9IG5lZWRzIGZvcm1hdHRpbmdgIDogYOKchSAke2ZpbGV9IGlzIGZvcm1hdHRlZGApOwogICAgICAgIGlmIChyZXN1bHQuY2hhbmdlZCkgcHJvY2Vzcy5leGl0Q29kZSA9IDE7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGlmIChvcHRzLndyaXRlKSB7CiAgICAgICAgaWYgKHJlc3VsdC5jaGFuZ2VkKSBmcy53cml0ZUZpbGVTeW5jKGZpbGUsIHJlc3VsdC5jb2RlLCAndXRmLTgnKTsKICAgICAgICBjb25zb2xlLmxvZyhgJHtyZXN1bHQuY2hhbmdlZCA/ICfinIUgRm9ybWF0dGVkJyA6ICfinIUgQWxyZWFkeSBmb3JtYXR0ZWQnfSAke2ZpbGV9ICgke3Jlc3VsdC5maXhlc30gZml4KGVzKSlgKTsKICAgICAgfSBlbHNlIHsKICAgICAgICBwcm9jZXNzLnN0ZG91dC53cml0ZShyZXN1bHQuY29kZSk7CiAgICAgIH0KICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGhhbmRsZUVycm9yKGVycm9yLCAnZm10IGNvbW1hbmQnKTsKICAgIH0KICB9KTsKCi8vIERJRkYg4oCUIGNvbXBhcmUgdHdvIC5wZXJjaGFuY2UgZ2VuZXJhdG9ycwpwcm9ncmFtCiAgLmNvbW1hbmQoJ2RpZmYgPGJlZm9yZT4gPGFmdGVyPicpCiAgLmRlc2NyaXB0aW9uKCdDb21wYXJlIGxpc3RzLCBpdGVtcyBhbmQgb2RkcyBiZXR3ZWVuIHR3byAucGVyY2hhbmNlIGZpbGVzJykKICAub3B0aW9uKCctLWpzb24nLCAnT3V0cHV0IEpTT04nKQogIC5hY3Rpb24oKGJlZm9yZSwgYWZ0ZXIsIG9wdHMpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGRpZmZQZXJjaGFuY2UocmVhZEZpbGUoYmVmb3JlKSwgcmVhZEZpbGUoYWZ0ZXIpKTsKICAgICAgaWYgKG9wdHMuanNvbikgewogICAgICAgIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KHJlc3VsdCwgbnVsbCwgMikpOwogICAgICB9IGVsc2UgewogICAgICAgIGNvbnNvbGUubG9nKGBcbiR7cmVzdWx0LnN1bW1hcnl9YCk7CiAgICAgICAgcmVzdWx0LmFkZGVkTGlzdHMuZm9yRWFjaChsID0+IGNvbnNvbGUubG9nKGAgICsgbGlzdCAke2x9YCkpOwogICAgICAgIHJlc3VsdC5yZW1vdmVkTGlzdHMuZm9yRWFjaChsID0+IGNvbnNvbGUubG9nKGAgIC0gbGlzdCAke2x9YCkpOwogICAgICAgIGZvciAoY29uc3QgYyBvZiByZXN1bHQuY2hhbmdlZExpc3RzKSB7CiAgICAgICAgICBjb25zb2xlLmxvZyhgICB+ICR7Yy5uYW1lfTogKyR7Yy5hZGRlZEl0ZW1zLmxlbmd0aH0gLSR7Yy5yZW1vdmVkSXRlbXMubGVuZ3RofSwgJHtjLm9kZHNDaGFuZ2VzLmxlbmd0aH0gb2RkcyBjaGFuZ2UocylgKTsKICAgICAgICAgIGMuYWRkZWRJdGVtcy5mb3JFYWNoKGkgPT4gY29uc29sZS5sb2coYCAgICAgICsgJHtpfWApKTsKICAgICAgICAgIGMucmVtb3ZlZEl0ZW1zLmZvckVhY2goaSA9PiBjb25zb2xlLmxvZyhgICAgICAgLSAke2l9YCkpOwogICAgICAgICAgYy5vZGRzQ2hhbmdlcy5mb3JFYWNoKG8gPT4gY29uc29sZS5sb2coYCAgICAgIF4gJHtvLml0ZW19OiAke28uYmVmb3JlfSDihpIgJHtvLmFmdGVyfWApKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGhhbmRsZUVycm9yKGVycm9yLCAnZGlmZiBjb21tYW5kJyk7CiAgICB9CiAgfSk7CgovLyBURVNUIOKAlCBkZXRlcm1pbmlzdGljIHJvbGwgaGVhbHRoIGNoZWNrCnByb2dyYW0KICAuY29tbWFuZCgndGVzdCA8ZmlsZT4nKQogIC5kZXNjcmlwdGlvbignUnVuIGRldGVybWluaXN0aWMgcm9sbCBjaGVja3MgKHVucmVzb2x2ZWQgcmVmcywgZW1wdHkgb3V0cHV0cywgTmFOL3VuZGVmaW5lZCknKQogIC5vcHRpb24oJy0tc2VlZCA8bnVtYmVyPicsICdEZXRlcm1pbmlzdGljIFBSTkcgc2VlZCcsICc0MicpCiAgLm9wdGlvbignLW4sIC0tcm9sbHMgPG51bWJlcj4nLCAnTnVtYmVyIG9mIHJvbGxzJywgJzEwMCcpCiAgLm9wdGlvbignLS1qc29uJywgJ091dHB1dCBKU09OJykKICAuYWN0aW9uKChmaWxlLCBvcHRzKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCByZXN1bHQgPSBhbmFseXplUm9sbHMocmVhZEZpbGUoZmlsZSksIHsKICAgICAgICBzZWVkOiBOdW1iZXIob3B0cy5zZWVkKSwKICAgICAgICByb2xsczogTnVtYmVyKG9wdHMucm9sbHMpLAogICAgICB9KTsKICAgICAgaWYgKG9wdHMuanNvbikgewogICAgICAgIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KHJlc3VsdCwgbnVsbCwgMikpOwogICAgICB9IGVsc2UgewogICAgICAgIGNvbnNvbGUubG9nKGBcbiR7cmVzdWx0LnBhc3NlZCA/ICfinIUgUm9sbCB0ZXN0IHBhc3NlZCcgOiAn4p2MIFJvbGwgdGVzdCBmYWlsZWQnfSAoc2VlZCAke3Jlc3VsdC5zZWVkfSwgJHtyZXN1bHQucm9sbHN9IHJvbGxzKWApOwogICAgICAgIGNvbnNvbGUubG9nKGBVbmlxdWUgb3V0cHV0czogJHtyZXN1bHQudW5pcXVlQ291bnR9IHwgZW1wdHk6ICR7cmVzdWx0LmVtcHR5Q291bnR9IHwgdW5yZXNvbHZlZDogJHtyZXN1bHQucGxhY2Vob2xkZXJDb3VudH0gfCBzdXNwaWNpb3VzOiAke3Jlc3VsdC5zdXNwaWNpb3VzQ291bnR9YCk7CiAgICAgICAgcmVzdWx0LnNhbXBsZXMuc2xpY2UoMCwgNSkuZm9yRWFjaCgocywgaSkgPT4gY29uc29sZS5sb2coYCAgJHtpICsgMX0uICR7c31gKSk7CiAgICAgIH0KICAgICAgaWYgKCFyZXN1bHQucGFzc2VkKSBwcm9jZXNzLmV4aXRDb2RlID0gMTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGhhbmRsZUVycm9yKGVycm9yLCAndGVzdCBjb21tYW5kJyk7CiAgICB9CiAgfSk7CgovLyBQQUNLIOKAlCBvZmZsaW5lIEhUTUwgYnVuZGxlCnByb2dyYW0KICAuY29tbWFuZCgncGFjayA8ZmlsZT4nKQogIC5kZXNjcmlwdGlvbignRXhwb3J0IGEgc2VsZi1jb250YWluZWQgSFRNTCBwcmV2aWV3IGZpbGUgKG5vIHNlcnZlciwgbm8gQ0ROKScpCiAgLm9wdGlvbignLW8sIC0tb3V0cHV0IDxmaWxlPicsICdPdXRwdXQgSFRNTCBwYXRoJykKICAuYWN0aW9uKChmaWxlLCBvcHRzKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCBodG1sID0gcGFja0dlbmVyYXRvcihyZWFkRmlsZShmaWxlKSk7CiAgICAgIGNvbnN0IG91dCA9IG9wdHMub3V0cHV0IHx8IGZpbGUucmVwbGFjZSgvXC5wZXJjaGFuY2UkL2ksICcnKSArICcuaHRtbCc7CiAgICAgIGZzLndyaXRlRmlsZVN5bmMob3V0LCBodG1sLCAndXRmLTgnKTsKICAgICAgY29uc29sZS5sb2coYFxu4pyFIFBhY2tlZCBvZmZsaW5lIHByZXZpZXc6ICR7b3V0fWApOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgaGFuZGxlRXJyb3IoZXJyb3IsICdwYWNrIGNvbW1hbmQnKTsKICAgIH0KICB9KTsKCi8vIFRFTVBMQVRFUyAmIElOSVQKcHJvZ3JhbQogIC5jb21tYW5kKCd0ZW1wbGF0ZXMnKQogIC5kZXNjcmlwdGlvbignTGlzdCBjdXJhdGVkIC5wZXJjaGFuY2UgdGVtcGxhdGVzIGJ1bmRsZWQgd2l0aCB0aGUgdG9vbGtpdCcpCiAgLm9wdGlvbignLWMsIC0tY2F0ZWdvcnkgPGNhdGVnb3J5PicsICdGaWx0ZXIgYnkgY2F0ZWdvcnknKQogIC5vcHRpb24oJy0tanNvbicsICdPdXRwdXQgSlNPTicpCiAgLmFjdGlvbigob3B0cykgPT4gewogICAgY29uc3QgbGlzdCA9IGxpc3RUZW1wbGF0ZXNSZWdpc3RyeShvcHRzLmNhdGVnb3J5KTsKICAgIGlmIChvcHRzLmpzb24pIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KGxpc3QsIG51bGwsIDIpKTsKICAgIGVsc2UgewogICAgICBjb25zb2xlLmxvZyhgXG7wn5OaICR7bGlzdC5sZW5ndGh9IGJ1bmRsZWQgdGVtcGxhdGVzOlxuYCk7CiAgICAgIGxpc3QuZm9yRWFjaCh0ID0+IGNvbnNvbGUubG9nKGAgICR7dC5uYW1lLnBhZEVuZCgyMil9ICR7dC5jYXRlZ29yeS5wYWRFbmQoMTIpfSAke3QuZGVzY3JpcHRpb259YCkpOwogICAgfQogIH0pOwoKcHJvZ3JhbQogIC5jb21tYW5kKCdpbml0IDxkaXI+JykKICAuZGVzY3JpcHRpb24oJ1NjYWZmb2xkIGEgZ2VuZXJhdG9yIGZyb20gYSBjdXJhdGVkIHRlbXBsYXRlJykKICAub3B0aW9uKCctZiwgLS1mcm9tIDx0ZW1wbGF0ZT4nLCAnVGVtcGxhdGUgbmFtZSAoc2VlICJ0ZW1wbGF0ZXMiKScsICdtaW5pbWFsLXN0YXJ0ZXInKQogIC5vcHRpb24oJy0tbmFtZSA8ZmlsZT4nLCAnT3V0cHV0IGZpbGVuYW1lJykKICAuYWN0aW9uKChkaXIsIG9wdHMpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IG91dCA9IGluaXRUZW1wbGF0ZShvcHRzLmZyb20sIGRpciwgb3B0cy5uYW1lKTsKICAgICAgY29uc3QgdHBsID0gcmVhZFRlbXBsYXRlKG9wdHMuZnJvbSk7CiAgICAgIGNvbnNvbGUubG9nKGBcbuKchSBDcmVhdGVkICR7b3V0fWApOwogICAgICBpZiAodHBsKSB7CiAgICAgICAgY29uc3QgbGludCA9IGxpbnRQZXJjaGFuY2UodHBsLmNvZGUpOwogICAgICAgIGNvbnNvbGUubG9nKGAgICBUZW1wbGF0ZSAiJHt0cGwuZW50cnkuZGVzY3JpcHRpb259IiDigJQgJHtsaW50LnN0YXRzLmxpc3RDb3VudH0gbGlzdHMsICR7bGludC5zdGF0cy50b3RhbEl0ZW1zfSBpdGVtc2ApOwogICAgICB9CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBoYW5kbGVFcnJvcihlcnJvciwgJ2luaXQgY29tbWFuZCcpOwogICAgfQogIH0pOwoKLy8gUlVOIChQbGF5d3JpZ2h0KQpwcm9ncmFtCiAgLmNvbW1hbmQoJ3J1biA8ZmlsZT4nKQogIC5kZXNjcmlwdGlvbignUnVuIC5wZXJjaGFuY2UgZmlsZSBvbiBwZXJjaGFuY2Uub3JnIHZpYSBQbGF5d3JpZ2h0JykKICAub3B0aW9uKCctbiwgLS1yb2xscyA8bnVtYmVyPicsICdOdW1iZXIgb2Ygcm9sbHMnLCAnMTAnKQogIC5vcHRpb24oJy0tc2NyZWVuc2hvdCcsICdTYXZlIHNjcmVlbnNob3QnKQogIC5hY3Rpb24oYXN5bmMgKGZpbGUsIG9wdHMpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGNvZGUgPSByZWFkRmlsZShmaWxlKTsKICAgICAgY29uc29sZS5sb2coJ1xu8J+agCBSdW5uaW5nIG9uIHBlcmNoYW5jZS5vcmcuLi4nKTsKICAgICAgY29uc3QgeyBydW5PblBlcmNoYW5jZSB9ID0gYXdhaXQgaW1wb3J0KCcuLi9wbGF5d3JpZ2h0L3JvbGxlci5qcycpOwogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW5PblBlcmNoYW5jZSh7CiAgICAgICAgY29kZSwgcm9sbHM6IHBhcnNlSW50KG9wdHMucm9sbHMpLCBzY3JlZW5zaG90OiBvcHRzLnNjcmVlbnNob3QKICAgICAgfSk7CiAgICAgIGlmIChyZXN1bHQuZXJyb3IpIHsKICAgICAgICBjb25zb2xlLmVycm9yKGBcbuKdjCBFcnJvcjogJHtyZXN1bHQuZXJyb3J9YCk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGNvbnNvbGUubG9nKGBcbvCfjrIgUmVzdWx0cyAoJHtyZXN1bHQucmVzdWx0cy5sZW5ndGh9KTpgKTsKICAgICAgcmVzdWx0LnJlc3VsdHMuZm9yRWFjaCgociwgaSkgPT4gY29uc29sZS5sb2coYCAgJHtpICsgMX0uICR7cn1gKSk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBoYW5kbGVFcnJvcihlcnJvciwgJ3J1biBjb21tYW5kJyk7CiAgICB9CiAgfSk7CgovLyBTQ1JBUEUKcHJvZ3JhbQogIC5jb21tYW5kKCdzY3JhcGUgPHVybD4nKQogIC5kZXNjcmlwdGlvbignU2NyYXBlIGEgcHVibGljIHBlcmNoYW5jZS5vcmcgZ2VuZXJhdG9yIChqc2RvbS1maXJzdCknKQogIC5vcHRpb24oJy1vLCAtLW91dHB1dCA8ZGlyPicsICdPdXRwdXQgZGlyZWN0b3J5JywgJy4vb3V0cHV0L2Nsb25lZCcpCiAgLmFjdGlvbihhc3luYyAodXJsLCBfb3B0cykgPT4gewogICAgdHJ5IHsKICAgICAgY29uc29sZS5sb2coYFxu8J+UjSBTY3JhcGluZzogJHt1cmx9YCk7CiAgICAgIGNvbnN0IHsgc2NyYXBlQW5kQ2xvbmVXb3JrZmxvdyB9ID0gYXdhaXQgaW1wb3J0KCcuLi9hZ2VudC93b3JrZmxvd3Mvc2NyYXBlLWFuZC1jbG9uZS5qcycpOwogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBzY3JhcGVBbmRDbG9uZVdvcmtmbG93KHVybCk7CiAgICAgIGNvbnNvbGUubG9nKGBcbuKchSBTY3JhcGVkISBTYXZlZCB0bzogJHtyZXN1bHQuc2F2ZWRUb31gKTsKICAgICAgY29uc29sZS5sb2coJ1xu8J+OsiBQcmV2aWV3OicpOwogICAgICByZXN1bHQucHJldmlldy5mb3JFYWNoKChyLCBpKSA9PiBjb25zb2xlLmxvZyhgICAke2kgKyAxfS4gJHtyfWApKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGhhbmRsZUVycm9yKGVycm9yLCAnc2NyYXBlIGNvbW1hbmQnKTsKICAgIH0KICB9KTsKCi8vIFVJCnByb2dyYW0KICAuY29tbWFuZCgndWknKQogIC5kZXNjcmlwdGlvbignTGF1bmNoIGxvY2FsIHdlYiBVSSBmb3Igc2NyYXBpbmcgcGVyY2hhbmNlLm9yZyBnZW5lcmF0b3JzJykKICAub3B0aW9uKCctcCwgLS1wb3J0IDxudW1iZXI+JywgJ1BvcnQgdG8gbGlzdGVuIG9uJywgJzMwMDAnKQogIC5hY3Rpb24oYXN5bmMgKG9wdHMpID0+IHsKICAgIGNvbnN0IHsgY3JlYXRlVWlTZXJ2ZXIgfSA9IGF3YWl0IGltcG9ydCgnLi4vdWkvc2VydmVyLmpzJyk7CiAgICBhd2FpdCBjcmVhdGVVaVNlcnZlcihwYXJzZUludChvcHRzLnBvcnQsIDEwKSk7CiAgfSk7Cgpwcm9jZXNzLm9uKCd1bmhhbmRsZWRSZWplY3Rpb24nLCAoZXJyb3IpID0+IHsKICBoYW5kbGVFcnJvcihlcnJvciwgJ3VuaGFuZGxlZCBwcm9taXNlIHJlamVjdGlvbicpOwp9KTsKCmNvbnN0IG1haW5QYXRoID0gZnMucmVhbHBhdGhTeW5jKHByb2Nlc3MuYXJndlsxXSk7CmlmIChpbXBvcnQubWV0YS51cmwgPT09IGBmaWxlOi8vJHttYWluUGF0aH1gKSB7CiAgcHJvZ3JhbS5wYXJzZUFzeW5jKHByb2Nlc3MuYXJndik7Cn0K
+#!/usr/bin/env node
+/** Perchance AI Toolkit CLI — perchance-gen */
+import { Command } from 'commander';
+import fs from 'fs';
+import { createGeneratorWorkflow } from '../agent/workflows/create-generator.js';
+import { exportGenerator, previewRolls, analyzeRolls, packGenerator } from '../core/exporter.js';
+import { validatePerchance } from '../core/validator.js';
+import { lintPerchance, formatPerchance, diffPerchance } from '../core/perchance-parser.js';
+import { listTemplatesRegistry, readTemplate, initTemplate } from '../core/template-registry.js';
+
+const program = new Command();
+
+program
+  .name('perchance-gen')
+  .description('🎲 Perchance.ai Generator Toolkit — build, check, lint, test and preview .perchance generators locally')
+  .version('8.1.0');
+
+function handleError(error: unknown, context: string): void {
+  console.error(`\n❌ Error in ${context}:`);
+  if (error instanceof Error) {
+    console.error(`   ${error.message}`);
+    if (/ENOENT|file not found/i.test(error.message)) {
+      console.error('\n💡 Solution: check the file path and try an absolute path.');
+    }
+  } else {
+    console.error('   Unknown error occurred');
+  }
+  console.error('\n📚 For help, run: perchance-gen --help');
+  process.exit(1);
+}
+
+function readFile(file: string): string {
+  return fs.readFileSync(file, 'utf-8');
+}
+
+// CREATE
+program
+  .command('create <topic>')
+  .description('Create a .perchance generator from local word banks')
+  .option('-c, --category <category>', 'Category: names|characters|scenes|items|dialogue|images|loot|quests|custom', 'custom')
+  .option('-s, --style <style>', 'Style: simple|weighted|nested|complex', 'nested')
+  .option('-n, --count <number>', 'Items per list', '15')
+  .option('-o, --output <dir>', 'Output directory', './output')
+  .option('--clipboard', 'Copy to clipboard')
+  .option('--run', 'Run on perchance.org after generating (requires Playwright)')
+  .action(async (topic, opts) => {
+    try {
+      console.log(`\n🎲 Generating: "${topic}"\n`);
+      const result = await createGeneratorWorkflow(topic, {
+        category: opts.category,
+        style: opts.style,
+        itemCount: parseInt(opts.count),
+      });
+      await exportGenerator(result.code, {
+        filename: result.filename,
+        outputDir: opts.output,
+        clipboard: opts.clipboard,
+      });
+      console.log('\n✅ Generator created!');
+      console.log(`📁 Saved to: ${opts.output}/${result.filename}`);
+      console.log('\n🎯 Preview rolls:');
+      result.previewRolls?.forEach((r, i) => console.log(`  ${i + 1}. ${r}`));
+      console.log('\n🌐 Paste at: https://perchance.org/minimal#edit');
+      if (opts.run) {
+        console.log('\n🚀 Running on perchance.org...');
+        const { runOnPerchance } = await import('../playwright/roller.js');
+        const run = await runOnPerchance({ code: result.code, rolls: 10 });
+        console.log('\n🎲 Live results:');
+        run.results.forEach((r, i) => console.log(`  ${i + 1}. ${r}`));
+      }
+    } catch (error) {
+      handleError(error, 'create command');
+    }
+  });
+
+// PREVIEW (with optional deterministic seed)
+program
+  .command('preview <file>')
+  .description('Preview rolls from a .perchance file (supports weighted odds, {a|b} and --seed)')
+  .option('-n, --count <number>', 'Number of rolls', '10')
+  .option('--seed <number>', 'Deterministic PRNG seed')
+  .action((file, opts) => {
+    try {
+      const results = previewRolls(readFile(file), parseInt(opts.count), {
+        seed: opts.seed === undefined ? undefined : Number(opts.seed),
+      });
+      console.log(`\n🎲 Preview (${results.length} rolls${opts.seed !== undefined ? `, seed ${opts.seed}` : ''}):`);
+      results.forEach((r, i) => console.log(`  ${i + 1}. ${r}`));
+    } catch (error) {
+      handleError(error, 'preview command');
+    }
+  });
+
+// VALIDATE (legacy alias)
+program
+  .command('validate <file>')
+  .description('Validate .perchance syntax (legacy alias for "check")')
+  .action((file) => {
+    try {
+      const result = validatePerchance(readFile(file));
+      console.log(`\n${result.valid ? '✅ Valid' : '❌ Invalid'}`);
+      result.errors.forEach(e => console.log(`  Error line ${e.line}: ${e.message}`));
+      result.warnings.forEach(w => console.log(`  Warning line ${w.line}: ${w.message}`));
+      console.log(`\nStats: ${result.stats.listCount} lists, ${result.stats.totalItems} items`);
+      process.exitCode = result.valid ? 0 : 1;
+    } catch (error) {
+      handleError(error, 'validate command');
+    }
+  });
+
+// CHECK / LINT — real syntax linter with machine-readable output
+program
+  .command('check <file>')
+  .alias('lint')
+  .description('Lint .perchance syntax with stable diagnostic codes (CI-ready)')
+  .option('--json', 'Output JSON')
+  .option('--strict', 'Treat warnings as failures')
+  .option('--max-warnings <number>', 'Maximum allowed warnings')
+  .action((file, opts) => {
+    try {
+      const result = lintPerchance(readFile(file), {
+        strict: Boolean(opts.strict),
+        maxWarnings: opts.maxWarnings === undefined ? undefined : Number(opts.maxWarnings),
+      });
+      if (opts.json) {
+        console.log(JSON.stringify(result, null, 2));
+      } else {
+        console.log(`\n${result.valid ? '✅ No lint errors' : '❌ Lint failed'}`);
+        for (const d of result.diagnostics) {
+          console.log(`  ${d.severity.toUpperCase().padEnd(7)} ${d.code}  ${file}:${d.line}:${d.column}  ${d.message}`);
+          if (d.hint) console.log(`           ↳ ${d.hint}`);
+        }
+        console.log(`\n${result.stats.listCount} lists, ${result.stats.totalItems} items, ` +
+          `${result.errors.length} error(s), ${result.warnings.length} warning(s)`);
+      }
+      if (!result.valid) process.exitCode = 1;
+    } catch (error) {
+      handleError(error, 'check command');
+    }
+  });
+
+// FMT — deterministic formatter
+program
+  .command('fmt <file>')
+  .description('Normalize indentation, line endings and trailing whitespace')
+  .option('--write', 'Write the formatted file in place')
+  .option('--check', 'Exit 1 if formatting changes are needed')
+  .option('--indent <number>', 'Spaces per indent level', '2')
+  .action((file, opts) => {
+    try {
+      const code = readFile(file);
+      const result = formatPerchance(code, { indent: Number(opts.indent) });
+      if (opts.check) {
+        console.log(result.changed ? `❌ ${file} needs formatting` : `✅ ${file} is formatted`);
+        if (result.changed) process.exitCode = 1;
+        return;
+      }
+      if (opts.write) {
+        if (result.changed) fs.writeFileSync(file, result.code, 'utf-8');
+        console.log(`${result.changed ? '✅ Formatted' : '✅ Already formatted'} ${file} (${result.fixes} fix(es))`);
+      } else {
+        process.stdout.write(result.code);
+      }
+    } catch (error) {
+      handleError(error, 'fmt command');
+    }
+  });
+
+// DIFF — compare two .perchance generators
+program
+  .command('diff <before> <after>')
+  .description('Compare lists, items and odds between two .perchance files')
+  .option('--json', 'Output JSON')
+  .action((before, after, opts) => {
+    try {
+      const result = diffPerchance(readFile(before), readFile(after));
+      if (opts.json) {
+        console.log(JSON.stringify(result, null, 2));
+      } else {
+        console.log(`\n${result.summary}`);
+        result.addedLists.forEach(l => console.log(`  + list ${l}`));
+        result.removedLists.forEach(l => console.log(`  - list ${l}`));
+        for (const c of result.changedLists) {
+          console.log(`  ~ ${c.name}: +${c.addedItems.length} -${c.removedItems.length}, ${c.oddsChanges.length} odds change(s)`);
+          c.addedItems.forEach(i => console.log(`      + ${i}`));
+          c.removedItems.forEach(i => console.log(`      - ${i}`));
+          c.oddsChanges.forEach(o => console.log(`      ^ ${o.item}: ${o.before} → ${o.after}`));
+        }
+      }
+    } catch (error) {
+      handleError(error, 'diff command');
+    }
+  });
+
+// TEST — deterministic roll health check
+program
+  .command('test <file>')
+  .description('Run deterministic roll checks (unresolved refs, empty outputs, NaN/undefined)')
+  .option('--seed <number>', 'Deterministic PRNG seed', '42')
+  .option('-n, --rolls <number>', 'Number of rolls', '100')
+  .option('--json', 'Output JSON')
+  .action((file, opts) => {
+    try {
+      const result = analyzeRolls(readFile(file), {
+        seed: Number(opts.seed),
+        rolls: Number(opts.rolls),
+      });
+      if (opts.json) {
+        console.log(JSON.stringify(result, null, 2));
+      } else {
+        console.log(`\n${result.passed ? '✅ Roll test passed' : '❌ Roll test failed'} (seed ${result.seed}, ${result.rolls} rolls)`);
+        console.log(`Unique outputs: ${result.uniqueCount} | empty: ${result.emptyCount} | unresolved: ${result.placeholderCount} | suspicious: ${result.suspiciousCount}`);
+        result.samples.slice(0, 5).forEach((s, i) => console.log(`  ${i + 1}. ${s}`));
+      }
+      if (!result.passed) process.exitCode = 1;
+    } catch (error) {
+      handleError(error, 'test command');
+    }
+  });
+
+// PACK — offline HTML bundle
+program
+  .command('pack <file>')
+  .description('Export a self-contained HTML preview file (no server, no CDN)')
+  .option('-o, --output <file>', 'Output HTML path')
+  .action((file, opts) => {
+    try {
+      const html = packGenerator(readFile(file));
+      const out = opts.output || file.replace(/\.perchance$/i, '') + '.html';
+      fs.writeFileSync(out, html, 'utf-8');
+      console.log(`\n✅ Packed offline preview: ${out}`);
+    } catch (error) {
+      handleError(error, 'pack command');
+    }
+  });
+
+// TEMPLATES & INIT
+program
+  .command('templates')
+  .description('List curated .perchance templates bundled with the toolkit')
+  .option('-c, --category <category>', 'Filter by category')
+  .option('--json', 'Output JSON')
+  .action((opts) => {
+    const list = listTemplatesRegistry(opts.category);
+    if (opts.json) console.log(JSON.stringify(list, null, 2));
+    else {
+      console.log(`\n📚 ${list.length} bundled templates:\n`);
+      list.forEach(t => console.log(`  ${t.name.padEnd(22)} ${t.category.padEnd(12)} ${t.description}`));
+    }
+  });
+
+program
+  .command('init <dir>')
+  .description('Scaffold a generator from a curated template')
+  .option('-f, --from <template>', 'Template name (see "templates")', 'minimal-starter')
+  .option('--name <file>', 'Output filename')
+  .action((dir, opts) => {
+    try {
+      const out = initTemplate(opts.from, dir, opts.name);
+      const tpl = readTemplate(opts.from);
+      console.log(`\n✅ Created ${out}`);
+      if (tpl) {
+        const lint = lintPerchance(tpl.code);
+        console.log(`   Template "${tpl.entry.description}" — ${lint.stats.listCount} lists, ${lint.stats.totalItems} items`);
+      }
+    } catch (error) {
+      handleError(error, 'init command');
+    }
+  });
+
+// RUN (Playwright)
+program
+  .command('run <file>')
+  .description('Run .perchance file on perchance.org via Playwright')
+  .option('-n, --rolls <number>', 'Number of rolls', '10')
+  .option('--screenshot', 'Save screenshot')
+  .action(async (file, opts) => {
+    try {
+      const code = readFile(file);
+      console.log('\n🚀 Running on perchance.org...');
+      const { runOnPerchance } = await import('../playwright/roller.js');
+      const result = await runOnPerchance({
+        code, rolls: parseInt(opts.rolls), screenshot: opts.screenshot
+      });
+      if (result.error) {
+        console.error(`\n❌ Error: ${result.error}`);
+        return;
+      }
+      console.log(`\n🎲 Results (${result.results.length}):`);
+      result.results.forEach((r, i) => console.log(`  ${i + 1}. ${r}`));
+    } catch (error) {
+      handleError(error, 'run command');
+    }
+  });
+
+// SCRAPE
+program
+  .command('scrape <url>')
+  .description('Scrape a public perchance.org generator (jsdom-first)')
+  .option('-o, --output <dir>', 'Output directory', './output/cloned')
+  .action(async (url, _opts) => {
+    try {
+      console.log(`\n🔍 Scraping: ${url}`);
+      const { scrapeAndCloneWorkflow } = await import('../agent/workflows/scrape-and-clone.js');
+      const result = await scrapeAndCloneWorkflow(url);
+      console.log(`\n✅ Scraped! Saved to: ${result.savedTo}`);
+      console.log('\n🎲 Preview:');
+      result.preview.forEach((r, i) => console.log(`  ${i + 1}. ${r}`));
+    } catch (error) {
+      handleError(error, 'scrape command');
+    }
+  });
+
+// UI
+program
+  .command('ui')
+  .description('Launch local web UI for scraping perchance.org generators')
+  .option('-p, --port <number>', 'Port to listen on', '3000')
+  .action(async (opts) => {
+    const { createUiServer } = await import('../ui/server.js');
+    await createUiServer(parseInt(opts.port, 10));
+  });
+
+process.on('unhandledRejection', (error) => {
+  handleError(error, 'unhandled promise rejection');
+});
+
+const mainPath = fs.realpathSync(process.argv[1]);
+if (import.meta.url === `file://${mainPath}`) {
+  program.parseAsync(process.argv);
+}

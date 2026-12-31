@@ -1,1 +1,108 @@
-LyoqCiAqIFBlcmNoYW5jZSBBSSBNQ1AgU2VydmVyCiAqIEV4cG9zZXMgMTQgdG9vbHMgY2FsbGFibGUgYnkgQ2xhdWRlLCBPcGVuQ2xhdywgb3IgYW55IE1DUC1jb21wYXRpYmxlIGFnZW50CiAqIEluY2x1ZGluZyBsaW50aW5nLCBmb3JtYXR0aW5nLCBzdHJ1Y3R1cmFsIGRpZmZpbmcgYW5kIGF1dG9ub21vdXMgd29ya2Zsb3dzCiAqCiAqIFVzYWdlIGluIGNsYXVkZV9kZXNrdG9wX2NvbmZpZy5qc29uOgogKiB7CiAqICAgIm1jcFNlcnZlcnMiOiB7CiAqICAgICAicGVyY2hhbmNlIjogewogKiAgICAgICAiY29tbWFuZCI6ICJucHgiLAogKiAgICAgICAiYXJncyI6IFsicGVyY2hhbmNlLW1jcCJdCiAqICAgICB9CiAqICAgfQogKiB9CiAqLwoKaW1wb3J0IHsgU2VydmVyIH0gZnJvbSAnQG1vZGVsY29udGV4dHByb3RvY29sL3Nkay9zZXJ2ZXIvaW5kZXguanMnOwppbXBvcnQgeyBTdGRpb1NlcnZlclRyYW5zcG9ydCB9IGZyb20gJ0Btb2RlbGNvbnRleHRwcm90b2NvbC9zZGsvc2VydmVyL3N0ZGlvLmpzJzsKaW1wb3J0IHsKICBDYWxsVG9vbFJlcXVlc3RTY2hlbWEsCiAgTGlzdFRvb2xzUmVxdWVzdFNjaGVtYSwKfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL3R5cGVzLmpzJzsKCmltcG9ydCB7IGdlbmVyYXRlVG9vbCB9IGZyb20gJy4vdG9vbHMvZ2VuZXJhdGUtdG9vbC5qcyc7CmltcG9ydCB7IHRlbXBsYXRlVG9vbCB9IGZyb20gJy4vdG9vbHMvdGVtcGxhdGUtdG9vbC5qcyc7CmltcG9ydCB7IHZhbGlkYXRlVG9vbCB9IGZyb20gJy4vdG9vbHMvdmFsaWRhdGUtdG9vbC5qcyc7CmltcG9ydCB7IHBsYXl3cmlnaHRUb29sIH0gZnJvbSAnLi90b29scy9wbGF5d3JpZ2h0LXRvb2wuanMnOwppbXBvcnQgeyBwcmV2aWV3VG9vbCB9IGZyb20gJy4vdG9vbHMvcHJldmlldy10b29sLmpzJzsKaW1wb3J0IHsgYXV0b25vbW91c0dlbmVyYXRlVG9vbCB9IGZyb20gJy4vdG9vbHMvYXV0b25vbW91cy1nZW5lcmF0ZS10b29sLmpzJzsKaW1wb3J0IHsgYmF0Y2hHZW5lcmF0ZVRvb2wgfSBmcm9tICcuL3Rvb2xzL2JhdGNoLWdlbmVyYXRlLXRvb2wuanMnOwppbXBvcnQgeyBpbXByb3ZlR2VuZXJhdG9yVG9vbCB9IGZyb20gJy4vdG9vbHMvaW1wcm92ZS1nZW5lcmF0b3ItdG9vbC5qcyc7CmltcG9ydCB7IGF1dG9ub21vdXNUZXN0VG9vbCB9IGZyb20gJy4vdG9vbHMvYXV0b25vbW91cy10ZXN0LXRvb2wuanMnOwppbXBvcnQgeyBtdWx0aUZvcm1hdFRvb2wgfSBmcm9tICcuL3Rvb2xzL211bHRpLWZvcm1hdC10b29sLmpzJzsKaW1wb3J0IHsgc2NyYXBlR2VuZXJhdG9yVG9vbCB9IGZyb20gJy4vdG9vbHMvc2NyYXBlLXRvb2wuanMnOwppbXBvcnQgeyBmb3JtYXRUb29sIH0gZnJvbSAnLi90b29scy9mb3JtYXQtdG9vbC5qcyc7CmltcG9ydCB7IGRpZmZUb29sIH0gZnJvbSAnLi90b29scy9kaWZmLXRvb2wuanMnOwoKY29uc3Qgc2VydmVyID0gbmV3IFNlcnZlcigKICB7IG5hbWU6ICdwZXJjaGFuY2UtbWNwJywgdmVyc2lvbjogJzguMS4wJyB9LAogIHsgY2FwYWJpbGl0aWVzOiB7IHRvb2xzOiB7fSB9IH0KKTsKCmNvbnN0IFRPT0xTID0gWwogIGdlbmVyYXRlVG9vbC5zY2hlbWEsCiAgLi4udGVtcGxhdGVUb29sLnNjaGVtYSwKICB2YWxpZGF0ZVRvb2wuc2NoZW1hLAogIGZvcm1hdFRvb2wuc2NoZW1hLAogIGRpZmZUb29sLnNjaGVtYSwKICBwbGF5d3JpZ2h0VG9vbC5zY2hlbWEsCiAgcHJldmlld1Rvb2wuc2NoZW1hLAogIGF1dG9ub21vdXNHZW5lcmF0ZVRvb2wuc2NoZW1hLAogIGJhdGNoR2VuZXJhdGVUb29sLnNjaGVtYSwKICBpbXByb3ZlR2VuZXJhdG9yVG9vbC5zY2hlbWEsCiAgIGF1dG9ub21vdXNUZXN0VG9vbC5zY2hlbWEsCiAgbXVsdGlGb3JtYXRUb29sLnNjaGVtYSwKICBzY3JhcGVHZW5lcmF0b3JUb29sLnNjaGVtYSwKXTsKCnNlcnZlci5zZXRSZXF1ZXN0SGFuZGxlcihMaXN0VG9vbHNSZXF1ZXN0U2NoZW1hLCBhc3luYyAoKSA9PiAoewogIHRvb2xzOiBUT09MUywKfSkpOwoKc2VydmVyLnNldFJlcXVlc3RIYW5kbGVyKENhbGxUb29sUmVxdWVzdFNjaGVtYSwgYXN5bmMgKHJlcXVlc3QpID0+IHsKICBjb25zdCB7IG5hbWUsIGFyZ3VtZW50czogYXJncyB9ID0gcmVxdWVzdC5wYXJhbXM7CgogIHN3aXRjaCAobmFtZSkgewogIGNhc2UgJ2dlbmVyYXRlX3BlcmNoYW5jZSc6CiAgICByZXR1cm4gZ2VuZXJhdGVUb29sLmhhbmRsZXIoYXJncyA/PyB7fSk7CiAgY2FzZSAnbGlzdF90ZW1wbGF0ZXMnOgogIGNhc2UgJ2dldF90ZW1wbGF0ZSc6CiAgICByZXR1cm4gdGVtcGxhdGVUb29sLmhhbmRsZXIobmFtZSwgYXJncyA/PyB7fSk7CiAgY2FzZSAndmFsaWRhdGVfc3ludGF4JzoKICAgIHJldHVybiB2YWxpZGF0ZVRvb2wuaGFuZGxlcihhcmdzID8/IHt9KTsKICBjYXNlICdmb3JtYXRfcGVyY2hhbmNlJzoKICAgIHJldHVybiBmb3JtYXRUb29sLmhhbmRsZXIoYXJncyA/PyB7fSk7CiAgY2FzZSAnZGlmZl9wZXJjaGFuY2UnOgogICAgcmV0dXJuIGRpZmZUb29sLmhhbmRsZXIoYXJncyA/PyB7fSk7CiAgY2FzZSAncnVuX29uX3BlcmNoYW5jZSc6CiAgICByZXR1cm4gcGxheXdyaWdodFRvb2wuaGFuZGxlcihhcmdzID8/IHt9KTsKICBjYXNlICdwcmV2aWV3X3JvbGxzJzoKICAgIHJldHVybiBwcmV2aWV3VG9vbC5oYW5kbGVyKGFyZ3MgPz8ge30pOwogIGNhc2UgJ2F1dG9ub21vdXNfZ2VuZXJhdGUnOgogICAgcmV0dXJuIGF1dG9ub21vdXNHZW5lcmF0ZVRvb2wuaGFuZGxlcihhcmdzID8/IHt9KTsKICBjYXNlICdiYXRjaF9nZW5lcmF0ZSc6CiAgICByZXR1cm4gYmF0Y2hHZW5lcmF0ZVRvb2wuaGFuZGxlcihhcmdzID8/IHt9KTsKICBjYXNlICdpbXByb3ZlX2dlbmVyYXRvcic6CiAgICByZXR1cm4gaW1wcm92ZUdlbmVyYXRvclRvb2wuaGFuZGxlcihhcmdzID8/IHt9KTsKICBjYXNlICdhdXRvbm9tb3VzX3Rlc3QnOgogICAgcmV0dXJuIGF1dG9ub21vdXNUZXN0VG9vbC5oYW5kbGVyKGFyZ3MgPz8ge30pOwogIGNhc2UgJ211bHRpX2Zvcm1hdF9nZW5lcmF0ZSc6CiAgICByZXR1cm4gbXVsdGlGb3JtYXRUb29sLmhhbmRsZXIoYXJncyA/PyB7fSk7CiAgY2FzZSAnc2NyYXBlX2dlbmVyYXRvcic6CiAgICByZXR1cm4gc2NyYXBlR2VuZXJhdG9yVG9vbC5oYW5kbGVyKGFyZ3MgPz8ge30pOwogIGRlZmF1bHQ6CiAgICByZXR1cm4gewogICAgICBjb250ZW50OiBbeyB0eXBlOiAndGV4dCcsIHRleHQ6IEpTT04uc3RyaW5naWZ5KHsgZXJyb3I6IGBVbmtub3duIHRvb2w6ICR7bmFtZX1gIH0pIH1dLAogICAgICBpc0Vycm9yOiB0cnVlLAogICAgfTsKICB9Cn0pOwoKYXN5bmMgZnVuY3Rpb24gbWFpbigpIHsKICBjb25zdCB0cmFuc3BvcnQgPSBuZXcgU3RkaW9TZXJ2ZXJUcmFuc3BvcnQoKTsKICBhd2FpdCBzZXJ2ZXIuY29ubmVjdCh0cmFuc3BvcnQpOwogIGNvbnNvbGUuZXJyb3IoJ1BlcmNoYW5jZSBNQ1AgU2VydmVyIHJ1bm5pbmcuLi4nKTsKfQoKbWFpbigpLmNhdGNoKGNvbnNvbGUuZXJyb3IpOwo=
+/**
+ * Perchance AI MCP Server
+ * Exposes 14 tools callable by Claude, OpenClaw, or any MCP-compatible agent
+ * Including linting, formatting, structural diffing and autonomous workflows
+ *
+ * Usage in claude_desktop_config.json:
+ * {
+ *   "mcpServers": {
+ *     "perchance": {
+ *       "command": "npx",
+ *       "args": ["perchance-mcp"]
+ *     }
+ *   }
+ * }
+ */
+
+import { Server } from '@modelcontextprotocol/sdk/server/index.js';
+import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
+import {
+  CallToolRequestSchema,
+  ListToolsRequestSchema,
+} from '@modelcontextprotocol/sdk/types.js';
+
+import { generateTool } from './tools/generate-tool.js';
+import { templateTool } from './tools/template-tool.js';
+import { validateTool } from './tools/validate-tool.js';
+import { playwrightTool } from './tools/playwright-tool.js';
+import { previewTool } from './tools/preview-tool.js';
+import { autonomousGenerateTool } from './tools/autonomous-generate-tool.js';
+import { batchGenerateTool } from './tools/batch-generate-tool.js';
+import { improveGeneratorTool } from './tools/improve-generator-tool.js';
+import { autonomousTestTool } from './tools/autonomous-test-tool.js';
+import { multiFormatTool } from './tools/multi-format-tool.js';
+import { scrapeGeneratorTool } from './tools/scrape-tool.js';
+import { formatTool } from './tools/format-tool.js';
+import { diffTool } from './tools/diff-tool.js';
+
+const server = new Server(
+  { name: 'perchance-mcp', version: '8.1.0' },
+  { capabilities: { tools: {} } }
+);
+
+const TOOLS = [
+  generateTool.schema,
+  ...templateTool.schema,
+  validateTool.schema,
+  formatTool.schema,
+  diffTool.schema,
+  playwrightTool.schema,
+  previewTool.schema,
+  autonomousGenerateTool.schema,
+  batchGenerateTool.schema,
+  improveGeneratorTool.schema,
+   autonomousTestTool.schema,
+  multiFormatTool.schema,
+  scrapeGeneratorTool.schema,
+];
+
+server.setRequestHandler(ListToolsRequestSchema, async () => ({
+  tools: TOOLS,
+}));
+
+server.setRequestHandler(CallToolRequestSchema, async (request) => {
+  const { name, arguments: args } = request.params;
+
+  switch (name) {
+  case 'generate_perchance':
+    return generateTool.handler(args ?? {});
+  case 'list_templates':
+  case 'get_template':
+    return templateTool.handler(name, args ?? {});
+  case 'validate_syntax':
+    return validateTool.handler(args ?? {});
+  case 'format_perchance':
+    return formatTool.handler(args ?? {});
+  case 'diff_perchance':
+    return diffTool.handler(args ?? {});
+  case 'run_on_perchance':
+    return playwrightTool.handler(args ?? {});
+  case 'preview_rolls':
+    return previewTool.handler(args ?? {});
+  case 'autonomous_generate':
+    return autonomousGenerateTool.handler(args ?? {});
+  case 'batch_generate':
+    return batchGenerateTool.handler(args ?? {});
+  case 'improve_generator':
+    return improveGeneratorTool.handler(args ?? {});
+  case 'autonomous_test':
+    return autonomousTestTool.handler(args ?? {});
+  case 'multi_format_generate':
+    return multiFormatTool.handler(args ?? {});
+  case 'scrape_generator':
+    return scrapeGeneratorTool.handler(args ?? {});
+  default:
+    return {
+      content: [{ type: 'text', text: JSON.stringify({ error: `Unknown tool: ${name}` }) }],
+      isError: true,
+    };
+  }
+});
+
+async function main() {
+  const transport = new StdioServerTransport();
+  await server.connect(transport);
+  console.error('Perchance MCP Server running...');
+}
+
+main().catch(console.error);

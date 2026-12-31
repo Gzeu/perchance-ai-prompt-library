@@ -1,1 +1,18 @@
-IyBNaWdyYXRpb24gZ3VpZGUKCiMjIEZyb20gdjcueCB0byB2OC54Cgp2OCBpcyBhIGZvY3VzZWQsIDEwMCUgbG9jYWwgUGVyY2hhbmNlIHRvb2xraXQuIExlZ2FjeSBpbnRlZ3JhdGlvbnMgYW5kIGNsb3VkL2RlcGxveW1lbnQgc2NhZmZvbGRpbmcgd2VyZSByZW1vdmVkLgoKfCBPbGQgd29ya2Zsb3cgfCB2OC4xIHJlcGxhY2VtZW50IHwKfC0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLXwKfCBCdWlsdC1pbiBleHRlcm5hbCBBSSBnZW5lcmF0aW9uIHwgTG9jYWwgd29yZCBiYW5rcyArIGN1cmF0ZWQgYC5wZXJjaGFuY2VgIHRlbXBsYXRlcyAoYHBlcmNoYW5jZS1nZW4gY3JlYXRlYCwgYGluaXQgLS1mcm9tYCkgfAp8IExlZ2FjeSBSRVNUL0RvY2tlciBkZXBsb3ltZW50IHwgYHBlcmNoYW5jZS1nZW4gdWlgIChsb2NhbCB3b3JrYmVuY2gpIG9yIGBwZXJjaGFuY2UtbWNwYCAoTUNQIHNlcnZlcikgfAp8IEFkLWhvYyBzeW50YXggY2hlY2tpbmcgfCBgcGVyY2hhbmNlLWdlbiBjaGVjayA8ZmlsZT4gLS1zdHJpY3QgLS1qc29uYCB8CnwgTWFudWFsIHJvbGwgaW5zcGVjdGlvbiB8IGBwZXJjaGFuY2UtZ2VuIHByZXZpZXcgPGZpbGU+IC0tc2VlZCA0MmAgYW5kIGBwZXJjaGFuY2UtZ2VuIHRlc3QgPGZpbGU+YCB8CgojIyMgQ0xJIG5hbWVzCi0gYHBlcmNoYW5jZS1nZW5gIOKAlCBtYWluIENMSQotIGBwZXJjaGFuY2UtbWNwYCDigJQgTUNQIHN0ZGlvIHNlcnZlcgoKTm8gZW52aXJvbm1lbnQgdmFyaWFibGVzIG9yIEFQSSBrZXlzIGFyZSByZXF1aXJlZC4K
+# Migration guide
+
+## From v7.x to v8.x
+
+v8 is a focused, 100% local Perchance toolkit. Legacy integrations and cloud/deployment scaffolding were removed.
+
+| Old workflow | v8.1 replacement |
+|--------------|------------------|
+| Built-in external AI generation | Local word banks + curated `.perchance` templates (`perchance-gen create`, `init --from`) |
+| Legacy REST/Docker deployment | `perchance-gen ui` (local workbench) or `perchance-mcp` (MCP server) |
+| Ad-hoc syntax checking | `perchance-gen check <file> --strict --json` |
+| Manual roll inspection | `perchance-gen preview <file> --seed 42` and `perchance-gen test <file>` |
+
+### CLI names
+- `perchance-gen` — main CLI
+- `perchance-mcp` — MCP stdio server
+
+No environment variables or API keys are required.

@@ -1,1 +1,31 @@
-ewogICJjb21waWxlck9wdGlvbnMiOiB7CiAgICAidGFyZ2V0IjogIkVTMjAyMiIsCiAgICAibW9kdWxlIjogIkVTTmV4dCIsCiAgICAibW9kdWxlUmVzb2x1dGlvbiI6ICJidW5kbGVyIiwKICAgICJvdXREaXIiOiAiLi9kaXN0IiwKICAgICJyb290RGlyIjogIi4vc3JjIiwKICAgICJzdHJpY3QiOiB0cnVlLAogICAgInN0cmljdE51bGxDaGVja3MiOiB0cnVlLAogICAgInN0cmljdEZ1bmN0aW9uVHlwZXMiOiB0cnVlLAogICAgInN0cmljdEJpbmRDYWxsQXBwbHkiOiB0cnVlLAogICAgInN0cmljdFByb3BlcnR5SW5pdGlhbGl6YXRpb24iOiB0cnVlLAogICAgIm5vSW1wbGljaXRBbnkiOiB0cnVlLAogICAgIm5vSW1wbGljaXRUaGlzIjogdHJ1ZSwKICAgICJhbHdheXNTdHJpY3QiOiB0cnVlLAogICAgIm5vVW51c2VkTG9jYWxzIjogdHJ1ZSwKICAgICJub1VudXNlZFBhcmFtZXRlcnMiOiB0cnVlLAogICAgIm5vSW1wbGljaXRSZXR1cm5zIjogdHJ1ZSwKICAgICJub0ZhbGx0aHJvdWdoQ2FzZXNJblN3aXRjaCI6IHRydWUsCiAgICAiZXNNb2R1bGVJbnRlcm9wIjogdHJ1ZSwKICAgICJza2lwTGliQ2hlY2siOiB0cnVlLAogICAgImRlY2xhcmF0aW9uIjogdHJ1ZSwKICAgICJkZWNsYXJhdGlvbk1hcCI6IHRydWUsCiAgICAic291cmNlTWFwIjogdHJ1ZSwKICAgICJyZXNvbHZlSnNvbk1vZHVsZSI6IHRydWUsCiAgICAiYWxsb3dJbXBvcnRpbmdUc0V4dGVuc2lvbnMiOiBmYWxzZSwKICAgICJsaWIiOiBbIkVTMjAyMiIsICJET00iLCAiRE9NLkl0ZXJhYmxlIl0KICB9LAogICJpbmNsdWRlIjogWyJzcmMvKiovKiJdLAogICJleGNsdWRlIjogWyJub2RlX21vZHVsZXMiLCAiZGlzdCIsICJ3ZWIiXQp9Cg==
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": false,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "web"]
+}
