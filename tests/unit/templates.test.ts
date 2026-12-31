@@ -1,11 +1,13 @@
-import { describe, it, expect } from '@jest/globals';
+import { describe, it, expect, jest } from '@jest/globals';
 import fs from 'fs';
 import path from 'path';
 import { lintPerchance, formatPerchance } from '../../src/core/perchance-parser.js';
 import { analyzeRolls } from '../../src/core/exporter.js';
 
+// tests/setup.ts mocks fs.readFileSync globally; template assertions need the real disk.
+const realFs = jest.requireActual('fs') as typeof fs;
 const TEMPLATES_DIR = path.resolve(process.cwd(), 'templates');
-const manifest = JSON.parse(fs.readFileSync(path.join(TEMPLATES_DIR, 'manifest.json'), 'utf-8')) as {
+const manifest = JSON.parse(realFs.readFileSync(path.join(TEMPLATES_DIR, 'manifest.json'), 'utf-8')) as {
   version: string;
   templates: Array<{ name: string; file: string; category: string; description: string; tags: string[] }>;
 };
@@ -23,14 +25,14 @@ describe('curated template registry', () => {
   });
 
   it('keeps manifest in sync with .perchance files on disk', () => {
-    const onDisk = fs.readdirSync(TEMPLATES_DIR).filter(f => f.endsWith('.perchance')).sort();
+    const onDisk = realFs.readdirSync(TEMPLATES_DIR).filter(f => f.endsWith('.perchance')).sort();
     const listed = manifest.templates.map(t => t.file).sort();
     expect(listed).toEqual(onDisk);
   });
 
   for (const entry of manifest.templates) {
     it(`"${entry.name}" lints cleanly, is formatted and produces clean rolls`, () => {
-      const code = fs.readFileSync(path.join(TEMPLATES_DIR, entry.file), 'utf-8');
+      const code = realFs.readFileSync(path.join(TEMPLATES_DIR, entry.file), 'utf-8');
       const lint = lintPerchance(code, { strict: true });
       const diags = lint.diagnostics.map(d => `${d.code} L${d.line}: ${d.message}`).join('; ');
       expect(lint.valid).toBe(true);
