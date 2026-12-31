@@ -4,30 +4,24 @@
  * Provides a DOM-like API without launching a full browser (Playwright).
  */
 
-import { createRequire } from 'module';
 import type { DOMWindow } from 'jsdom';
 import { getOrCompute, apiResponseCache } from './cache.js';
 import { fetchHtml } from './html-fetcher.js';
 import { extractGeneratorFromDocument, extractDescriptionFromDocument } from './dom-extractor.js';
 
 type VirtualConsole = InstanceType<(typeof import('jsdom'))['VirtualConsole']>;
-const nodeRequire = createRequire(import.meta.url);
-
-/** Lazy-load jsdom only when parsing HTML so CLI/MCP startup stays fast and Node-version-independent. */
-function loadJsdom(): typeof import('jsdom') {
-  return nodeRequire('jsdom') as typeof import('jsdom');
-}
 
 /**
  * Parse raw HTML into a JSDOM instance with the window and document exposed.
  * Scripts are NOT executed by default (safe, lightweight).
+ * jsdom is loaded on demand so MCP/CLI startup does not pay its cost.
  */
-export function parseHtml(html: string, options?: {
+export async function parseHtml(html: string, options?: {
   url?: string;
   runScripts?: boolean;
   resources?: boolean;
-}): { window: DOMWindow; document: Document; virtualConsole: VirtualConsole } {
-  const { JSDOM, VirtualConsole } = loadJsdom();
+}): Promise<{ window: DOMWindow; document: Document; virtualConsole: VirtualConsole }> {
+  const { JSDOM, VirtualConsole } = await import('jsdom');
   const virtualConsole = new VirtualConsole();
 
   const dom = new JSDOM(html, {
@@ -107,7 +101,7 @@ export async function fetchAndParsePerchanceGenerator(
   generatorName: string,
 ): Promise<{ html: string; document: Document; generatorName: string }> {
   const html = await fetchPerchanceGeneratorHtml(generatorName);
-  const { document } = parseHtml(html, {
+  const { document } = await parseHtml(html, {
     url: `https://perchance.org/${generatorName}`,
   });
   return { html, document, generatorName };
