@@ -1,6 +1,7 @@
 import { scrapeGeneratorWithJsdom } from '../playwright/scraper.js';
 import { previewRolls } from '../core/exporter.js';
 import { lintPerchance, formatPerchance } from '../core/perchance-parser.js';
+import { validatePerchance } from '../core/validator.js';
 import { listTemplatesRegistry, readTemplate } from '../core/template-registry.js';
 import fs from 'fs';
 import path from 'path';
