@@ -19,3 +19,9 @@ jobs:
       - run: npm run build
       - name: MCP smoke test
         run: node scripts/mcp-smoke.mjs
+      - name: Lint curated templates with Perchance Check action
+        uses: ./
+        with:
+          path: templates
+          strict: 'true'
+          format: 'true'

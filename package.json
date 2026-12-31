@@ -1,6 +1,6 @@
 {
   "name": "perchance-ai-prompt-library",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "Local-first Perchance.ai toolkit — .perchance linter, formatter, seeded preview, CLI, MCP server and curated templates",
   "type": "module",
   "bin": {

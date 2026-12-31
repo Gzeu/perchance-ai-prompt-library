@@ -7,6 +7,7 @@ export {
   type ParseResult, type LintResult, type FormatResult, type DiffResult,
 } from './core/perchance-parser.js';
 export { previewRolls, analyzeRolls, exportGenerator, packGenerator } from './core/exporter.js';
+export { checkAllPerchance, type CheckAllOptions, type CheckAllResult, type FileCheckResult } from './core/check-all.js';
 export { listTemplatesRegistry, getTemplateEntry, readTemplate, initTemplate } from './core/template-registry.js';
 export type * from './types/perchance.js';
 
@@ -32,4 +33,4 @@ export {
 // Perchance-native generation (no external AI)
 export { TemplateLibrary, improveGeneratorLocally } from './agent/template-library.js';
 
-export const VERSION = '8.1.0';
+export const VERSION = '8.2.0';

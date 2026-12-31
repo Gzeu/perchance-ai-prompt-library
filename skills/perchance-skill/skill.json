@@ -1,6 +1,6 @@
 {
   "name": "perchance-generator",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "Local-first Perchance.ai generator toolkit — linter, formatter, seeded preview, CLI and 14-tool MCP server",
   "author": "Gzeu",
   "type": "mcp-skill",

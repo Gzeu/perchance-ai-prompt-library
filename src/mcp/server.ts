@@ -36,7 +36,7 @@ import { formatTool } from './tools/format-tool.js';
 import { diffTool } from './tools/diff-tool.js';
 
 const server = new Server(
-  { name: 'perchance-mcp', version: '8.1.0' },
+  { name: 'perchance-mcp', version: '8.2.0' },
   { capabilities: { tools: {} } }
 );
 
