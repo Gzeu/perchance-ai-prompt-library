@@ -1,7 +1,7 @@
 {
   "name": "perchance-ai-prompt-library",
-  "version": "8.0.0",
-  "description": "Perchance.ai toolkit — AI-powered .perchance generator builder with MCP server, Playwright automation, CLI and skill for autonomous prompt generation",
+  "version": "8.1.0",
+  "description": "Local-first Perchance.ai toolkit — .perchance linter, formatter, seeded preview, CLI, MCP server and curated templates",
   "type": "module",
   "bin": {
     "perchance-gen": "./dist/cli/index.js",
@@ -9,26 +9,43 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/types/perchance.d.ts",
+  "files": [
+    "dist",
+    "templates",
+    "skills",
+    "mcp-config",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsx watch src/cli/index.ts",
     "mcp": "tsx src/mcp/server.ts",
     "mcp:build": "tsc && node dist/mcp/server.js",
+    "mcp:smoke": "npm run build && node scripts/mcp-smoke.mjs",
     "lint": "eslint src --ext .ts",
-    "test": "jest"
+    "test": "jest",
+    "check": "tsx src/cli/index.ts check",
+    "fmt": "tsx src/cli/index.ts fmt",
+    "templates": "tsx src/cli/index.ts templates"
   },
   "keywords": [
     "perchance",
     "perchance-ai",
     "generator",
+    "linter",
+    "formatter",
     "ai-tools",
     "mcp",
     "mcp-server",
+    "cli",
+    "developer-tools",
+    "local-first",
     "playwright",
     "jsdom",
     "openclaw",
     "opencode",
-    "cli",
     "text-generation",
     "creative-writing"
   ],

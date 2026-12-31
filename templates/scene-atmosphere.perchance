@@ -1,0 +1,25 @@
+$meta
+  title = Scene Atmosphere
+  description = Combine a location, weather and a sensory detail.
+  tags = scenes, writing, atmosphere
+
+output
+  [place]. [weather]. [detail]
+
+place
+  A staircase that ends at the sky
+  The library beneath the harbour
+  An empty station at dawn^2
+  A courtyard full of frozen fountains
+
+weather
+  Rain trembles on the {glass|stone}
+  Fog rolls in from the {sea|hills}^2
+  Snow settles without a sound
+  A warm wind carries {ash|wildflowers}
+
+detail
+  Somewhere a bell rings {once|three times}
+  Fresh footprints stop at the {door|edge}
+  A {lantern|fire} burns despite the damp
+  The {maps|clocks} all show a different hour^2

@@ -1,5 +1,25 @@
 # Changelog
 
+## [8.1.0] — 2026-12-31
+
+### Added
+- `src/core/perchance-parser.ts` — real `.perchance` parser/linter with stable diagnostic codes, hints, formatter and structural differ
+- `perchance-gen check|fmt|diff|test|pack|templates|init` CLI commands; seeded preview with weighted odds and inline alternation
+- 12 curated `.perchance` templates with manifest and strict CI lint + roll tests
+- `format_perchance` and `diff_perchance` MCP tools; `scripts/mcp-smoke.mjs` in CI
+- Local web workbench with live lint, formatting and template loading
+
+### Changed
+- `validate_syntax` now uses the full linter and returns structured diagnostics
+- `package.json` version, description, keywords and `files` allowlist; CI gate strict
+- Documentation and config cleanup
+
+### Removed
+- Legacy service integrations, legacy CLI entry point and obsolete deployment scaffolding
+
+---
+# Changelog
+
 ## [8.0.0] — 2026-07-20
 
 ### 💥 Complete rewrite — Perchance.ai Dedicated Toolkit
@@ -27,7 +47,7 @@ Transformed from a generic full-stack platform into a focused **Perchance.ai too
 - `README.md` — complete rewrite focused on Perchance.ai toolkit
 
 #### Removed
-- Discord bot integration (moved to separate repo if needed)
+- Legacy service integrations removed
 - Express REST API + web studio
 - Docker configs
 - Multi-agent brainstorm system (replaced by focused agent workflows)
@@ -38,6 +58,6 @@ Transformed from a generic full-stack platform into a focused **Perchance.ai too
 
 - Ultra Agentic Multi-Agent Brainstorm System
 - REST API with Swagger docs
-- Discord Bot (slash commands)
+- Multi-platform bot scaffolding
 - Web Studio (Vite + React)
-- Docker support
+- Container scaffolding

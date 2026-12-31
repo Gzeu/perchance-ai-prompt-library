@@ -1,14 +1,14 @@
 /**
  * MCP Tool: validate_syntax
- * Validates .perchance generator code and returns errors/warnings
+ * Validates .perchance generator syntax using the full Perchance linter.
  */
 
-import { validatePerchance } from '../../core/validator.js';
+import { lintPerchance } from '../../core/perchance-parser.js';
 
 export const validateTool = {
   schema: {
     name: 'validate_syntax',
-    description: 'Validate .perchance generator syntax. Returns errors, warnings and generator stats.',
+    description: 'Lint .perchance syntax with stable diagnostic codes, line/column positions and fix hints.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -16,14 +16,18 @@ export const validateTool = {
           type: 'string',
           description: 'The .perchance generator code to validate',
         },
+        strict: {
+          type: 'boolean',
+          description: 'Treat warnings as failures (default: false)',
+        },
       },
       required: ['code'],
     },
   },
 
   handler: async (args: Record<string, unknown>) => {
-    const code = args.code as string;
-    const result = validatePerchance(code);
+    const code = typeof args.code === 'string' ? args.code : '';
+    const result = lintPerchance(code, { strict: Boolean(args.strict) });
     return {
       content: [{
         type: 'text',

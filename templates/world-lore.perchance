@@ -1,0 +1,28 @@
+$meta
+  title = World Lore
+  description = One-sentence history hooks for original worlds.
+  tags = lore, worldbuilding, writing
+
+output
+  In the [era], [kingdom] was ruled by [ruler]. Few knew that [secret].
+
+era
+  Age of {Ash|Glass}
+  {Long|Silent} Winter
+  year of the {third|ninth} moon^2
+
+kingdom
+  the {Sunken|Floating} Crown
+  the {Iron|Paper} Reach^2
+  the Three {Valleys|Harbours}
+
+ruler
+  a {blind|young} {cartographer|tyrant}
+  an {exiled|anonymous} heir
+  a council of {seven|twelve} {monks|merchants}^2
+
+secret
+  the {maps|charts} were forged
+  the {river|road} runs uphill at night
+  every {bell|mirror} remembers a name^2
+  the {king|queen} never signed the treaty

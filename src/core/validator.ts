@@ -1,14 +1,11 @@
 /**
- * Perchance syntax validator
- * Checks for common errors in .perchance generator code
+ * Perchance syntax validator — backwards-compatible facade over the real parser.
+ *
+ * New code should use `lintPerchance` / `parsePerchance` from
+ * `./perchance-parser.js` for stable diagnostic codes and hints.
  */
 
-export interface ValidationResult {
-  valid: boolean;
-  errors: ValidationError[];
-  warnings: ValidationWarning[];
-  stats: GeneratorStats;
-}
+import { parsePerchance, type Diagnostic } from './perchance-parser.js';
 
 export interface ValidationError {
   line: number;
@@ -30,79 +27,35 @@ export interface GeneratorStats {
   hasImports: boolean;
 }
 
+export interface ValidationResult {
+  valid: boolean;
+  errors: ValidationError[];
+  warnings: ValidationWarning[];
+  stats: GeneratorStats;
+}
+
+function withCode(d: Diagnostic): ValidationError {
+  return { line: d.line, code: d.code, message: `[${d.code}] ${d.message}` };
+}
+
 export function validatePerchance(code: string): ValidationResult {
-  const errors: ValidationError[] = [];
-  const warnings: ValidationWarning[] = [];
-  const lines = code.split('\n');
-
-  let currentList: string | null = null;
-  let listCount = 0;
-  let totalItems = 0;
-  let hasOutput = false;
-  let hasWeighted = false;
-  let hasNested = false;
-  let hasImports = false;
-  let emptyListStart = -1;
-
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-    const lineNum = i + 1;
-    const trimmed = line.trim();
-
-    if (!trimmed || trimmed.startsWith('//')) continue;
-
-    if (trimmed.startsWith('import ')) {
-      hasImports = true;
-      continue;
-    }
-
-    // List header (no indent)
-    if (!line.startsWith(' ') && !line.startsWith('\t') && trimmed.endsWith('')) {
-      if (trimmed === 'output' || trimmed === 'generate') hasOutput = true;
-      if (currentList && emptyListStart === i - 1) {
-        warnings.push({ line: lineNum, message: `List "${currentList}" appears to be empty` });
-      }
-      currentList = trimmed;
-      listCount++;
-      emptyListStart = i;
-      continue;
-    }
-
-    // List item (indented)
-    if ((line.startsWith('  ') || line.startsWith('\t')) && currentList) {
-      totalItems++;
-      emptyListStart = -1;
-
-      // Check weighted syntax
-      if (/\^\d/.test(trimmed)) hasWeighted = true;
-
-      // Check nested reference [listName]
-      if (/\[\w+\]/.test(trimmed)) hasNested = true;
-
-      // Invalid weight
-      const weightMatch = trimmed.match(/\^([^\s]+)/);
-      if (weightMatch && isNaN(parseFloat(weightMatch[1]))) {
-        errors.push({
-          line: lineNum,
-          message: `Invalid weight value: "${weightMatch[1]}" — must be a number`,
-          code: 'INVALID_WEIGHT'
-        });
-      }
-    }
-  }
-
-  if (listCount === 0) {
-    errors.push({ line: 1, message: 'No lists defined', code: 'NO_LISTS' });
-  }
-
-  if (!hasOutput) {
-    warnings.push({ line: 1, message: 'No "output" list found — generator may not display results on perchance.org' });
-  }
-
+  const { diagnostics, stats } = parsePerchance(code);
+  const errors = diagnostics.filter(d => d.severity === 'error').map(withCode);
+  const warnings = diagnostics.filter(d => d.severity === 'warning').map(d => ({
+    line: d.line,
+    message: `[${d.code}] ${d.message}`,
+  }));
   return {
     valid: errors.length === 0,
     errors,
     warnings,
-    stats: { listCount, totalItems, hasOutput, hasWeighted, hasNested, hasImports }
+    stats: {
+      listCount: stats.listCount,
+      totalItems: stats.totalItems,
+      hasOutput: stats.hasOutput,
+      hasWeighted: stats.hasWeighted,
+      hasNested: stats.hasNested,
+      hasImports: stats.hasImports,
+    },
   };
 }

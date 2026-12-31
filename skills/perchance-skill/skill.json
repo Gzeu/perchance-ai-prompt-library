@@ -1,7 +1,7 @@
 {
   "name": "perchance-generator",
-  "version": "2.0.0",
-  "description": "Fully autonomous Perchance.ai generator system with AI-powered decision engine, self-improvement, batch processing, and multi-format support",
+  "version": "8.1.0",
+  "description": "Local-first Perchance.ai generator toolkit — linter, formatter, seeded preview, CLI and 14-tool MCP server",
   "author": "Gzeu",
   "type": "mcp-skill",
   "mcp_server": "perchance-mcp",
@@ -38,12 +38,12 @@
       "example": "Create a fantasy character name generator with weighted rarities"
     },
     "browse-templates": {
-      "description": "Browse 150+ built-in generator templates",
+      "description": "Browse 12 curated .perchance templates and 9 word-bank categories",
       "tool": "list_templates",
       "example": "Show me all scene generator templates"
     },
     "validate-generator": {
-      "description": "Check .perchance code for syntax errors",
+      "description": "Lint .perchance code with stable codes, line/column and fix hints",
       "tool": "validate_syntax",
       "example": "Is this generator code valid?"
     },
@@ -61,9 +61,24 @@
       "description": "Scrape any public perchance.org generator and extract its full source code via lightweight jsdom (no browser needed)",
       "tool": "scrape_generator",
       "example": "Scrape https://perchance.org/fdqirttayk and show me the code"
+    },
+    "format-generator": {
+      "description": "Normalize .perchance indentation and whitespace",
+      "tool": "format_perchance",
+      "example": "Format this generator code"
+    },
+    "diff-generator": {
+      "description": "Compare lists, items and odds between two .perchance generators",
+      "tool": "diff_perchance",
+      "example": "What changed between these two generators?"
     }
   },
-  "platforms": ["openclaw", "claude-desktop", "opencode", "devin"],
+  "platforms": [
+    "openclaw",
+    "claude-desktop",
+    "opencode",
+    "devin"
+  ],
   "opencode_config": "mcp-config/opencode.json",
   "skill_doc": "SKILL.md"
 }

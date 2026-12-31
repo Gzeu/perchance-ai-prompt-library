@@ -4,21 +4,24 @@
  * Provides a DOM-like API without launching a full browser (Playwright).
  */
 
-import { JSDOM, VirtualConsole } from 'jsdom';
 import type { DOMWindow } from 'jsdom';
 import { getOrCompute, apiResponseCache } from './cache.js';
 import { fetchHtml } from './html-fetcher.js';
 import { extractGeneratorFromDocument, extractDescriptionFromDocument } from './dom-extractor.js';
 
+type VirtualConsole = InstanceType<(typeof import('jsdom'))['VirtualConsole']>;
+
 /**
  * Parse raw HTML into a JSDOM instance with the window and document exposed.
  * Scripts are NOT executed by default (safe, lightweight).
+ * jsdom is loaded on demand so MCP/CLI startup does not pay its cost.
  */
-export function parseHtml(html: string, options?: {
+export async function parseHtml(html: string, options?: {
   url?: string;
   runScripts?: boolean;
   resources?: boolean;
-}): { window: DOMWindow; document: Document; virtualConsole: VirtualConsole } {
+}): Promise<{ window: DOMWindow; document: Document; virtualConsole: VirtualConsole }> {
+  const { JSDOM, VirtualConsole } = await import('jsdom');
   const virtualConsole = new VirtualConsole();
 
   const dom = new JSDOM(html, {
@@ -98,7 +101,7 @@ export async function fetchAndParsePerchanceGenerator(
   generatorName: string,
 ): Promise<{ html: string; document: Document; generatorName: string }> {
   const html = await fetchPerchanceGeneratorHtml(generatorName);
-  const { document } = parseHtml(html, {
+  const { document } = await parseHtml(html, {
     url: `https://perchance.org/${generatorName}`,
   });
   return { html, document, generatorName };

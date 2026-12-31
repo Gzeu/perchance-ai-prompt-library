@@ -1,28 +1,23 @@
-# Note de release — Gzeu/perchance-ai-prompt-library
+# Release Notes
 
-Bump sugerat din mesajele de commit: **minor** (major = schimbări incompatibile, minor = funcționalități noi, patch = corecții).
-Tag sugerat: verifică local cu `git tag --sort=-v:refname | head -5` și alege următoarea versiune; dacă e primul release, începe cu v1.0.0.
+## v8.1.0 — Local-first developer toolchain
 
-## ✨ Funcționalități noi
-- rewrite MCP template-tool to use TemplateLibrary word banks
-- expand template library, fix output template bugs, add listTemplates/getTemplate
-- add web UI for scraping perchance.org generators
-- integrate jsdom for lightweight perchance.org generator scraping
-- complete v8.0.0 transformation - CLI + MCP toolkit
-- add tsconfig.json, .gitignore, CHANGELOG v8.0.0 — ready for merge
-- F5+F6 - OpenClaw skill, Claude agent, workflows, MCP configs, CLI, package.json, README
-- F4 - Playwright browser automation layer (loader, roller, scraper)
-- F3 - MCP server with 5 tools (generate, template, validate, playwright, preview)
+### Added
+- Real `.perchance` syntax linter (`perchance-gen check`) with stable diagnostic codes and hints
+- `fmt`, `diff`, `test`, `pack`, `templates` and `init --from` CLI commands
+- 12 curated `.perchance` templates with manifest, CI lint and seeded roll tests
+- Seeded deterministic preview with weighted odds and inline alternation
+- `format_perchance` and `diff_perchance` MCP tools (14 total) + MCP smoke test
+- Local web workbench with live lint and template loading
 
-## 🐛 Corecții
-- resolve symlink in CLI entry point so global bin works
-- resolve scrapeGenerator wrapper bug, fix all test suites, remove Groq deps
+### Changed
+- `validate_syntax` MCP tool now returns structured diagnostics with codes and hints
+- Web workbench upgraded to a full lint/edit/preview UI
+- CI tightened to tests + strict TypeScript build + MCP smoke test
+- Package metadata and published file list cleaned up
 
-## 📚 Documentație
-- remove Groq/Pollinations, update README & configs for 100% local generation
-- update skill.json and SKILL.md with scrape_generator action and web UI
-- add UI command to README quick start and CLI reference
+### Removed
+- Legacy service integrations, legacy CLI/JS file and obsolete deployment configs
 
-## 🔧 Altele
-- add taste profile configuration
-
+## v8.0.0
+- Focused rewrite into a Perchance.ai CLI + MCP toolkit with local word banks and jsdom scraping

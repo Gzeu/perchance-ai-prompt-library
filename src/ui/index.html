@@ -3,216 +3,255 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Perchance AI Toolkit — Web Scraper</title>
+  <title>Perchance AI Toolkit — Local Workbench</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: #0f172a;
-      color: #e2e8f0;
-      padding: 24px;
-      max-width: 900px;
-      margin: 0 auto;
+      background: #0b1120; color: #e2e8f0; padding: 24px; max-width: 1040px; margin: 0 auto;
     }
-    h1 { font-size: 1.5rem; margin-bottom: 4px; }
-    .subtitle { color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px; }
-    .input-group {
-      display: flex; gap: 12px; margin-bottom: 20px;
+    header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    h1 { font-size: 1.45rem; }
+    .subtitle { color: #94a3b8; font-size: 0.88rem; }
+    .pill { background: #164e63; color: #a5f3fc; padding: 4px 10px; border-radius: 999px; font-size: .75rem; font-weight: 600; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 18px; margin-bottom: 14px; }
+    .card h2 { font-size: .98rem; margin-bottom: 10px; color: #f1f5f9; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    input, select, textarea {
+      background: #0f172a; border: 1px solid #334155; border-radius: 8px; color: #e2e8f0;
+      font-size: .9rem; padding: 10px 12px; font-family: inherit;
     }
-    #urlInput {
-      flex: 1;
-      padding: 12px 16px;
-      background: #1e293b;
-      border: 1px solid #334155;
-      border-radius: 8px;
-      color: #e2e8f0;
-      font-size: 1rem;
+    input:focus, select:focus, textarea:focus { outline: none; border-color: #38bdf8; }
+    input[type=url], select.tpl { flex: 1; min-width: 220px; }
+    textarea#codeDisplay {
+      width: 100%; height: 260px; font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: .82rem; line-height: 1.5; resize: vertical; white-space: pre; tab-size: 2;
     }
-    #urlInput:focus { outline: none; border-color: #38bdf8; }
-    #scrapeBtn {
-      padding: 12px 24px;
-      background: #38bdf8;
-      color: #0f172a;
-      border: none;
-      border-radius: 8px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: opacity 0.2s;
+    button {
+      padding: 9px 16px; border: 1px solid #334155; border-radius: 8px; background: #0f172a;
+      color: #e2e8f0; cursor: pointer; font-size: .85rem; font-weight: 600;
     }
-    #scrapeBtn:hover { opacity: 0.9; }
-    #scrapeBtn:disabled { opacity: 0.5; cursor: not-allowed; }
-    .result-section {
-      background: #1e293b;
-      border-radius: 12px;
-      padding: 20px;
-      margin-bottom: 16px;
-      border: 1px solid #334155;
+    button:hover { background: #334155; }
+    button.primary { background: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+    button.primary:hover { opacity: .9; }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .78rem; font-weight: 600; }
+    .ok { background: #14532d; color: #86efac; }
+    .bad { background: #7f1d1d; color: #fca5a5; }
+    .muted { color: #94a3b8; font-size: .82rem; }
+    .metrics { display: flex; gap: 14px; flex-wrap: wrap; margin: 10px 0; font-size: .8rem; color: #94a3b8; }
+    .metrics span { background: #0f172a; padding: 4px 10px; border-radius: 999px; }
+    #diagList { list-style: none; max-height: 220px; overflow: auto; }
+    #diagList li {
+      display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 6px;
+      font-size: .82rem; margin-bottom: 5px; background: #0f172a; border-left: 3px solid #38bdf8;
     }
-    .result-section h2 { font-size: 1.1rem; margin-bottom: 12px; color: #f1f5f9; }
-    .meta { display: flex; gap: 16px; margin-bottom: 12px; font-size: 0.85rem; color: #94a3b8; }
-    .meta span { background: #0f172a; padding: 4px 12px; border-radius: 16px; }
-    #codeDisplay {
-      width: 100%;
-      height: 300px;
-      padding: 12px;
-      background: #0f172a;
-      border: 1px solid #334155;
-      border-radius: 8px;
-      color: #cbd5e1;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      resize: vertical;
-      white-space: pre;
-    }
-    .validation { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
-    .valid-badge { color: #4ade80; font-weight: 600; }
-    .invalid-badge { color: #f87171; font-weight: 600; }
-    .stats { display: flex; gap: 16px; font-size: 0.85rem; color: #94a3b8; margin-top: 8px; }
+    #diagList li.error { border-left-color: #f87171; }
+    #diagList li.warning { border-left-color: #fbbf24; }
+    #diagList .code { font-family: ui-monospace, monospace; font-weight: 700; }
+    #diagList .hint { color: #94a3b8; display: block; margin-top: 2px; }
     .preview-list { list-style: none; }
-    .preview-list li {
-      padding: 6px 0;
-      border-bottom: 1px solid #334155;
-      font-size: 0.9rem;
-    }
+    .preview-list li { padding: 6px 0; border-bottom: 1px solid #334155; font-size: .88rem; }
     .preview-list li:last-child { border-bottom: none; }
-    .actions { display: flex; gap: 12px; margin-top: 12px; }
-    #downloadBtn, #copyBtn {
-      padding: 8px 16px;
-      border: 1px solid #334155;
-      border-radius: 6px;
-      background: #0f172a;
-      color: #e2e8f0;
-      cursor: pointer;
-      font-size: 0.85rem;
-    }
-    #downloadBtn:hover, #copyBtn:hover { background: #1e293b; }
-    .status {
-      text-align: center;
-      color: #64748b;
-      padding: 40px;
-      font-size: 0.9rem;
-    }
-    .loading { opacity: 0.5; pointer-events: none; }
+    .status { color: #94a3b8; font-size: .86rem; margin-top: 8px; }
     .error { color: #f87171; }
-    .success-msg { color: #4ade80; }
+    .success { color: #4ade80; }
   </style>
 </head>
 <body>
-  <h1>🎲 Perchance Scraper</h1>
-  <p class="subtitle">Scrape any public perchance.org generator → get full source code, validate, preview rolls, and download — all locally with jsdom (no browser needed).</p>
+  <header>
+    <div>
+      <h1>🎲 Perchance AI Toolkit</h1>
+      <p class="subtitle">Scrape, lint, format and preview <code>.perchance</code> generators — 100% local.</p>
+    </div>
+    <span class="pill">v8.1.0 · local-first</span>
+  </header>
 
-  <div class="input-group">
-    <input type="url" id="urlInput" placeholder="https://perchance.org/generator-name" />
-    <button id="scrapeBtn">Scrape</button>
+  <div class="card">
+    <h2>Load a source</h2>
+    <div class="row" style="margin-bottom:10px">
+      <input type="url" id="urlInput" placeholder="https://perchance.org/generator-name" />
+      <button id="scrapeBtn" class="primary">Scrape perchance.org</button>
+    </div>
+    <div class="row">
+      <select id="templateSel" class="tpl"><option value="">Load curated template…</option></select>
+      <button id="loadTplBtn">Load template</button>
+      <span class="muted" id="tplDesc"></span>
+    </div>
+    <div class="status" id="statusArea">Paste a generator below, scrape one from perchance.org, or load a bundled template.</div>
   </div>
 
-  <div id="statusArea" class="status">
-    Enter a perchance.org URL and click Scrape.
+  <div class="card">
+    <div class="row" style="justify-content:space-between; margin-bottom:10px">
+      <h2 style="margin:0">Generator source (.perchance)</h2>
+      <div class="row">
+        <button id="checkBtn" class="primary">Lint</button>
+        <button id="fmtBtn">Format</button>
+        <button id="previewBtn">Preview rolls</button>
+        <button id="downloadBtn">Download</button>
+      </div>
+    </div>
+    <textarea id="codeDisplay" spellcheck="false" placeholder="output&#10;  Hello, [name]!&#10;&#10;name&#10;  traveller&#10;  wanderer^2"></textarea>
+    <div class="metrics" id="metrics"></div>
   </div>
 
-  <div id="resultArea" style="display:none;">
-    <div class="result-section">
-      <h2>Generator Code (.perchance)</h2>
-      <div class="meta">
-        <span id="genName"></span>
-        <span id="genStatus"></span>
-      </div>
-      <textarea id="codeDisplay" readonly></textarea>
-      <div class="validation">
-        <span id="validBadge"></span>
-        <span id="stats"></span>
-      </div>
-    </div>
+  <div class="card">
+    <h2>Lint diagnostics</h2>
+    <div id="diagSummary" class="muted">Run "Lint" to check syntax, references, odds and indentation.</div>
+    <ul id="diagList"></ul>
+  </div>
 
-    <div class="result-section">
-      <h2>Local Preview (8 rolls)</h2>
-      <ul id="previewList" class="preview-list"></ul>
-      <div class="actions">
-        <button id="downloadBtn">Download .perchance</button>
-        <button id="copyBtn">Copy to Clipboard</button>
-      </div>
-    </div>
+  <div class="card">
+    <h2>Local preview</h2>
+    <ul id="previewList" class="preview-list"></ul>
   </div>
 
   <script>
-    const urlInput = document.getElementById('urlInput');
-    const scrapeBtn = document.getElementById('scrapeBtn');
-    const statusArea = document.getElementById('statusArea');
-    const resultArea = document.getElementById('resultArea');
-    const codeDisplay = document.getElementById('codeDisplay');
-    const genName = document.getElementById('genName');
-    const genStatus = document.getElementById('genStatus');
-    const validBadge = document.getElementById('validBadge');
-    const statsEl = document.getElementById('stats');
-    const previewList = document.getElementById('previewList');
-    const downloadBtn = document.getElementById('downloadBtn');
-    const copyBtn = document.getElementById('copyBtn');
-
+    const $ = id => document.getElementById(id);
     let scrapedCode = '';
 
-    scrapeBtn.addEventListener('click', async () => {
-      const url = urlInput.value.trim();
-      if (!url) { statusArea.textContent = 'Please enter a perchance.org URL.'; return; }
-
-      scrapeBtn.disabled = true;
-      statusArea.textContent = '🔍 Scraping... (jsdom, no browser)';
-      resultArea.style.display = 'none';
-
-      try {
-        const resp = await fetch(`/api/scrape?url=${encodeURIComponent(url)}`);
-        const data = await resp.json();
-
-        if (!data.success) throw new Error(data.error);
-
-        scrapedCode = data.code;
-        genName.textContent = data.name;
-        codeDisplay.value = data.code;
-        genStatus.textContent = data.scrapedAt;
-
-        validBadge.textContent = data.validation.valid ? '✅ Valid' : '❌ Invalid';
-        validBadge.className = data.validation.valid ? 'valid-badge' : 'invalid-badge';
-
-        const s = data.validation.stats;
-        statsEl.textContent = `${s.listCount} lists, ${s.totalItems} items`;
-
-        previewList.innerHTML = '';
-        data.preview.forEach(r => {
-          const li = document.createElement('li');
-          li.textContent = r;
-          previewList.appendChild(li);
-        });
-
-        resultArea.style.display = 'block';
-        statusArea.innerHTML = '<span class="success-msg">✅ Scraped successfully — full source code extracted via jsdom</span>';
-      } catch (err) {
-        statusArea.innerHTML = `<span class="error">❌ Error: ${err.message}</span>`;
-      } finally {
-        scrapeBtn.disabled = false;
-      }
-    });
-
-    downloadBtn.addEventListener('click', async () => {
-      const resp = await fetch('/api/download', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ code: scrapedCode, filename: `${scrapeBtn.dataset.name || 'generator'}.perchance` }),
+    async function post(path, payload) {
+      const r = await fetch(path, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
       });
-      const blob = await resp.blob();
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.download = 'generator.perchance';
-      link.click();
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error || ('HTTP ' + r.status));
+      return data;
+    }
+
+    function showStatus(text, kind = '') {
+      $('statusArea').textContent = text;
+      $('statusArea').className = 'status ' + kind;
+    }
+
+    function renderDiagnostics(result) {
+      const s = result.stats;
+      $('metrics').innerHTML = `<span>${s.listCount} lists</span><span>${s.totalItems} items</span>` +
+        `<span>${s.hasOutput ? 'has output' : 'no output'}</span><span>${s.hasWeighted ? 'weighted' : 'flat odds'}</span>`;
+      $('diagSummary').textContent = result.errors.length
+        ? `${result.errors.length} error(s), ${result.warnings.length} warning(s)`
+        : `${result.warnings.length} warning(s) — no errors`;
+      $('diagSummary').className = result.errors.length ? 'muted error' : 'muted';
+      const list = $('diagList');
+      list.innerHTML = '';
+      for (const d of result.diagnostics) {
+        const li = document.createElement('li');
+        li.className = d.severity;
+        li.innerHTML = `<span class="code">${d.code}</span><span>L${d.line}:${d.column}</span>` +
+          `<span></span>`;
+        li.children[2].textContent = d.message + (d.hint ? ' ' : '');
+        if (d.hint) {
+          const hint = document.createElement('span');
+          hint.className = 'hint';
+          hint.textContent = d.hint;
+          li.appendChild(hint);
+        }
+        list.appendChild(li);
+      }
+    }
+
+    function renderPreview(rolls) {
+      const list = $('previewList');
+      list.innerHTML = '';
+      for (const r of rolls) {
+        const li = document.createElement('li');
+        li.textContent = r;
+        list.appendChild(li);
+      }
+    }
+
+    async function lint() {
+      const result = await post('/api/check', { code: $('codeDisplay').value });
+      renderDiagnostics(result);
+      return result;
+    }
+
+    $('checkBtn').addEventListener('click', async () => {
+      try { await lint(); showStatus('✅ Lint finished', 'success'); }
+      catch (e) { showStatus('❌ ' + e.message, 'error'); }
     });
 
-    copyBtn.addEventListener('click', () => {
-      codeDisplay.select();
-      document.execCommand('copy');
-      statusArea.innerHTML = '<span class="success-msg">✅ Code copied to clipboard</span>';
+    $('fmtBtn').addEventListener('click', async () => {
+      try {
+        const r = await post('/api/format', { code: $('codeDisplay').value });
+        $('codeDisplay').value = r.code;
+        showStatus(`✅ Formatted (${r.fixes} fix(es))`, 'success');
+        await lint();
+      } catch (e) { showStatus('❌ ' + e.message, 'error'); }
     });
 
-    urlInput.addEventListener('keypress', (e) => {
-      if (e.key === 'Enter') scrapeBtn.click();
+    $('previewBtn').addEventListener('click', async () => {
+      try {
+        const r = await post('/api/preview', { code: $('codeDisplay').value, count: 8 });
+        renderPreview(r.rolls);
+        showStatus(`✅ ${r.rolls.length} local rolls`, 'success');
+      } catch (e) { showStatus('❌ ' + e.message, 'error'); }
     });
+
+    $('scrapeBtn').addEventListener('click', async () => {
+      const url = $('urlInput').value.trim();
+      if (!url) { showStatus('Enter a perchance.org URL first.'); return; }
+      $('scrapeBtn').disabled = true;
+      showStatus('🔍 Scraping with jsdom (no browser)...');
+      try {
+        const r = await fetch('/api/scrape?url=' + encodeURIComponent(url)).then(x => x.json());
+        if (!r.success) throw new Error(r.error);
+        scrapedCode = r.code;
+        $('codeDisplay').value = r.code;
+        renderDiagnostics({ stats: r.validation.stats, diagnostics: [], errors: [], warnings: [] });
+        renderPreview(r.preview);
+        showStatus(`✅ Scraped "${r.name}" — ${r.code.length} chars`, 'success');
+      } catch (e) { showStatus('❌ ' + e.message, 'error'); }
+      finally { $('scrapeBtn').disabled = false; }
+    });
+
+    $('downloadBtn').addEventListener('click', async () => {
+      const r = await fetch('/api/download', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ code: $('codeDisplay').value, filename: 'generator.perchance' }),
+      });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(await r.blob());
+      a.download = 'generator.perchance';
+      a.click();
+    });
+
+    async function init() {
+      const { templates } = await fetch('/api/templates').then(r => r.json());
+      for (const t of templates) {
+        const opt = document.createElement('option');
+        opt.value = t.name;
+        opt.textContent = `${t.name} (${t.category})`;
+        $('templateSel').appendChild(opt);
+      }
+      const first = templates.find(t => t.name === 'fantasy-tavern') || templates[0];
+      if (first) {
+        const tpl = await fetch('/api/template?name=' + encodeURIComponent(first.name)).then(r => r.json());
+        $('codeDisplay').value = tpl.code;
+        $('templateSel').value = first.name;
+        $('tplDesc').textContent = tpl.entry.description;
+        await lint();
+        const r = await post('/api/preview', { code: $('codeDisplay').value, count: 8 });
+        renderPreview(r.rolls);
+        showStatus(`✅ Loaded "${first.name}" — edit freely and lint locally`, 'success');
+      }
+    }
+
+    $('loadTplBtn').addEventListener('click', async () => {
+      const name = $('templateSel').value;
+      if (!name) return;
+      const tpl = await fetch('/api/template?name=' + encodeURIComponent(name)).then(r => r.json());
+      $('codeDisplay').value = tpl.code;
+      $('tplDesc').textContent = tpl.entry.description;
+      await lint();
+      const r = await post('/api/preview', { code: tpl.code, count: 8 });
+      renderPreview(r.rolls);
+      showStatus(`✅ Loaded "${name}"`, 'success');
+    });
+
+    $('urlInput').addEventListener('keypress', e => { if (e.key === 'Enter') $('scrapeBtn').click(); });
+    init().catch(e => showStatus('❌ ' + e.message, 'error'));
   </script>
 </body>
 </html>

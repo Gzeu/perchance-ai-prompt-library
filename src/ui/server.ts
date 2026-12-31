@@ -1,6 +1,8 @@
 import { scrapeGeneratorWithJsdom } from '../playwright/scraper.js';
-import { validatePerchance } from '../core/validator.js';
 import { previewRolls } from '../core/exporter.js';
+import { lintPerchance, formatPerchance } from '../core/perchance-parser.js';
+import { validatePerchance } from '../core/validator.js';
+import { listTemplatesRegistry, readTemplate } from '../core/template-registry.js';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -91,12 +93,41 @@ export function createUiServer(port = 3000): Promise<void> {
         return;
       }
 
-      // Validate endpoint
+      // Lint endpoint — full diagnostics with codes, positions and hints
+      if (url.pathname === '/api/check' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        sendJson(res, 200, lintPerchance(String(body.code || ''), { strict: Boolean(body.strict) }));
+        return;
+      }
+
+      // Format endpoint
+      if (url.pathname === '/api/format' && req.method === 'POST') {
+        const body = JSON.parse(await getBody(req));
+        sendJson(res, 200, formatPerchance(String(body.code || ''), {
+          indent: typeof body.indent === 'number' ? body.indent : 2,
+        }));
+        return;
+      }
+
+      // Curated templates
+      if (url.pathname === '/api/templates') {
+        sendJson(res, 200, { templates: listTemplatesRegistry() });
+        return;
+      }
+
+      if (url.pathname === '/api/template') {
+        const name = url.searchParams.get('name') || '';
+        const tpl = readTemplate(name);
+        if (!tpl) { sendJson(res, 404, { error: 'Template not found' }); return; }
+        sendJson(res, 200, tpl);
+        return;
+      }
+
+      // Validate endpoint (legacy)
       if (url.pathname === '/api/validate' && req.method === 'POST') {
         const body = JSON.parse(await getBody(req));
         const code = body.code || '';
-        const result = validatePerchance(code);
-        sendJson(res, 200, result);
+        sendJson(res, 200, lintPerchance(code));
         return;
       }
 

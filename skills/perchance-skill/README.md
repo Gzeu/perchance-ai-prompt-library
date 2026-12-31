@@ -20,8 +20,10 @@ Add to your OpenClaw agent config:
 | Action | Description |
 |--------|-------------|
 | `create-generator` | AI-generate a full `.perchance` generator from a topic |
-| `browse-templates` | Browse 150+ built-in templates |
-| `validate-generator` | Validate syntax before using |
+| `browse-templates` | Browse 12 curated `.perchance` templates and 9 local word-bank categories |
+| `validate-generator` | Lint `.perchance` syntax with stable diagnostic codes and hints |
+| `format-generator` | Normalize indentation and whitespace |
+| `diff-generator` | Compare two generators structurally |
 | `preview-generator` | See local sample results |
 | `run-on-perchance` | Run on real perchance.org via Playwright |
 | `scrape-generator` | Clone a public generator from URL |

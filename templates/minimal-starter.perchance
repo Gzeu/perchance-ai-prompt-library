@@ -1,0 +1,17 @@
+$meta
+  title = Minimal Starter
+  description = A clean starting point for a Perchance text generator.
+  tags = starter, perchance
+
+output
+  {A|The} [adjective] [noun]
+
+adjective
+  quiet^2
+  bright
+  forgotten
+
+noun
+  lantern
+  doorway^2
+  map

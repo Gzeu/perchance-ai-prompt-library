@@ -1,0 +1,34 @@
+$meta
+  title = Loot Generator
+  description = Items with weighted rarity using dynamic and static odds.
+  tags = loot, rpg, weighted
+
+output
+  [rarity] [item]
+
+rarity
+  Common^[rarityCommon.getLength * 4]
+  Uncommon^[rarityCommon.getLength * 2]
+  Rare^1
+
+rarityCommon
+  worn
+  sturdy
+  plain
+
+item
+  {ring|amulet} of [material]
+  [material] [kind]
+  ancient [kind] of the {first|second} {king|sage}
+
+material
+  iron^4
+  silver^2
+  glass^2
+  starlight^1
+
+kind
+  dagger
+  compass
+  key
+  chalice^2

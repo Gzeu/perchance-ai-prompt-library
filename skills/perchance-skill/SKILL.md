@@ -144,7 +144,9 @@ Styles: `simple | weighted | nested | complex | html-canvas`
 | `multi_format_generate` | Intelligent multi-format generation (.perchance or HTML) |
 | `generate_perchance` | Generate a full generator from a topic (local templates, no API key) |
 | `list_templates` / `get_template` | browse/read built-in templates |
-| `validate_syntax` | check `.perchance` list code for errors/warnings |
+| `validate_syntax` | lint `.perchance` code with diagnostic codes, lines and hints |
+| `format_perchance` | normalize indentation and whitespace |
+| `diff_perchance` | compare lists, items and odds between two generators |
 | `preview_rolls` | show sample outputs locally (no browser) |
 | `run_on_perchance` | run live on perchance.org via Playwright (needs browser) |
 | `scrape_generator` | scrape any public perchance.org generator — extract full source via lightweight jsdom (no browser), validate, preview, download |
@@ -156,10 +158,13 @@ Styles: `simple | weighted | nested | complex | html-canvas`
 ```
 perchance-gen create "fantasy tavern name" --style weighted
 perchance-gen preview ./output/generators/fantasy-tavern-name.perchance
-perchance-gen validate ./my-generator.perchance
+perchance-gen check ./my-generator.perchance --strict
+perchance-gen fmt ./my-generator.perchance --check
+perchance-gen test ./my-generator.perchance --seed 42
+perchance-gen init ./my-gen --from fantasy-tavern
 perchance-gen run ./my-generator.perchance --rolls 20
 perchance-gen scrape https://perchance.org/some-generator
-perchance-gen ui                      # launch web UI for scraping
+perchance-gen ui                      # launch local lint/edit/preview workbench
 ```
 
 ## Scraping any public generator (NEW)

@@ -1,0 +1,29 @@
+$meta
+  title = Image Prompt Builder
+  description = Compose visual prompts with subject, style, lighting and lens.
+  tags = images, prompts, art
+
+output
+  [subject], [style], [lighting], [lens]
+
+subject
+  a lone {knight|astronomer} on a {cliff|rooftop}^2
+  an overgrown {greenhouse|observatory} at dusk
+  a {floating|sunken} market street
+  a portrait of an {elderly|young} artisan
+
+style
+  painterly concept art
+  grainy 35mm film photograph
+  hand-inked woodcut illustration^2
+  matte painting with clean lines
+
+lighting
+  warm {candlelight|late-afternoon sun}
+  cool moonlight and rim light^2
+  overcast softbox diffusion
+
+lens
+  35mm wide angle, shallow depth of field
+  85mm portrait lens, crisp focus
+  isometric view, miniature scale^2

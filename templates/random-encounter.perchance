@@ -1,0 +1,30 @@
+$meta
+  title = Random Encounter
+  description = Who is there, where, and what are they doing?
+  tags = encounters, rpg, travel
+
+output
+  [who] [where] [action]
+
+who
+  A {wounded|disguised} courier
+  Two {soldiers|scholars}^2
+  A merchant with a {broken|locked} cart
+  A {silent|cursing} traveller
+
+where
+  at the crossroads
+  beside a collapsed shrine^2
+  under the old bridge
+  on the ridge above the road
+
+action
+  is {arguing|bargaining} over [object]
+  is looking for [object]
+  has built a {small|hidden} fire and offers tea^2
+  refuses to let anyone pass until [object] is returned
+
+object
+  a sealed {letter|box}
+  a {brass|silver} compass
+  a child's wooden {horse|mask}

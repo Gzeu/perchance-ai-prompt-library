@@ -1,7 +1,7 @@
 /**
  * Perchance AI MCP Server
- * Exposes 11 tools callable by Claude, OpenClaw, or any MCP-compatible agent
- * Including autonomous tools for fully automated generator creation and improvement
+ * Exposes 14 tools callable by Claude, OpenClaw, or any MCP-compatible agent
+ * Including linting, formatting, structural diffing and autonomous workflows
  *
  * Usage in claude_desktop_config.json:
  * {
@@ -32,9 +32,11 @@ import { improveGeneratorTool } from './tools/improve-generator-tool.js';
 import { autonomousTestTool } from './tools/autonomous-test-tool.js';
 import { multiFormatTool } from './tools/multi-format-tool.js';
 import { scrapeGeneratorTool } from './tools/scrape-tool.js';
+import { formatTool } from './tools/format-tool.js';
+import { diffTool } from './tools/diff-tool.js';
 
 const server = new Server(
-  { name: 'perchance-mcp', version: '1.0.0' },
+  { name: 'perchance-mcp', version: '8.1.0' },
   { capabilities: { tools: {} } }
 );
 
@@ -42,6 +44,8 @@ const TOOLS = [
   generateTool.schema,
   ...templateTool.schema,
   validateTool.schema,
+  formatTool.schema,
+  diffTool.schema,
   playwrightTool.schema,
   previewTool.schema,
   autonomousGenerateTool.schema,
@@ -67,6 +71,10 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     return templateTool.handler(name, args ?? {});
   case 'validate_syntax':
     return validateTool.handler(args ?? {});
+  case 'format_perchance':
+    return formatTool.handler(args ?? {});
+  case 'diff_perchance':
+    return diffTool.handler(args ?? {});
   case 'run_on_perchance':
     return playwrightTool.handler(args ?? {});
   case 'preview_rolls':
@@ -84,7 +92,10 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   case 'scrape_generator':
     return scrapeGeneratorTool.handler(args ?? {});
   default:
-    throw new Error(`Unknown tool: ${name}`);
+    return {
+      content: [{ type: 'text', text: JSON.stringify({ error: `Unknown tool: ${name}` }) }],
+      isError: true,
+    };
   }
 });
 

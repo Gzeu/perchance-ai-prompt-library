@@ -1,0 +1,25 @@
+$meta
+  title = Village Names
+  description = Generate concise settlement names for maps and worldbuilding.
+  tags = names, worldbuilding
+
+output
+  {Port|Upper|Little} [root][ending]
+
+root
+  Ash
+  Bramble^2
+  Dun
+  Elder
+  Gorse
+  Mill
+  Stone^2
+  Thistle
+
+ending
+  ford
+  haven^2
+  field
+  wick
+  bridge
+  hollow^2

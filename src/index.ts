@@ -1,8 +1,13 @@
 // src/index.ts — Perchance AI Toolkit public API
-// The autonomous agent uses these to build, validate and preview .perchance generators.
 
 export { validatePerchance } from './core/validator.js';
-export { previewRolls, exportGenerator } from './core/exporter.js';
+export {
+  parsePerchance, lintPerchance, formatPerchance, diffPerchance,
+  type Diagnostic, type PerchanceNode, type PerchanceStats,
+  type ParseResult, type LintResult, type FormatResult, type DiffResult,
+} from './core/perchance-parser.js';
+export { previewRolls, analyzeRolls, exportGenerator, packGenerator } from './core/exporter.js';
+export { listTemplatesRegistry, getTemplateEntry, readTemplate, initTemplate } from './core/template-registry.js';
 export type * from './types/perchance.js';
 
 // Scraping API — lightweight jsdom-based generator scraping
@@ -27,4 +32,4 @@ export {
 // Perchance-native generation (no external AI)
 export { TemplateLibrary, improveGeneratorLocally } from './agent/template-library.js';
 
-export const VERSION = '8.0.0';
+export const VERSION = '8.1.0';

@@ -1,0 +1,40 @@
+$meta
+  title = Magic Spells
+  description = Spell ideas with name, effect and a ritual component.
+  tags = magic, items, rpg
+
+output
+  [name] — [effect]. Requires [component].
+
+name
+  {Veil|Thread|Mirror} of [material]
+  [verb] the [target]
+  {Eighth|Ninth} [target]
+
+verb
+  Bind
+  Unmake
+  Wake
+  Silence^2
+
+target
+  shadow
+  oath
+  ember
+  tide^2
+
+material
+  frost
+  salt
+  glass
+  ash^2
+
+effect
+  {hides|bends} a {door|memory} for one hour
+  turns {ink|blood} into {water|light}^2
+  lets the caster hear {footsteps|whispers} a mile away
+
+component
+  a {pinch|vial} of [material]
+  a {blank|burned} page
+  three drops of {rain|ink}

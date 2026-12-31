@@ -15,5 +15,4 @@ tsconfig.json @Gzeu
 # Source code
 src/ @Gzeu
 bin/ @Gzeu
-discord-bot/ @Gzeu
 web/ @Gzeu

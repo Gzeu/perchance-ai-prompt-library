@@ -35,9 +35,9 @@ describe('parseHtml', () => {
     jest.clearAllMocks();
   });
 
-  it('should create a JSDOM instance with provided HTML', () => {
+  it('should create a JSDOM instance with provided HTML', async () => {
     const html = '<html><body><p>hello</p></body></html>';
-    const result = parseHtml(html);
+    const result = await parseHtml(html);
     expect(JSDOM).toHaveBeenCalledWith(
       html,
       expect.objectContaining({
@@ -51,34 +51,34 @@ describe('parseHtml', () => {
     expect(result.virtualConsole).toBeDefined();
   });
 
-  it('should NOT run scripts by default', () => {
+  it('should NOT run scripts by default', async () => {
     const html = '<script>alert("xss")</script>';
-    parseHtml(html);
+    await parseHtml(html);
     expect(JSDOM).toHaveBeenCalledWith(
       html,
       expect.objectContaining({ runScripts: undefined }),
     );
   });
 
-  it('should run scripts when runScripts option is true', () => {
+  it('should run scripts when runScripts option is true', async () => {
     const html = '<script>var x = 1</script>';
-    parseHtml(html, { runScripts: true });
+    await parseHtml(html, { runScripts: true });
     expect(JSDOM).toHaveBeenCalledWith(
       html,
       expect.objectContaining({ runScripts: 'dangerously' }),
     );
   });
 
-  it('should enable resources when resources option is true', () => {
-    parseHtml('<html></html>', { resources: true });
+  it('should enable resources when resources option is true', async () => {
+    await parseHtml('<html></html>', { resources: true });
     expect(JSDOM).toHaveBeenCalledWith(
       '<html></html>',
       expect.objectContaining({ resources: 'usable' }),
     );
   });
 
-  it('should pass URL option', () => {
-    parseHtml('<html></html>', { url: 'https://example.com' });
+  it('should pass URL option', async () => {
+    await parseHtml('<html></html>', { url: 'https://example.com' });
     expect(JSDOM).toHaveBeenCalledWith(
       '<html></html>',
       expect.objectContaining({ url: 'https://example.com' }),

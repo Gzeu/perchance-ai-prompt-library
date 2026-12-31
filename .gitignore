@@ -1,7 +1,6 @@
 # Dependencies
 node_modules/
 web/node_modules/
-discord-bot/node_modules/
 
 # Build output
 dist/

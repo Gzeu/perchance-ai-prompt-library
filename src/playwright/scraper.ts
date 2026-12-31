@@ -96,7 +96,7 @@ export async function scrapeGeneratorWithPlaywright(
         try {
           const data = JSON.parse(dataScript.textContent.trim());
           if (data.modelText) return data.modelText;
-        } catch {}
+        } catch { /* ignore malformed preloaded data */ }
       }
 
       // Method 3: look for script tags with generatorCode variable

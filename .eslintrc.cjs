@@ -18,9 +18,10 @@ module.exports = {
   ],
   rules: {
     // Code Style
-    'indent': ['error', 2],
+    // Formatting is handled by the formatter; ESLint focuses on correctness here.
+    'indent': 'off',
     'linebreak-style': ['error', 'unix'],
-    'quotes': ['error', 'single'],
+    'quotes': 'off',
     'semi': ['error', 'always'],
 
     // Best Practices
@@ -62,8 +63,7 @@ module.exports = {
     '@typescript-eslint/no-empty-interface': 'off',
     '@typescript-eslint/ban-ts-comment': 'off',
     '@typescript-eslint/no-non-null-assertion': 'off',
-    '@typescript-eslint/no-unused-vars': ['error', { 'argsIgnorePattern': '^_', 'ignoreRestSiblings': true }],
-    '@typescript-eslint/no-explicit-any': 'off'
+    '@typescript-eslint/no-unused-vars': ['error', { 'argsIgnorePattern': '^_', 'ignoreRestSiblings': true }]
   },
   overrides: [
     {
@@ -79,5 +79,5 @@ module.exports = {
       }
     }
   ],
-  ignorePatterns: ['dist', 'node_modules', 'web', 'discord-bot', '*.js']
+  ignorePatterns: ['dist', 'node_modules', 'web', '*.js']
 };

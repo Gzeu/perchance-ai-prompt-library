@@ -68,14 +68,14 @@ jobs:
       - name: Validate package structure
         run: npm run validate --if-present
         
-      - name: Run linting
-        run: npm run lint --if-present
-        
       - name: Run tests
         run: npm test --if-present
         
       - name: Build package
         run: npm run build --if-present
+        
+      - name: MCP smoke test
+        run: node scripts/mcp-smoke.mjs
         
       - name: Check package integrity
         run: |

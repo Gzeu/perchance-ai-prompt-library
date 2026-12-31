@@ -1,0 +1,29 @@
+$meta
+  title = Quest Hook
+  description = Three-part adventure hooks for tabletop sessions.
+  tags = quests, writing, rpg
+
+output
+  [who] wants [goal], but [twist]
+
+who
+  A retired {cartographer|assassin}
+  A {disgraced|ambitious} noble
+  A village {baker|smith}^2
+  An {exiled|wandering} mage
+
+goal
+  the [artifact] back
+  a {lost|stolen} heirloom recovered
+  a {bridge|tower} rebuilt before winter
+
+artifact
+  silver astrolabe
+  singing sword
+  sealed letter^2
+
+twist
+  the {target|client} is lying
+  the [artifact] is already in town
+  the deadline is {three days|a single night}
+  someone else was hired too^2

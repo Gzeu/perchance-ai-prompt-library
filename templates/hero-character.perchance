@@ -1,0 +1,37 @@
+$meta
+  title = Hero Character
+  description = A nested character seed with name, trait and signature weapon.
+  tags = characters, rpg
+
+output
+  [hero.name], [hero.title] — [hero.trait], wielding [hero.weapon]
+
+hero
+  name = [first] [last]
+  title = the {Bold|Quiet|Forgotten}
+  trait = [trait]
+  weapon = [weapon]
+
+first
+  Rowan
+  Lyra^2
+  Daren
+  Sable
+
+last
+  Ashford
+  Vale
+  Thorn^2
+  Ember
+
+trait
+  quick-witted
+  stubbornly loyal
+  suspicious of magic^2
+  haunted by an old promise
+
+weapon
+  a notched shortsword
+  a lantern of blue fire
+  a bow carved from yew^2
+  a book of unfinished spells

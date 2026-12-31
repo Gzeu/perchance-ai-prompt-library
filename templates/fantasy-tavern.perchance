@@ -1,0 +1,29 @@
+$meta
+  title = Fantasy Tavern Names
+  description = Generate memorable tavern names for tabletop RPGs and fiction.
+  tags = names, fantasy, tavern
+
+output
+  {The|Ye Olde} [prefix][suffix] — [epithet]
+
+prefix
+  Gilded^2
+  Rusty
+  Moonlit^3
+  Crooked
+  Silver
+  Broken
+
+suffix
+  Griffin^2
+  Anchor
+  Dragon^3
+  Hearth
+  Lantern
+  Crown
+
+epithet
+  of the {wandering|weary} {sailor|knight}
+  where the {ale|stories} never run dry
+  by the old {road|river}
+  favored by {thieves|bards}^2

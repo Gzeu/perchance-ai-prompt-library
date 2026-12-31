@@ -1,5 +1,5 @@
 /**
- * Export .perchance files and copy to clipboard
+ * Export .perchance files, seeded local preview, roll analysis and HTML packs.
  */
 import fs from 'fs';
 import path from 'path';
@@ -9,6 +9,26 @@ export interface ExportOptions {
   outputDir?: string;
   clipboard?: boolean;
   addHeader?: boolean;
+}
+
+export interface PreviewOptions {
+  seed?: number;
+}
+
+export interface AnalyzeOptions extends PreviewOptions {
+  rolls?: number;
+}
+
+export interface RollAnalysis {
+  seed?: number;
+  rolls: number;
+  samples: string[];
+  uniqueCount: number;
+  emptyCount: number;
+  placeholderCount: number;
+  suspiciousCount: number;
+  topSamples: Array<{ text: string; count: number }>;
+  passed: boolean;
 }
 
 export async function exportGenerator(
@@ -28,7 +48,6 @@ export async function exportGenerator(
   }
 
   let filepath: string | undefined;
-
   if (outputDir) {
     if (!fs.existsSync(outputDir)) {
       fs.mkdirSync(outputDir, { recursive: true });
@@ -51,50 +70,217 @@ export async function exportGenerator(
   return { filepath, copied };
 }
 
-export function previewRolls(code: string, count = 5): string[] {
-  // Simple local roll preview without browser
-  const lists: Record<string, string[]> = {};
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Safe arithmetic evaluator for simple numeric dynamic-odds expressions. */
+function evalSafeNumber(expr: string): number {
+  const clean = expr.replace(/\s+/g, '');
+  if (!/^[0-9+\-*/().]+$/.test(clean)) return 1;
+  try {
+    // Only digits and arithmetic operators reach this point.
+    const value = Function(`"use strict"; return (${clean});`)();
+    return Number.isFinite(value) && value > 0 ? value : 0;
+  } catch {
+    return 1;
+  }
+}
+
+interface ParsedItem {
+  text: string;
+  weight: number;
+}
+
+interface SimpleGenerator {
+  lists: Record<string, ParsedItem[]>;
+  props: Record<string, string>;
+  output: string[];
+  title: string;
+}
+
+function parseSimpleGenerator(code: string): SimpleGenerator {
+  const lists: Record<string, ParsedItem[]> = {};
+  const props: Record<string, string> = {};
+  let output: string[] = [];
   let currentList = '';
+  let inFunction = false;
 
-  for (const line of code.split('\n')) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith('//') || trimmed.startsWith('import')) continue;
-
-    if (!line.startsWith(' ') && !line.startsWith('\t')) {
+  for (const rawLine of code.replace(/^\uFEFF/, '').split(/\r?\n/)) {
+    const trimmed = rawLine.trim();
+    if (!trimmed || trimmed.startsWith('//')) continue;
+    if (!rawLine.startsWith(' ') && !rawLine.startsWith('\t')) {
+      inFunction = /\)\s*=>\s*$/.test(trimmed);
+      if (trimmed === '$meta' || trimmed.startsWith('import ') || /\{import:/.test(trimmed)) {
+        currentList = '';
+        continue;
+      }
+      const prop = trimmed.match(/^(\$?[\p{L}_$][\p{L}\p{N}_$]*)\s*=\s*(.*)$/u);
+      if (prop) {
+        if (prop[1] === '$output' || prop[1] === 'output') output = [prop[2]];
+        currentList = '';
+        continue;
+      }
       currentList = trimmed;
       lists[currentList] = [];
-    } else if (currentList) {
-      const value = trimmed.replace(/\^\d+(\.\d+)?/, '').replace(/\/\/.*$/, '').trim();
-      if (value) lists[currentList].push(value);
+      continue;
     }
+    if (inFunction || !currentList) continue;
+    const clean = trimmed.replace(/\s+\/\/.*$/, '').trim();
+    if (!clean) continue;
+    const childProp = clean.match(/^([\p{L}_$][\p{L}\p{N}_$]*)\s*=\s*(.+)$/u);
+    if (childProp) {
+      props[`${currentList}.${childProp[1]}`] = childProp[2];
+      continue;
+    }
+    const oddsIdx = clean.lastIndexOf('^');
+    let text = clean;
+    let weight = 1;
+    if (oddsIdx !== -1 && !/\[[^\]]*\^/.test(clean)) {
+      const odds = clean.slice(oddsIdx + 1).trim();
+      text = clean.slice(0, oddsIdx).trim();
+      if (odds.startsWith('[') && odds.endsWith(']')) weight = evalSafeNumber(odds.slice(1, -1));
+      else if (/^\d*\.?\d+$/.test(odds)) weight = Number(odds);
+      else { text = clean; weight = 1; }
+    }
+    if (text) lists[currentList].push({ text, weight });
   }
 
-  const outputList = lists['output'] || lists['generate'] || Object.values(lists)[0] || [];
-  if (!outputList.length) return ['(no output list found)'];
+  if (!output.length) {
+    output = (lists['output'] || lists['generate'] || []).map(i => i.text);
+  }
+  const title = code.match(/^\s*title\s*=\s*(.+)$/m)?.[1]?.trim() || 'Perchance Generator';
+  return { lists, props, output, title };
+}
 
-  // Unicode-aware reference matcher (handles diacritics like ă î ș ț).
-  const refRegex = /\[([\p{L}\p{N}_]+)\]/gu;
+function pickWeighted(items: ParsedItem[], rand: () => number): string {
+  const total = items.reduce((sum, item) => sum + (Number.isFinite(item.weight) ? Math.max(0, item.weight) : 1), 0);
+  if (total <= 0) return '';
+  let r = rand() * total;
+  for (const item of items) {
+    r -= Math.max(0, item.weight);
+    if (r <= 0) return item.text;
+  }
+  return items[items.length - 1].text;
+}
 
-  // Resolve [references], recursing so nested references expand too.
-  const resolve = (template: string): string => {
-    let result = template;
-    for (let depth = 0; depth < 12; depth++) {
-      const next = result.replace(refRegex, (_m, ref: string) => {
-        const refList = lists[ref] || [];
-        return refList.length
-          ? refList[Math.floor(Math.random() * refList.length)]
-          : `[${ref}]`;
-      });
-      if (next === result) break;
-      result = next;
-    }
-    return result;
-  };
+const REF_RE = /\[([\p{L}\p{N}_]+)\]/gu;
+const DOTTED_REF_RE = /\[([\p{L}\p{N}_]+(?:\.[\p{L}\p{N}_]+)+)\]/gu;
+const ALT_RE = /\{([^{}]*)\}/g;
 
+function resolveTemplates(
+  text: string,
+  gen: SimpleGenerator,
+  rand: () => number,
+  depth = 0
+): string {
+  if (depth > 12) return text;
+  // Inline alternation {a|b^3|c}
+  let result = text.replace(ALT_RE, (_m, body: string) => {
+    const parts = body.split('|').map(p => {
+      const idx = p.lastIndexOf('^');
+      if (idx === -1) return { text: p, weight: 1 };
+      const w = Number(p.slice(idx + 1).trim());
+      return { text: p.slice(0, idx).trim(), weight: Number.isFinite(w) && w > 0 ? w : 1 };
+    });
+    return pickWeighted(parts, rand);
+  });
+  // Dotted hierarchy properties: [hero.name]
+  result = result.replace(DOTTED_REF_RE, (_m, path: string) => {
+    const value = gen.props[path];
+    return value === undefined ? `[${path}]` : resolveTemplates(value, gen, rand, depth + 1);
+  });
+  // [listName] references
+  result = result.replace(REF_RE, (_m, name: string) => {
+    const items = gen.lists[name];
+    if (items && items.length) return resolveTemplates(pickWeighted(items, rand), gen, rand, depth + 1);
+    if (name === 'this' || name === 'root') return '';
+    return `[${name}]`;
+  });
+  return result;
+}
+
+export function previewRolls(code: string, count = 5, opts: PreviewOptions = {}): string[] {
+  const gen = parseSimpleGenerator(code);
+  const rand = opts.seed === undefined ? Math.random : mulberry32(opts.seed);
+  const outputItems = gen.output.length
+    ? gen.output.map(text => ({ text, weight: 1 }))
+    : [{ text: '(no output list found)', weight: 1 }];
   const results: string[] = [];
   for (let i = 0; i < count; i++) {
-    const template = outputList[Math.floor(Math.random() * outputList.length)];
-    results.push(resolve(template));
+    results.push(resolveTemplates(pickWeighted(outputItems, rand), gen, rand));
   }
   return results;
+}
+
+export function analyzeRolls(code: string, opts: AnalyzeOptions = {}): RollAnalysis {
+  const rolls = Math.max(1, Math.min(1000, opts.rolls ?? 100));
+  const samples = previewRolls(code, rolls, { seed: opts.seed });
+  const counts = new Map<string, number>();
+  let emptyCount = 0;
+  let placeholderCount = 0;
+  let suspiciousCount = 0;
+  for (const s of samples) {
+    counts.set(s, (counts.get(s) ?? 0) + 1);
+    if (!s.trim()) emptyCount++;
+    if (/\[[\p{L}\p{N}_]+\]|\{[^}]*\}/u.test(s)) placeholderCount++;
+    if (/\b(undefined|NaN|null)\b/.test(s)) suspiciousCount++;
+  }
+  const topSamples = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5)
+    .map(([text, count]) => ({ text, count }));
+  return {
+    seed: opts.seed,
+    rolls,
+    samples: samples.slice(0, 10),
+    uniqueCount: counts.size,
+    emptyCount,
+    placeholderCount,
+    suspiciousCount,
+    topSamples,
+    passed: emptyCount === 0 && placeholderCount === 0 && suspiciousCount === 0,
+  };
+}
+
+/** Create a self-contained HTML preview file (no server, no CDN). */
+export function packGenerator(code: string, title?: string): string {
+  const name = title || code.match(/^\s*title\s*=\s*(.+)$/m)?.[1]?.trim() || 'Perchance Generator';
+  const escaped = code.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const safeName = name.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const bundled = previewRolls(code, 12).map(s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!));
+  const items = bundled.map(s => `      <li>${s}</li>`).join('\n');
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${safeName} — local preview</title>
+  <style>
+    body{margin:0;padding:2rem;background:#0f172a;color:#e2e8f0;font:16px/1.6 system-ui,sans-serif}
+    main{max-width:760px;margin:auto}h1{font-size:1.5rem}ol{background:#1e293b;padding:1.5rem 1.5rem 1.5rem 3rem;border-radius:12px}
+    li{padding:.35rem 0}pre{white-space:pre-wrap;background:#020617;padding:1rem;border-radius:12px;color:#94a3b8;font-size:.82rem;max-height:320px;overflow:auto}
+    footer{margin-top:1rem;color:#94a3b8;font-size:.85rem}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>${safeName}</h1>
+    <p>12 local preview rolls (generated offline by <code>perchance-gen pack</code>).</p>
+    <ol>
+${items}
+    </ol>
+    <details><summary>Source (.perchance)</summary><pre>${escaped}</pre></details>
+    <footer>Paste the source into <a href="https://perchance.org/minimal#edit" style="color:#38bdf8">perchance.org/minimal#edit</a> to run it live.</footer>
+  </main>
+</body>
+</html>
+`;
 }

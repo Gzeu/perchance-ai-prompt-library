@@ -178,7 +178,7 @@ type(scope): description
 - 🔧 **Performance** optimizations
 
 ### Medium Priority
-- 🤖 **Discord bot** enhancements
+- 🧹 **Linter rules** and curated `.perchance` templates
 - 📊 **Analytics** features
 - 🎵 **Audio prompt** generation
 - 📱 **Mobile web** interface

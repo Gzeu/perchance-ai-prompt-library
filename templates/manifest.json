@@ -1,0 +1,126 @@
+{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "name": "minimal-starter",
+      "file": "minimal-starter.perchance",
+      "category": "custom",
+      "description": "Clean starter with $meta, lists, odds and inline alternation",
+      "tags": [
+        "starter",
+        "meta"
+      ]
+    },
+    {
+      "name": "fantasy-tavern",
+      "file": "fantasy-tavern.perchance",
+      "category": "names",
+      "description": "Fantasy tavern names with prefixes, suffixes and epithets",
+      "tags": [
+        "names",
+        "fantasy"
+      ]
+    },
+    {
+      "name": "hero-character",
+      "file": "hero-character.perchance",
+      "category": "characters",
+      "description": "Hierarchical character builder with nested properties",
+      "tags": [
+        "characters",
+        "rpg"
+      ]
+    },
+    {
+      "name": "item-loot",
+      "file": "item-loot.perchance",
+      "category": "loot",
+      "description": "Weighted rarity loot generator for games",
+      "tags": [
+        "loot",
+        "rpg",
+        "odds"
+      ]
+    },
+    {
+      "name": "quest-hook",
+      "file": "quest-hook.perchance",
+      "category": "quests",
+      "description": "Compact quest hooks with a goal and a twist",
+      "tags": [
+        "quests",
+        "writing"
+      ]
+    },
+    {
+      "name": "scene-atmosphere",
+      "file": "scene-atmosphere.perchance",
+      "category": "scenes",
+      "description": "Evocative scene seeds: place, weather and detail",
+      "tags": [
+        "scenes",
+        "writing"
+      ]
+    },
+    {
+      "name": "dialogue-line",
+      "file": "dialogue-line.perchance",
+      "category": "dialogue",
+      "description": "Character dialogue openers with tone and if/else branching",
+      "tags": [
+        "dialogue",
+        "writing"
+      ]
+    },
+    {
+      "name": "image-prompt",
+      "file": "image-prompt.perchance",
+      "category": "images",
+      "description": "Structured prompts for Perchance text-to-image generators",
+      "tags": [
+        "images",
+        "prompts"
+      ]
+    },
+    {
+      "name": "village-name",
+      "file": "village-name.perchance",
+      "category": "names",
+      "description": "Fantasy village and town names",
+      "tags": [
+        "names",
+        "worldbuilding"
+      ]
+    },
+    {
+      "name": "magic-spell",
+      "file": "magic-spell.perchance",
+      "category": "items",
+      "description": "Spell names with effects and components",
+      "tags": [
+        "magic",
+        "items"
+      ]
+    },
+    {
+      "name": "random-encounter",
+      "file": "random-encounter.perchance",
+      "category": "quests",
+      "description": "Three-part random encounters for travel",
+      "tags": [
+        "encounters",
+        "rpg"
+      ]
+    },
+    {
+      "name": "world-lore",
+      "file": "world-lore.perchance",
+      "category": "scenes",
+      "description": "Compact lore seeds: era, kingdom and secret",
+      "tags": [
+        "lore",
+        "worldbuilding"
+      ]
+    }
+  ]
+}
