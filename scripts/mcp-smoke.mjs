@@ -15,6 +15,12 @@ let buffer = '';
 const pending = new Map();
 let nextId = 1;
 child.stdout.setEncoding('utf8');
+child.stderr.setEncoding('utf8');
+child.stderr.on('data', (chunk) => { process.stderr.write(`[mcp-server] ${chunk}`); });
+child.on('exit', (code, signal) => {
+  for (const [, p] of pending) p.reject(new Error(`MCP server exited (code=${code}, signal=${signal})`));
+  pending.clear();
+});
 child.stdout.on('data', (chunk) => {
   buffer += chunk;
   let idx;
@@ -36,7 +42,14 @@ child.stdout.on('data', (chunk) => {
 function rpc(method, params = {}) {
   const id = nextId++;
   return new Promise((resolve, reject) => {
-    pending.set(id, { resolve, reject });
+    const timer = setTimeout(() => {
+      pending.delete(id);
+      reject(new Error(`MCP RPC "${method}" timed out`));
+    }, 15000);
+    pending.set(id, {
+      resolve: (value) => { clearTimeout(timer); resolve(value); },
+      reject: (err) => { clearTimeout(timer); reject(err); },
+    });
     child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id, method, params }) + '\n');
   });
 }
@@ -51,6 +64,7 @@ try {
     capabilities: {},
     clientInfo: { name: 'mcp-smoke', version: '1.0.0' },
   });
+  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized', params: {} }) + '\n');
   const list = await rpc('tools/list');
   const names = list.tools.map(t => t.name);
   assert(names.length >= 14, `Expected >= 14 MCP tools, got ${names.length}`);
